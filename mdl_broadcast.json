@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-11-29T10:21:24Z",
+ "fetched_utc": "2026-11-29T21:47:13Z",
  "episodes": [
   {
    "id": 812054,
@@ -166,6 +166,18 @@
     0
    ],
    "tz": "Asia/Tokyo",
+   "title": "Brothers in Arms",
+   "label": "Episode 46"
+  },
+  {
+   "id": 789916,
+   "slug": "golden-sixtones",
+   "date": "2026-11-29",
+   "time": [
+    4,
+    0
+   ],
+   "tz": "Asia/Tokyo",
    "title": "Golden SixTONES",
    "label": "Episode 74"
   },
@@ -235,18 +247,6 @@
    "date": "2026-11-29",
    "time": [
     15,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Blossom",
-   "label": "Episode 46"
-  },
-  {
-   "id": 809822,
-   "slug": "ao-to-midori",
-   "date": "2026-11-29",
-   "time": [
-    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -677,6 +677,15 @@
    "label": "Movie"
   },
   {
+   "id": 815234,
+   "slug": "vivant",
+   "date": "2026-12-03",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Vivant",
+   "label": "Movie"
+  },
+  {
    "id": 807616,
    "slug": "kurotani-tomoka-oniwa-tsukurimasu",
    "date": "2026-12-03",
@@ -1001,6 +1010,15 @@
    "label": "Episode 10"
   },
   {
+   "id": 815156,
+   "slug": "jari",
+   "date": "2026-11-28",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "The Place",
+   "label": "Movie"
+  },
+  {
    "id": 25576,
    "slug": "immortal-songs-singing-the-legend",
    "date": "2026-11-28",
@@ -1213,6 +1231,42 @@
     10
    ],
    "tz": "Asia/Seoul",
+   "title": "Running Man",
+   "label": "Episode 829"
+  },
+  {
+   "id": 51647,
+   "slug": "2-days-1-night-season-4",
+   "date": "2026-11-29",
+   "time": [
+    1,
+    15
+   ],
+   "tz": "Asia/Seoul",
+   "title": "2 Days & 1 Night Season 4",
+   "label": "Episode 352"
+  },
+  {
+   "id": 808296,
+   "slug": "the-village-barber-season-2",
+   "date": "2026-11-29",
+   "time": [
+    2,
+    45
+   ],
+   "tz": "Asia/Seoul",
+   "title": "The Village Barber Season 2",
+   "label": "Episode 1"
+  },
+  {
+   "id": 803410,
+   "slug": "sarangi-onda",
+   "date": "2026-11-29",
+   "time": [
+    3,
+    0
+   ],
+   "tz": "Asia/Seoul",
    "title": "Love on the Menu",
    "label": "Episode 35"
   },
@@ -1345,20 +1399,8 @@
     0
    ],
    "tz": "Asia/Seoul",
-   "title": "The Devil's Plan B",
-   "label": "Episode 5 - 6"
-  },
-  {
-   "id": 796888,
-   "slug": "substitute-college-entrance-exam",
-   "date": "2026-11-30",
-   "time": [
-    1,
-    0
-   ],
-   "tz": "Asia/Seoul",
    "title": "The Substitute",
-   "label": "Episode 4 - 3"
+   "label": "Episode 3 - 4"
   },
   {
    "id": 788924,
@@ -1910,6 +1952,18 @@
    "label": "Episode 348"
   },
   {
+   "id": 815268,
+   "slug": "the-smile-clinic",
+   "date": "2026-12-03",
+   "time": [
+    0,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "The Smile Clinic",
+   "label": "Episode 1"
+  },
+  {
    "id": 812406,
    "slug": "changing-majors-season-9",
    "date": "2026-12-03",
@@ -2172,6 +2226,18 @@
    "tz": "Asia/Seoul",
    "title": "Wintertime",
    "label": "Episode 3 - 4"
+  },
+  {
+   "id": 815270,
+   "slug": "run-together",
+   "date": "2026-12-03",
+   "time": [
+    18,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Run Together",
+   "label": "Episode 1 - 2"
   },
   {
    "id": 758801,
@@ -3990,6 +4056,16 @@
    "predicted": true
   },
   {
+   "id": 815264,
+   "slug": "stan-tomorrow-x-together",
+   "date": "2026-11-20",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Stan [Tomorrow x Together]",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 815098,
    "slug": "the-detox-project",
    "date": "2026-11-20",
@@ -4046,16 +4122,6 @@
    "time": null,
    "tz": "Asia/Seoul",
    "title": "My Sibling's Romance Season 2",
-   "label": "Premiere",
-   "predicted": true
-  },
-  {
-   "id": 808296,
-   "slug": "the-village-barber-season-2",
-   "date": "2026-11-29",
-   "time": null,
-   "tz": "Asia/Seoul",
-   "title": "The Village Barber Season 2",
    "label": "Premiere",
    "predicted": true
   }
@@ -5431,6 +5497,26 @@
    "movie": true
   },
   {
+   "id": 815298,
+   "slug": "arctic-sunrise",
+   "date": "2026-11-06",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Arctic Sunrise",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1801697,
+    "title": "Arctic Sunrise",
+    "overview": "",
+    "poster": null,
+    "backdrop": null,
+    "runtime": 0,
+    "genres": [],
+    "release_date": "2026-11-06"
+   }
+  },
+  {
    "id": 798824,
    "slug": "enzai-no-tsukuri-kata",
    "date": "2026-11-06",
@@ -5459,6 +5545,26 @@
    "title": "Kamen Rider Kabuto 20th: Ten wo Tsunagu Mono",
    "label": "Movie Release",
    "movie": true
+  },
+  {
+   "id": 815296,
+   "slug": "monsaro",
+   "date": "2026-11-06",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Monsaro",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1801717,
+    "title": "Monsaro",
+    "overview": "",
+    "poster": null,
+    "backdrop": null,
+    "runtime": 0,
+    "genres": [],
+    "release_date": "2026-11-06"
+   }
   },
   {
    "id": 812006,
@@ -5513,6 +5619,29 @@
    "title": "Never Guilty",
    "label": "Movie Release",
    "movie": true
+  },
+  {
+   "id": 815232,
+   "slug": "shisei",
+   "date": "2026-11-13",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Shisei",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1823861,
+    "title": "Shisei",
+    "overview": "New adaptation of Junichiro Tanizaki short story. Seiji, a tattoo artist who returned to Japan following his father’s death, encounters Chisato—a woman who wanders the city streets barefoot. Captivated by Chisato, who lives desperately for the sake of her younger brother and her lover, Seiji becomes consumed by a burning desire to tattoo her back—an act that feels like a defiance against his own failing, illness-ridden body. Meanwhile, Seiji reconnects with his childhood friend, Takashi, who has been living a dissolute life. Together, Seiji, Takashi, and Chisato—who longs to shed her timid self and be reborn—embark on a journey, leaving everything else behind.",
+    "poster": "/4GD7hvB2OaIi5xLL6cv4adsHxZx.jpg",
+    "backdrop": "/lmv9g4ryefak8dB2z52D1KNw905.jpg",
+    "runtime": 94,
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "release_date": "2026-11-13"
+   }
   },
   {
    "id": 814772,
@@ -5739,6 +5868,28 @@
    }
   },
   {
+   "id": 815156,
+   "slug": "jari",
+   "date": "2026-11-29",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "The Place",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 732436,
+    "title": "Jari",
+    "overview": "Documentary filmed in the Jari Project area – multinational enclave, located between Pará and the then Federal Territory of Amapá, on the occasion of the visit made to the Project by the Parliamentary Commission of Inquiry about the devastation of the Amazon. Jari is the largest known land occupation in the Amazon, and probably the largest in the world, to belong to a single owner, the American millionaire Daniel Keith Ludwig.",
+    "poster": "/b4pNJ6YA117bnIhb1ymHSEKBCr2.jpg",
+    "backdrop": null,
+    "runtime": 59,
+    "genres": [
+     "Documentary"
+    ],
+    "release_date": "1979-05-07"
+   }
+  },
+  {
    "id": 809790,
    "slug": "love-and-wifi-in-the-palace",
    "date": "2026-12-01",
@@ -5817,6 +5968,53 @@
    }
   },
   {
+   "id": 815234,
+   "slug": "vivant",
+   "date": "2026-12-01",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Vivant",
+   "label": "Expected Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1653140,
+    "title": "VIVANT",
+    "overview": "",
+    "poster": "/6OJ7DfMwC7FbibWO8zIniBwv6Ox.jpg",
+    "backdrop": "/nmU1PK4z1YnVJ4hz7ivz3oYmAoM.jpg",
+    "runtime": 148,
+    "genres": [
+     "Action",
+     "Adventure",
+     "TV Movie",
+     "Drama"
+    ],
+    "release_date": "2026-12-04"
+   }
+  },
+  {
+   "id": 815238,
+   "slug": "raiden",
+   "date": "2026-12-01",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Raiden",
+   "label": "Expected Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 526743,
+    "title": "Raiden",
+    "overview": "Based on the comic book series by Tadashi Ichinose and Kyouta Kita.",
+    "poster": "/cc6MYQNEPtuKvba8bnQmCo9nFD2.jpg",
+    "backdrop": null,
+    "runtime": 89,
+    "genres": [
+     "Drama"
+    ],
+    "release_date": "1994-05-08"
+   }
+  },
+  {
    "id": 811914,
    "slug": "super-space-sheriff-gavan-infinity-vs-raiya",
    "date": "2026-12-01",
@@ -5838,6 +6036,29 @@
      "Science Fiction"
     ],
     "release_date": "2026-12-11"
+   }
+  },
+  {
+   "id": 815228,
+   "slug": "the-man-in-the-middle",
+   "date": "2026-12-01",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "The Man in the Middle",
+   "label": "Expected Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 111752,
+    "title": "Man in the Middle",
+    "overview": "In a remote jungle outpost in the Far Eastern theater of World War II, a hotheaded American soldier murders an allied British sergeant in cold blood. Stalwart American Lt. Colonel Barney Adams (Mitchum) is dispatched to defend him in the ensuing court martial. But when Lt. Adams starts encountering roadblocks in his search for evidence, and his key witnesses start disappearing one after another, he soon realizes he's merely a pawn in a mysterious conspiracy that could extend to the highest levels of military power.",
+    "poster": "/hewhniTiTFtcEAqz70hppZ05PGv.jpg",
+    "backdrop": "/g6Wz2GwGzQRYwXcc5tDiFSG5aGx.jpg",
+    "runtime": 93,
+    "genres": [
+     "War",
+     "Drama"
+    ],
+    "release_date": "1964-01-27"
    }
   },
   {
@@ -6118,6 +6339,30 @@
    "movie": true
   },
   {
+   "id": 815250,
+   "slug": "ultraman-teo-the-movie-the-wrath-of-menessias",
+   "date": "2027-02-01",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Ultraman Teo the Movie: The Wrath of Menessias",
+   "label": "Expected Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1844992,
+    "title": "Ultraman Teo the Movie: The Wrath of Menessias",
+    "overview": "",
+    "poster": "/3WUGuAML9rFE81jxHUzSGodF6Q.jpg",
+    "backdrop": "/6ZNkpKvyGzOTUTaD7l3OL0OOtvJ.jpg",
+    "runtime": 0,
+    "genres": [
+     "Action",
+     "Drama",
+     "Science Fiction"
+    ],
+    "release_date": "2027-02-23"
+   }
+  },
+  {
    "id": 809472,
    "slug": "1-litre-of-tears",
    "date": "2027-02-01",
@@ -6385,17 +6630,17 @@
    "type": "TV Program",
    "premiere": "Jul 11, 2010 - ?"
   },
-  "25572": {
-   "native": "슈퍼맨이 돌아왔다",
-   "network": "KBS2",
-   "type": "TV Program",
-   "premiere": "Nov 3, 2013 - ?"
-  },
   "25568": {
    "native": "아는형님",
    "network": "jTBC",
    "type": "TV Program",
    "premiere": "Dec 5, 2015 - ?"
+  },
+  "25572": {
+   "native": "슈퍼맨이 돌아왔다",
+   "network": "KBS2",
+   "type": "TV Program",
+   "premiere": "Nov 3, 2013 - ?"
   },
   "25576": {
    "native": "불후의 명곡: 전설을 노래하다",
@@ -6487,6 +6732,12 @@
    "type": "TV Program",
    "premiere": "Oct 25, 2019 - ?"
   },
+  "51647": {
+   "native": "1박 2일 시즌4",
+   "network": "KBS2",
+   "type": "TV Program",
+   "premiere": "Dec 8, 2019 - ?"
+  },
   "64803": {
    "native": "아홉수 우리들",
    "network": "MBC",
@@ -6523,15 +6774,15 @@
    "type": "Drama",
    "premiere": ""
   },
-  "705741": {
-   "native": "고래별",
-   "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
-  },
   "710617": {
    "native": "현혹",
    "network": "Disney+",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "705741": {
+   "native": "고래별",
+   "network": "tvN",
    "type": "Drama",
    "premiere": ""
   },
@@ -6689,7 +6940,7 @@
    "native": "豊臣兄弟！",
    "network": "NHK",
    "type": "Drama",
-   "premiere": "Jan 4, 2026 - ?"
+   "premiere": "Jan 4, 2026 - Dec 13, 2026"
   },
   "767017": {
    "native": "신의 구슬",
@@ -6883,21 +7134,27 @@
    "type": "Drama",
    "premiere": "Nov 20, 2026 - ?"
   },
+  "789916": {
+   "native": "ゴールデンストーンズ",
+   "network": "NTV",
+   "type": "TV Program",
+   "premiere": "Apr 6, 2025 - ?"
+  },
   "790120": {
    "native": "나를 충전해줘",
    "network": "Netflix",
    "type": "Drama",
    "premiere": "Oct 9, 2026"
   },
-  "791822": {
-   "native": "각성",
-   "network": "SBS",
-   "type": "Drama",
-   "premiere": ""
-  },
   "792446": {
    "native": "하렘의 남자들",
    "network": "Netflix",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "791822": {
+   "native": "각성",
+   "network": "SBS",
    "type": "Drama",
    "premiere": ""
   },
@@ -7399,6 +7656,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "808710": {
+   "native": "Aぇ! groupのQ＆Aぇ!",
+   "network": "Fuji TV",
+   "type": "TV Program",
+   "premiere": "Oct 13, 2025 - ?"
+  },
   "808742": {
    "native": "UFP",
    "network": "",
@@ -7410,12 +7673,6 @@
    "network": "BS-TBS",
    "type": "Drama",
    "premiere": "Oct 1, 2026 - ?"
-  },
-  "808710": {
-   "native": "Aぇ! groupのQ＆Aぇ!",
-   "network": "Fuji TV",
-   "type": "TV Program",
-   "premiere": "Oct 13, 2025 - ?"
   },
   "809140": {
    "native": "あなたを殺す旅 シーズン２",
@@ -7582,6 +7839,12 @@
   "810736": {
    "native": "미스터 바코드",
    "network": "SBS",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "810808": {
+   "native": "연대보증 로맨스",
+   "network": "",
    "type": "Drama",
    "premiere": ""
   },
@@ -7769,7 +8032,7 @@
    "native": "ハイド&シーク 0秒前の彼女",
    "network": "NTV",
    "type": "Drama",
-   "premiere": "Oct 4, 2026 - ?"
+   "premiere": "Oct 4, 2026 - Dec 6, 2026"
   },
   "812052": {
    "native": "ユージニア",
@@ -8905,6 +9168,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "815156": {
+   "native": "자리",
+   "network": "",
+   "type": "Movie",
+   "premiere": ""
+  },
   "815204": {
    "native": "トークサバイバー シーズン4",
    "network": "Netflix",
@@ -8925,7 +9194,7 @@
   },
   "815214": {
    "native": "元カレの猫を、預かりまして。2",
-   "network": "Fuji TV , Tokai TV ,",
+   "network": "Fuji TV Tokai TV",
    "type": "Drama",
    "premiere": ""
   },
@@ -8949,7 +9218,85 @@
   },
   "815224": {
    "native": "そんなに言うなら抱いてやる",
-   "network": "MBS , TVK ,",
+   "network": "MBS TVK",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815234": {
+   "native": "VIVANT",
+   "network": "",
+   "type": "Movie",
+   "premiere": ""
+  },
+  "815246": {
+   "native": "週刊連載Fの大罪",
+   "network": "Fuji TV , Kansai TV ,",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815248": {
+   "native": "黒崎くんの言いなりになんてならない Season2",
+   "network": "FOD",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815252": {
+   "native": "復讐の追憶",
+   "network": "NHK",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815254": {
+   "native": "アンガー0 ～怒曜ワイド劇場～",
+   "network": "TV Asahi",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815256": {
+   "native": "地検のS",
+   "network": "TV Aichi , TV Hokkaido , TV Osaka , TV Setouchi , TV Tokyo , TVQ Kyushu Broadcasting ,",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815264": {
+   "native": "STAN [TOMORROW X TOGETHER]",
+   "network": "Mnet",
+   "type": "TV Program",
+   "premiere": "Nov 20, 2026"
+  },
+  "815268": {
+   "native": "스마일 클리닉",
+   "network": "COUPANG TV",
+   "type": "TV Program",
+   "premiere": ""
+  },
+  "815270": {
+   "native": "런투게더",
+   "network": "Wavve",
+   "type": "TV Program",
+   "premiere": ""
+  },
+  "815276": {
+   "native": "왕따, 모두의 최애가 되다",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815278": {
+   "native": "갬블러 VS. 초능력자",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815280": {
+   "native": "저승재판소 : 마지막 10분을 드립니다",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815310": {
+   "native": "ハイド＆シーク 0秒前の彼女 Season2",
+   "network": "Hulu",
    "type": "Drama",
    "premiere": ""
   }

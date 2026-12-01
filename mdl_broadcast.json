@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-11-30T11:33:15Z",
+ "fetched_utc": "2026-12-01T04:43:44Z",
  "episodes": [
   {
    "id": 766049,
@@ -118,20 +118,32 @@
     0
    ],
    "tz": "Asia/Tokyo",
-   "title": "Blue Bloom",
-   "label": "Episode 21"
+   "title": "Emergency Room 24 Hours Season 6",
+   "label": "Episode 8"
   },
   {
    "id": 812154,
    "slug": "minamida-minami-bengoshi-wa-tensaihada",
    "date": "2026-11-30",
    "time": [
-    8,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
    "title": "Extraordinary Attorney Minami",
    "label": "Episode 7"
+  },
+  {
+   "id": 810886,
+   "slug": "ao-no-hana-utsuwa-no-mori",
+   "date": "2026-11-30",
+   "time": [
+    7,
+    45
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Blue Bloom",
+   "label": "Episode 21"
   },
   {
    "id": 812364,
@@ -235,18 +247,6 @@
    "date": "2026-12-01",
    "time": [
     4,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Human Gourmentary Omoumai Mise",
-   "label": "Episode 238"
-  },
-  {
-   "id": 809166,
-   "slug": "kidnap-game",
-   "date": "2026-12-01",
-   "time": [
-    6,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -1258,6 +1258,54 @@
     0
    ],
    "tz": "Asia/Seoul",
+   "title": "Table Tales",
+   "label": "Episode 69"
+  },
+  {
+   "id": 782350,
+   "slug": "hidden-eye",
+   "date": "2026-11-30",
+   "time": [
+    5,
+    10
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Hidden Eye",
+   "label": "Episode 112"
+  },
+  {
+   "id": 811490,
+   "slug": "eommaga-michyeosseoyo",
+   "date": "2026-11-30",
+   "time": [
+    5,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Mission: Mompossible",
+   "label": "Episode 46"
+  },
+  {
+   "id": 811474,
+   "slug": "malja-show",
+   "date": "2026-11-30",
+   "time": [
+    6,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Malja Show",
+   "label": "Episode 46"
+  },
+  {
+   "id": 776133,
+   "slug": "crash-season-2",
+   "date": "2026-11-30",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
    "title": "Crash Season 2: Fury Road",
    "label": "Episode 5"
   },
@@ -1321,18 +1369,6 @@
   {
    "id": 722677,
    "slug": "lee-mu-jin-service",
-   "date": "2026-12-01",
-   "time": [
-    3,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Lee Mu Jin Service",
-   "label": "Episode 245"
-  },
-  {
-   "id": 757079,
-   "slug": "salon-drip-season-2",
    "date": "2026-12-01",
    "time": [
     3,
@@ -1484,7 +1520,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Style Wars",
-   "label": "Episode 8 - 7"
+   "label": "Episode 7 - 8"
   },
   {
    "id": 812516,
@@ -2024,7 +2060,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "My Sibling's Romance Season 2",
-   "label": "Episode 3"
+   "label": "Episode 3 - 4"
   },
   {
    "id": 809180,
@@ -6813,12 +6849,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "757079": {
-   "native": "살롱드립 시즌2",
-   "network": "",
-   "type": "TV Program",
-   "premiere": "Aug 8, 2023 - ?"
-  },
   "758801": {
    "native": "할명수 시즌2",
    "network": "jTBC",
@@ -6945,6 +6975,12 @@
    "type": "TV Program",
    "premiere": "Jun 21, 2024 - ?"
   },
+  "782350": {
+   "native": "히든아이",
+   "network": "MBC every1",
+   "type": "TV Program",
+   "premiere": "Aug 5, 2024 - ?"
+  },
   "782626": {
    "native": "뜨거운 안녕",
    "network": "tvN",
@@ -7051,19 +7087,19 @@
    "native": "굿파트너 시즌2",
    "network": "SBS",
    "type": "Drama",
-   "premiere": "Nov 20, 2026 - ?"
-  },
-  "790120": {
-   "native": "나를 충전해줘",
-   "network": "Netflix",
-   "type": "Drama",
-   "premiere": "Oct 9, 2026"
+   "premiere": "Nov 20, 2026 - Jan 9, 2027"
   },
   "789916": {
    "native": "ゴールデンストーンズ",
    "network": "NTV",
    "type": "TV Program",
    "premiere": "Apr 6, 2025 - ?"
+  },
+  "790120": {
+   "native": "나를 충전해줘",
+   "network": "Netflix",
+   "type": "Drama",
+   "premiere": "Oct 9, 2026"
   },
   "791822": {
    "native": "각성",
@@ -7831,13 +7867,19 @@
    "native": "会社員",
    "network": "NHK",
    "type": "Drama",
-   "premiere": "Oct 13, 2026 - ?"
+   "premiere": "Oct 13, 2026 - Dec 1, 2026"
   },
   "811464": {
    "native": "なぎさの進化論",
    "network": "NHK",
    "type": "Drama",
    "premiere": ""
+  },
+  "811474": {
+   "native": "말자쇼",
+   "network": "KBS2",
+   "type": "TV Program",
+   "premiere": "Jan 19, 2026 - ?"
   },
   "811482": {
    "native": "세컨드 플레이트",
@@ -8691,14 +8733,14 @@
    "type": "Drama",
    "premiere": "Oct 31, 2026"
   },
-  "814418": {
-   "native": "女優失格",
+  "814420": {
+   "native": "アンメット ある脳外科医の日記 シーズン2",
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": ""
   },
-  "814420": {
-   "native": "アンメット ある脳外科医の日記 シーズン2",
+  "814418": {
+   "native": "女優失格",
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": ""
@@ -8760,6 +8802,12 @@
   "814560": {
    "native": "あたしゃ川尻こだまだよ",
    "network": "NTV",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "814562": {
+   "native": "わたしたちは無痛恋愛がしたい",
+   "network": "Amazon Prime",
    "type": "Drama",
    "premiere": ""
   },

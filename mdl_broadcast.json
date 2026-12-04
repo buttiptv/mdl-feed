@@ -1,176 +1,41 @@
 {
- "fetched_utc": "2026-12-03T16:35:15Z",
+ "fetched_utc": "2026-12-04T13:44:49Z",
  "episodes": [
-  {
-   "id": 805084,
-   "slug": "my-crazy-feminist-girlfriend",
-   "date": "2026-12-02",
-   "time": null,
-   "tz": "Asia/Tokyo",
-   "title": "My Crazy Feminist Girlfriend",
-   "label": "Movie"
-  },
-  {
-   "id": 812156,
-   "slug": "dekiai-kareshi-no-tsukurikata-se-kara-honmei-ni-naru-onnanoko-no-hanashi",
-   "date": "2026-12-02",
-   "time": [
-    7,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Dekiai Kareshi no Tsukurikata: Se kara Honmei ni Naru Onna no Ko no Hanashi",
-   "label": "Episode 10"
-  },
-  {
-   "id": 797384,
-   "slug": "nino-nanoni",
-   "date": "2026-12-02",
-   "time": [
-    7,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Nino Nanoni",
-   "label": "Episode 42"
-  },
-  {
-   "id": 814886,
-   "slug": "shonei-the-sun-will-rise-again",
-   "date": "2026-12-02",
-   "time": [
-    7,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Shonei: The Sun Will Rise Again",
-   "label": "Episode 5"
-  },
-  {
-   "id": 803562,
-   "slug": "merry-berry-love",
-   "date": "2026-12-02",
-   "time": [
-    8,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Merry Berry Love",
-   "label": "Episode 9"
-  },
-  {
-   "id": 810886,
-   "slug": "ao-no-hana-utsuwa-no-mori",
-   "date": "2026-12-02",
-   "time": [
-    8,
-    45
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Blue Bloom",
-   "label": "Episode 23"
-  },
-  {
-   "id": 774383,
-   "slug": "itajum",
-   "date": "2026-12-02",
-   "time": [
-    9,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Itajum!",
-   "label": "Episode 126"
-  },
-  {
-   "id": 812478,
-   "slug": "komugi-to-butter-to-fukushu-to",
-   "date": "2026-12-02",
-   "time": [
-    9,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "The Reborn Baker's Recipe for Revenge",
-   "label": "Episode 9"
-  },
-  {
-   "id": 693729,
-   "slug": "talk-queens",
-   "date": "2026-12-02",
-   "time": [
-    10,
-    45
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Talk Queens",
-   "label": "Episode 216"
-  },
-  {
-   "id": 812292,
-   "slug": "when-it-rains-it-pours-season-2-mellow-rain",
-   "date": "2026-12-02",
-   "time": [
-    11,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "When It Rains, It Pours Season 2: Mellow Rain",
-   "label": "Episode 5"
-  },
-  {
-   "id": 812458,
-   "slug": "watashi-ga-anata-to-iru-riyu-2-guam-wo-otozureta-8-nin-no-danjo-no-10-kakan",
-   "date": "2026-12-02",
-   "time": [
-    11,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Watashi ga Anata to Iru Riyu Season 2: Guam wo Otozureta 8 Nin no Danjo no 10 Kakan",
-   "label": "Episode 9"
-  },
-  {
-   "id": 812142,
-   "slug": "kamen-kyoshi-tsuma-wo-nakushita-sono-hi-kara",
-   "date": "2026-12-02",
-   "time": [
-    11,
-    25
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "The Teacher behind the Mask",
-   "label": "Episode 9"
-  },
-  {
-   "id": 806390,
-   "slug": "nika-game",
-   "date": "2026-12-02",
-   "time": [
-    12,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Nika Game",
-   "label": "Episode 58"
-  },
-  {
-   "id": 793250,
-   "slug": "blossom",
-   "date": "2026-12-02",
-   "time": [
-    18,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Blossom",
-   "label": "Episode 49"
-  },
   {
    "id": 810204,
    "slug": "my-sister-s-boyfriend",
    "date": "2026-12-03",
    "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "My Sister's Boyfriend",
+   "label": "Movie"
+  },
+  {
+   "id": 812760,
+   "slug": "ame-no-etranger",
+   "date": "2026-12-03",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Ame no Etranger",
+   "label": "Movie"
+  },
+  {
+   "id": 815234,
+   "slug": "vivant",
+   "date": "2026-12-03",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Vivant",
+   "label": "Movie"
+  },
+  {
+   "id": 807616,
+   "slug": "kurotani-tomoka-oniwa-tsukurimasu",
+   "date": "2026-12-03",
+   "time": [
+    6,
+    0
+   ],
    "tz": "Asia/Tokyo",
    "title": "Happy Gardening Life",
    "label": "Episode 88"
@@ -272,6 +137,18 @@
    "label": "Episode 9"
   },
   {
+   "id": 813288,
+   "slug": "quiz-from-god",
+   "date": "2026-12-03",
+   "time": [
+    10,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Quiz from God",
+   "label": "Episode 5 - 4"
+  },
+  {
    "id": 812164,
    "slug": "life-trade",
    "date": "2026-12-03",
@@ -352,6 +229,42 @@
     30
    ],
    "tz": "Asia/Tokyo",
+   "title": "Kanojo no Imoto: Yuwaku Darake no Sankaku Kankei",
+   "label": "Episode 10"
+  },
+  {
+   "id": 814462,
+   "slug": "one-for-all-all-for-murder",
+   "date": "2026-12-03",
+   "time": [
+    11,
+    30
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "One for All, All for Murder",
+   "label": "Episode 1"
+  },
+  {
+   "id": 813824,
+   "slug": "ebidan-necchu-genjibu-house",
+   "date": "2026-12-03",
+   "time": [
+    12,
+    20
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "EBiDAN Necchu! Genjibu House",
+   "label": "Episode 10"
+  },
+  {
+   "id": 793250,
+   "slug": "blossom",
+   "date": "2026-12-03",
+   "time": [
+    18,
+    0
+   ],
+   "tz": "Asia/Tokyo",
    "title": "Blossom",
    "label": "Episode 50"
   },
@@ -398,30 +311,6 @@
    "time": [
     8,
     0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Lost 10",
-   "label": "Episode 8"
-  },
-  {
-   "id": 812762,
-   "slug": "dekiai-jitsu-wa-saikyo-hero",
-   "date": "2026-12-04",
-   "time": [
-    9,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Dekiai: Jitsu wa, Saikyo Hero",
-   "label": "Episode 6"
-  },
-  {
-   "id": 811816,
-   "slug": "sanada-juyushi-shadows-of-the-ten-ninja",
-   "date": "2026-12-04",
-   "time": [
-    9,
-    15
    ],
    "tz": "Asia/Tokyo",
    "title": "Shadows of the Ten Ninja",
@@ -1004,244 +893,172 @@
    "label": "Episode 53"
   },
   {
-   "id": 809798,
-   "slug": "style-wars",
-   "date": "2026-12-02",
-   "time": [
-    2,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Style Wars",
-   "label": "Episode 7 - 8"
-  },
-  {
-   "id": 812516,
-   "slug": "the-great-escape-the-story-season-2",
-   "date": "2026-12-02",
-   "time": [
-    4,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "The Great Escape: Urban Legends",
-   "label": "Episode 1"
-  },
-  {
-   "id": 813878,
-   "slug": "idol-till-i-die-season-2",
-   "date": "2026-12-02",
-   "time": [
-    5,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Idol Till I Die: Reboot",
-   "label": "Episode 2"
-  },
-  {
-   "id": 809180,
-   "slug": "gajok-gwangye-jeungmyeongseo",
-   "date": "2026-12-02",
-   "time": [
-    5,
-    5
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Family Register",
-   "label": "Episode 93"
-  },
-  {
-   "id": 810734,
-   "slug": "yokmangui-deot",
-   "date": "2026-12-02",
-   "time": [
-    5,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "A Trap Called Desire",
-   "label": "Episode 70"
-  },
-  {
-   "id": 813976,
-   "slug": "when-our-kids-fall-in-love-season-3",
-   "date": "2026-12-02",
-   "time": [
-    6,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "When Our Kids Fall in Love Season 3",
-   "label": "Episode 4"
-  },
-  {
-   "id": 814144,
-   "slug": "reversed-lovers",
-   "date": "2026-12-02",
-   "time": [
-    6,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Reversed Lovers",
-   "label": "Episode 2"
-  },
-  {
-   "id": 811490,
-   "slug": "eommaga-michyeosseoyo",
-   "date": "2026-12-02",
-   "time": [
-    6,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Mission: Mompossible",
-   "label": "Episode 48"
-  },
-  {
-   "id": 25572,
-   "slug": "the-return-of-superman",
-   "date": "2026-12-02",
-   "time": [
-    6,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "The Return of Superman",
-   "label": "Episode 645"
-  },
-  {
-   "id": 739999,
-   "slug": "yoo-quiz-on-the-block-season-4",
-   "date": "2026-12-02",
-   "time": [
-    6,
-    40
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Yoo Quiz on the Block Season 4",
-   "label": "Episode 209"
-  },
-  {
-   "id": 750527,
-   "slug": "talk-pawon-25-o-clock",
-   "date": "2026-12-02",
-   "time": [
-    6,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Talk Pawon 25 O'Clock",
-   "label": "Episode 235"
-  },
-  {
-   "id": 807136,
-   "slug": "nain-tu-sikseu",
-   "date": "2026-12-02",
+   "id": 812198,
+   "slug": "aibo-season-25",
+   "date": "2026-12-09",
    "time": [
     7,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Nine to Six",
-   "label": "Episode 3"
+   "tz": "Asia/Tokyo",
+   "title": "Aibo Season 25",
+   "label": "Episode 7"
   },
   {
-   "id": 813906,
-   "slug": "sound-track",
-   "date": "2026-12-02",
+   "id": 797384,
+   "slug": "nino-nanoni",
+   "date": "2026-12-09",
    "time": [
     7,
-    50
+    0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Sound:Track",
-   "label": "Episode 4"
+   "tz": "Asia/Tokyo",
+   "title": "Nino Nanoni",
+   "label": "Episode 42"
   },
   {
-   "id": 813914,
-   "slug": "saundeu-teuraek-bai-sseommeo",
-   "date": "2026-12-02",
+   "id": 812156,
+   "slug": "dekiai-kareshi-no-tsukurikata-se-kara-honmei-ni-naru-onnanoko-no-hanashi",
+   "date": "2026-12-09",
    "time": [
     7,
-    50
+    0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Sound:Track - Bye, Summer",
-   "label": "Episode 1"
+   "tz": "Asia/Tokyo",
+   "title": "Dekiai Kareshi no Tsukurikata: Se kara Honmei ni Naru Onna no Ko no Hanashi",
+   "label": "Episode 11"
   },
   {
-   "id": 813434,
-   "slug": "kickflip-comeback-stage-kick-off-the-wall-pt-1",
-   "date": "2026-12-02",
+   "id": 812118,
+   "slug": "politica-lupin",
+   "date": "2026-12-09",
    "time": [
     8,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "KickFlip Comeback Stage: Kick off the Wall Pt.1",
+   "tz": "Asia/Tokyo",
+   "title": "PoliticaLupin",
    "label": "Episode 9"
   },
   {
-   "id": 793070,
-   "slug": "what-a-boss-wants",
-   "date": "2026-12-02",
+   "id": 803562,
+   "slug": "merry-berry-love",
+   "date": "2026-12-09",
    "time": [
     8,
-    20
+    0
    ],
-   "tz": "Asia/Seoul",
-   "title": "What a Boss Wants",
-   "label": "Episode 7"
+   "tz": "Asia/Tokyo",
+   "title": "Merry Berry Love",
+   "label": "Episode 10"
   },
   {
-   "id": 25919,
-   "slug": "radio-star",
-   "date": "2026-12-02",
+   "id": 810886,
+   "slug": "ao-no-hana-utsuwa-no-mori",
+   "date": "2026-12-09",
    "time": [
     8,
-    30
+    45
    ],
-   "tz": "Asia/Seoul",
-   "title": "Radio Star",
-   "label": "Episode 992"
+   "tz": "Asia/Tokyo",
+   "title": "Blue Bloom",
+   "label": "Episode 27"
   },
   {
-   "id": 782626,
-   "slug": "asura-balbalta",
-   "date": "2026-12-02",
-   "time": [
-    8,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Happy Anding",
-   "label": "Episode 7"
-  },
-  {
-   "id": 814180,
-   "slug": "lovers-of-joseon-season-5",
-   "date": "2026-12-02",
+   "id": 774383,
+   "slug": "itajum",
+   "date": "2026-12-09",
    "time": [
     9,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Lovers of Joseon Season 5",
-   "label": "Episode 9"
+   "tz": "Asia/Tokyo",
+   "title": "Itajum!",
+   "label": "Episode 127"
   },
   {
-   "id": 49125,
-   "slug": "new-item-release-convenience-store-restaurant",
-   "date": "2026-12-02",
+   "id": 812478,
+   "slug": "komugi-to-butter-to-fukushu-to",
+   "date": "2026-12-09",
    "time": [
-    10,
+    9,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Convenience Store Restaurant",
-   "label": "Episode 348"
+   "tz": "Asia/Tokyo",
+   "title": "The Reborn Baker's Recipe for Revenge",
+   "label": "Episode 10"
+  },
+  {
+   "id": 693729,
+   "slug": "talk-queens",
+   "date": "2026-12-09",
+   "time": [
+    10,
+    15
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Talk Queens",
+   "label": "Episode 217"
+  },
+  {
+   "id": 812292,
+   "slug": "when-it-rains-it-pours-season-2-mellow-rain",
+   "date": "2026-12-09",
+   "time": [
+    11,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "When It Rains, It Pours Season 2: Mellow Rain",
+   "label": "Episode 6"
+  },
+  {
+   "id": 812458,
+   "slug": "watashi-ga-anata-to-iru-riyu-2-guam-wo-otozureta-8-nin-no-danjo-no-10-kakan",
+   "date": "2026-12-09",
+   "time": [
+    11,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Watashi ga Anata to Iru Riyu Season 2: Guam wo Otozureta 8 Nin no Danjo no 10 Kakan",
+   "label": "Episode 10"
+  },
+  {
+   "id": 812142,
+   "slug": "kamen-kyoshi-tsuma-wo-nakushita-sono-hi-kara",
+   "date": "2026-12-09",
+   "time": [
+    11,
+    25
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "The Teacher behind the Mask",
+   "label": "Episode 10"
+  },
+  {
+   "id": 806390,
+   "slug": "nika-game",
+   "date": "2026-12-09",
+   "time": [
+    12,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Nika Game",
+   "label": "Episode 59"
+  },
+  {
+   "id": 793250,
+   "slug": "blossom",
+   "date": "2026-12-09",
+   "time": [
+    18,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Blossom",
+   "label": "Episode 54"
   },
   {
    "id": 815268,
@@ -1508,6 +1325,18 @@
    "label": "Episode 3 - 4"
   },
   {
+   "id": 815270,
+   "slug": "run-together",
+   "date": "2026-12-03",
+   "time": [
+    21,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Run Together",
+   "label": "Episode 1 - 2"
+  },
+  {
    "id": 815338,
    "slug": "just-makeup-season-2",
    "date": "2026-12-04",
@@ -1541,7 +1370,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "My Sibling's Romance Season 2",
-   "label": "Episode 3 - 4"
+   "label": "Episode 4 - 3"
   },
   {
    "id": 809180,
@@ -1622,54 +1451,6 @@
    "time": [
     7,
     50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "The Perfect Lie",
-   "label": "Episode 11"
-  },
-  {
-   "id": 789878,
-   "slug": "good-partner-season-2",
-   "date": "2026-12-04",
-   "time": [
-    7,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Good Partner Season 2",
-   "label": "Episode 5"
-  },
-  {
-   "id": 811440,
-   "slug": "geumtaneun-geumyoil",
-   "date": "2026-12-04",
-   "time": [
-    8,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Geumtaneun Geumyoil",
-   "label": "Episode 48"
-  },
-  {
-   "id": 25744,
-   "slug": "i-live-alone",
-   "date": "2026-12-04",
-   "time": [
-    9,
-    10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "I Live Alone",
-   "label": "Episode 676"
-  },
-  {
-   "id": 812316,
-   "slug": "my-genie-secretary",
-   "date": "2026-12-04",
-   "time": [
-    9,
-    10
    ],
    "tz": "Asia/Seoul",
    "title": "My Genie Secretary",
@@ -2045,7 +1826,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "One of a Kind Romance",
-   "label": "Episode 10 - 9"
+   "label": "Episode 9 - 10"
   },
   {
    "id": 809180,
@@ -2180,6 +1961,18 @@
    "label": "Episode 194"
   },
   {
+   "id": 813604,
+   "slug": "contract-marriage",
+   "date": "2026-12-07",
+   "time": [
+    8,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Contract Marriage",
+   "label": "Episode 11"
+  },
+  {
    "id": 814178,
    "slug": "trot-kitchen-the-running-dinner-show",
    "date": "2026-12-07",
@@ -2276,6 +2069,18 @@
    "label": "Episode 10"
   },
   {
+   "id": 810918,
+   "slug": "whenever-possible-season-5",
+   "date": "2026-12-08",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Whenever Possible Season 5",
+   "label": "Episode 17"
+  },
+  {
    "id": 813412,
    "slug": "jeonseorui-sanae",
    "date": "2026-12-08",
@@ -2346,6 +2151,258 @@
    "tz": "Asia/Seoul",
    "title": "Same Bed, Different Dreams Season 2: You Are My Destiny",
    "label": "Episode 465"
+  },
+  {
+   "id": 45693,
+   "slug": "i-m-live",
+   "date": "2026-12-08",
+   "time": [
+    23,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "I'm Live",
+   "label": "Episode 448"
+  },
+  {
+   "id": 809798,
+   "slug": "style-wars",
+   "date": "2026-12-09",
+   "time": [
+    2,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Style Wars",
+   "label": "Episode 9 - 10"
+  },
+  {
+   "id": 812516,
+   "slug": "the-great-escape-the-story-season-2",
+   "date": "2026-12-09",
+   "time": [
+    4,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "The Great Escape: Urban Legends",
+   "label": "Episode 2"
+  },
+  {
+   "id": 813878,
+   "slug": "idol-till-i-die-season-2",
+   "date": "2026-12-09",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Idol Till I Die: Reboot",
+   "label": "Episode 3"
+  },
+  {
+   "id": 809180,
+   "slug": "gajok-gwangye-jeungmyeongseo",
+   "date": "2026-12-09",
+   "time": [
+    5,
+    5
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Family Register",
+   "label": "Episode 98"
+  },
+  {
+   "id": 810734,
+   "slug": "yokmangui-deot",
+   "date": "2026-12-09",
+   "time": [
+    5,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "A Trap Called Desire",
+   "label": "Episode 75"
+  },
+  {
+   "id": 813976,
+   "slug": "when-our-kids-fall-in-love-season-3",
+   "date": "2026-12-09",
+   "time": [
+    6,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "When Our Kids Fall in Love Season 3",
+   "label": "Episode 5"
+  },
+  {
+   "id": 814144,
+   "slug": "reversed-lovers",
+   "date": "2026-12-09",
+   "time": [
+    6,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Reversed Lovers",
+   "label": "Episode 3"
+  },
+  {
+   "id": 811490,
+   "slug": "eommaga-michyeosseoyo",
+   "date": "2026-12-09",
+   "time": [
+    6,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Mission: Mompossible",
+   "label": "Episode 53"
+  },
+  {
+   "id": 25572,
+   "slug": "the-return-of-superman",
+   "date": "2026-12-09",
+   "time": [
+    6,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "The Return of Superman",
+   "label": "Episode 646"
+  },
+  {
+   "id": 739999,
+   "slug": "yoo-quiz-on-the-block-season-4",
+   "date": "2026-12-09",
+   "time": [
+    6,
+    40
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Yoo Quiz on the Block Season 4",
+   "label": "Episode 210"
+  },
+  {
+   "id": 750527,
+   "slug": "talk-pawon-25-o-clock",
+   "date": "2026-12-09",
+   "time": [
+    6,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Talk Pawon 25 O'Clock",
+   "label": "Episode 236"
+  },
+  {
+   "id": 807136,
+   "slug": "nain-tu-sikseu",
+   "date": "2026-12-09",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Nine to Six",
+   "label": "Episode 5"
+  },
+  {
+   "id": 813906,
+   "slug": "sound-track",
+   "date": "2026-12-09",
+   "time": [
+    7,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Sound:Track",
+   "label": "Episode 6"
+  },
+  {
+   "id": 813918,
+   "slug": "saundeu-teuraek-sillok",
+   "date": "2026-12-09",
+   "time": [
+    7,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Sound:Track - Chronicle",
+   "label": "Episode 1"
+  },
+  {
+   "id": 813434,
+   "slug": "kickflip-comeback-stage-kick-off-the-wall-pt-1",
+   "date": "2026-12-09",
+   "time": [
+    8,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "KickFlip Comeback Stage: Kick off the Wall Pt.1",
+   "label": "Episode 10"
+  },
+  {
+   "id": 793070,
+   "slug": "what-a-boss-wants",
+   "date": "2026-12-09",
+   "time": [
+    8,
+    20
+   ],
+   "tz": "Asia/Seoul",
+   "title": "What a Boss Wants",
+   "label": "Episode 9"
+  },
+  {
+   "id": 25919,
+   "slug": "radio-star",
+   "date": "2026-12-09",
+   "time": [
+    8,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Radio Star",
+   "label": "Episode 993"
+  },
+  {
+   "id": 782626,
+   "slug": "asura-balbalta",
+   "date": "2026-12-09",
+   "time": [
+    8,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Happy Anding",
+   "label": "Episode 9"
+  },
+  {
+   "id": 814180,
+   "slug": "lovers-of-joseon-season-5",
+   "date": "2026-12-09",
+   "time": [
+    9,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Lovers of Joseon Season 5",
+   "label": "Episode 10"
+  },
+  {
+   "id": 49125,
+   "slug": "new-item-release-convenience-store-restaurant",
+   "date": "2026-12-09",
+   "time": [
+    10,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Convenience Store Restaurant",
+   "label": "Episode 349"
   },
   {
    "id": 814186,
@@ -3538,12 +3595,42 @@
    "predicted": true
   },
   {
+   "id": 813914,
+   "slug": "saundeu-teuraek-bai-sseommeo",
+   "date": "2026-12-02",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Sound:Track - Bye, Summer",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 807922,
    "slug": "saranghaneun-jugeum",
    "date": "2026-12-03",
    "time": null,
    "tz": "Asia/Seoul",
    "title": "Lovely Death",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 814462,
+   "slug": "one-for-all-all-for-murder",
+   "date": "2026-12-04",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "One for All, All for Murder",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 813288,
+   "slug": "quiz-from-god",
+   "date": "2026-12-04",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Quiz from God",
    "label": "Premiere",
    "predicted": true
   },
@@ -4104,6 +4191,26 @@
    "time": null,
    "tz": "Asia/Seoul",
    "title": "The Village Barber Season 2",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 812516,
+   "slug": "the-great-escape-the-story-season-2",
+   "date": "2026-12-02",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "The Great Escape: Urban Legends",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 815270,
+   "slug": "run-together",
+   "date": "2026-12-04",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Run Together",
    "label": "Premiere",
    "predicted": true
   }
@@ -4936,19 +5043,17 @@
    "label": "Movie Release",
    "movie": true,
    "tmdb": {
-    "id": 153518,
-    "title": "The Angry Birds Movie",
-    "overview": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to.",
-    "poster": "/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
-    "backdrop": "/o4mhrLxv6I70kvYA42qANGUF7ya.jpg",
-    "runtime": 97,
+    "id": 571,
+    "title": "The Birds",
+    "overview": "Thousands of birds flock into a seaside town and terrorize the residents in a series of deadly attacks.",
+    "poster": "/eClg8QPg8mwB6INIC4pyR5pAbDr.jpg",
+    "backdrop": "/98qofsLB8HwPsmlq0HczQTt8BcS.jpg",
+    "runtime": 119,
     "genres": [
-     "Animation",
-     "Adventure",
-     "Comedy",
-     "Family"
+     "Horror",
+     "Thriller"
     ],
-    "release_date": "2016-05-11"
+    "release_date": "1963-03-28"
    }
   },
   {
@@ -5893,10 +5998,10 @@
    "tmdb": {
     "id": 1591961,
     "title": "My Crazy Feminist Girlfriend",
-    "overview": "After seven years, his ex returns as an unapologetic feminist, clashing head-on without compromising \"love\" nor \"rights.\"",
+    "overview": "A first love comes back into your life after seven years, but this time, she’s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
     "poster": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-    "backdrop": "/7k3bwArupn0jdEpWETdJexxs21H.jpg",
-    "runtime": 0,
+    "backdrop": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+    "runtime": 99,
     "genres": [
      "Romance",
      "Comedy"
@@ -5907,11 +6012,11 @@
   {
    "id": 812760,
    "slug": "ame-no-etranger",
-   "date": "2026-12-01",
+   "date": "2026-12-04",
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "Ame no Etranger",
-   "label": "Expected Movie Release",
+   "label": "Movie Release",
    "movie": true,
    "tmdb": {
     "id": 1740230,
@@ -5929,11 +6034,11 @@
   {
    "id": 810204,
    "slug": "my-sister-s-boyfriend",
-   "date": "2026-12-01",
+   "date": "2026-12-04",
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "My Sister's Boyfriend",
-   "label": "Expected Movie Release",
+   "label": "Movie Release",
    "movie": true,
    "tmdb": {
     "id": 1066205,
@@ -5952,11 +6057,11 @@
   {
    "id": 815234,
    "slug": "vivant",
-   "date": "2026-12-01",
+   "date": "2026-12-04",
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "Vivant",
-   "label": "Expected Movie Release",
+   "label": "Movie Release",
    "movie": true,
    "tmdb": {
     "id": 1653140,
@@ -6638,12 +6743,6 @@
    "type": "TV Program",
    "premiere": "Aug 26, 2016 - ?"
   },
-  "25744": {
-   "native": "나 혼자 산다",
-   "network": "MBC",
-   "type": "TV Program",
-   "premiere": "Mar 22, 2013 - ?"
-  },
   "25919": {
    "native": "라디오스타",
    "network": "MBC",
@@ -6703,6 +6802,12 @@
    "network": "KBS1",
    "type": "TV Program",
    "premiere": "Nov 9, 1980 - ?"
+  },
+  "45693": {
+   "native": "아임 라이브",
+   "network": "",
+   "type": "TV Program",
+   "premiere": "Mar 31, 2017 - ?"
   },
   "49125": {
    "native": "신상출시 편스토랑",
@@ -7436,12 +7541,6 @@
    "type": "TV Program",
    "premiere": "May 28, 2025 - ?"
   },
-  "805084": {
-   "native": "僕の狂ったフェミ彼女",
-   "network": "",
-   "type": "Movie",
-   "premiere": ""
-  },
   "805266": {
    "native": "밤의 향",
    "network": "",
@@ -7537,6 +7636,12 @@
    "network": "TVING",
    "type": "Drama",
    "premiere": ""
+  },
+  "807616": {
+   "native": "黒谷友香、お庭つくります",
+   "network": "BS-TBS",
+   "type": "TV Program",
+   "premiere": "Apr 5, 2025 - ?"
   },
   "807656": {
    "native": "마인드 닥터",
@@ -7820,6 +7925,12 @@
    "type": "Drama",
    "premiere": "Oct 26, 2026 - ?"
   },
+  "810918": {
+   "native": "틈만 나면, 시즌5",
+   "network": "SBS",
+   "type": "TV Program",
+   "premiere": "Aug 11, 2026 - ?"
+  },
   "810930": {
    "native": "スパドラ★クエスト",
    "network": "Fuji TV",
@@ -7873,12 +7984,6 @@
    "network": "BS Fuji",
    "type": "Drama",
    "premiere": "Nov 6, 2026 - ?"
-  },
-  "811440": {
-   "native": "금타는 금요일",
-   "network": "TV Chosun",
-   "type": "TV Program",
-   "premiere": "Dec 26, 2025 - ?"
   },
   "811462": {
    "native": "会社員",
@@ -8148,7 +8253,7 @@
    "native": "ふったらどしゃぶり メロウレイン",
    "network": "MBS TVK",
    "type": "Drama",
-   "premiere": "Nov 5, 2026 - ?"
+   "premiere": "Nov 5, 2026 - Dec 10, 2026"
   },
   "812308": {
    "native": "SQUALL",
@@ -8161,12 +8266,6 @@
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": "Oct 12, 2026 - ?"
-  },
-  "812316": {
-   "native": "무엇이든 해줄지니 - 비서진",
-   "network": "SBS",
-   "type": "TV Program",
-   "premiere": "Aug 28, 2026 - ?"
   },
   "812350": {
    "native": "8月31日のロングサマー",
@@ -8282,6 +8381,12 @@
    "type": "TV Program",
    "premiere": "Oct 6, 2026 - ?"
   },
+  "812760": {
+   "native": "雨のエトランゼ",
+   "network": "",
+   "type": "Movie",
+   "premiere": ""
+  },
   "812762": {
    "native": "溺愛 ～ 実は、最強ヒーロー ～",
    "network": "Tokyo MX",
@@ -8394,7 +8499,7 @@
    "native": "神のクイズ",
    "network": "Amazon Prime",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Dec 4, 2026"
   },
   "813324": {
    "native": "水車館の殺人",
@@ -8492,6 +8597,12 @@
    "type": "TV Program",
    "premiere": "Oct 23, 2026 - Nov 20, 2026"
   },
+  "813604": {
+   "native": "계약결혼",
+   "network": "KBS Joy , MBC every1 ,",
+   "type": "TV Program",
+   "premiere": "Sep 28, 2026 - ?"
+  },
   "813606": {
    "native": "잠자는 공주와 꿈꾸는 악마",
    "network": "",
@@ -8510,17 +8621,17 @@
    "type": "Drama",
    "premiere": "Oct 7, 2026"
   },
-  "813820": {
-   "native": "ザッツ M!LK",
-   "network": "NTV",
-   "type": "TV Program",
-   "premiere": "Oct 28, 2026"
-  },
   "813818": {
    "native": "ホタルの嫁入り",
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": ""
+  },
+  "813820": {
+   "native": "ザッツ M!LK",
+   "network": "NTV",
+   "type": "TV Program",
+   "premiere": "Oct 28, 2026"
   },
   "813824": {
    "native": "EBiDAN熱中！ゲンジブハウス",
@@ -8784,7 +8895,7 @@
    "native": "ワンフォーオール・オールフォーマーダー",
    "network": "MBS TVK",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Dec 4, 2026 - ?"
   },
   "814464": {
    "native": "はじめまして、iiONDOです",
@@ -8937,10 +9048,10 @@
    "premiere": "Oct 15, 2026 - ?"
   },
   "814752": {
-   "native": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만",
+   "native": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
    "network": "ENA",
    "type": "TV Program",
-   "premiere": "Dec, 2026 - ?"
+   "premiere": ""
   },
   "814754": {
    "native": "After One Night",
@@ -9182,6 +9293,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "815234": {
+   "native": "VIVANT",
+   "network": "",
+   "type": "Movie",
+   "premiere": ""
+  },
   "815246": {
    "native": "週刊連載Fの大罪",
    "network": "Fuji TV , Kansai TV ,",
@@ -9228,7 +9345,7 @@
    "native": "런투게더",
    "network": "Wavve",
    "type": "TV Program",
-   "premiere": ""
+   "premiere": "Dec 4, 2026 - ?"
   },
   "815276": {
    "native": "왕따, 모두의 최애가 되다",

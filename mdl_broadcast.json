@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T10:41:26Z",
+ "fetched_utc": "2026-12-05T21:55:47Z",
  "episodes": [
   {
    "id": 792568,
@@ -142,6 +142,18 @@
     0
    ],
    "tz": "Asia/Tokyo",
+   "title": "Hakone Ekiden: Our Story",
+   "label": "Episode 8"
+  },
+  {
+   "id": 812054,
+   "slug": "my-sweet-home",
+   "date": "2026-12-05",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Tokyo",
    "title": "My Sweet Home",
    "label": "Episode 6"
   },
@@ -224,18 +236,6 @@
    "time": [
     18,
     0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Kamen Rider MY-TH",
-   "label": "Episode 13"
-  },
-  {
-   "id": 810846,
-   "slug": "kakusei-hunter-omegahorn",
-   "date": "2026-12-05",
-   "time": [
-    18,
-    30
    ],
    "tz": "Asia/Tokyo",
    "title": "Kakusei Hunter Omegahorn",
@@ -1067,7 +1067,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Mission: Mompossible",
-   "label": "Episode 50"
+   "label": "Episode 49 - 50"
   },
   {
    "id": 814738,
@@ -1162,6 +1162,54 @@
     5
    ],
    "tz": "Asia/Seoul",
+   "title": "Immortal Songs: Singing the Legend",
+   "label": "Episode 783"
+  },
+  {
+   "id": 39619,
+   "slug": "how-do-you-play",
+   "date": "2026-12-05",
+   "time": [
+    3,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Hangout with Yoo",
+   "label": "Episode 355"
+  },
+  {
+   "id": 28942,
+   "slug": "amazing-saturday",
+   "date": "2026-12-05",
+   "time": [
+    4,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Amazing Saturday",
+   "label": "Episode 445"
+  },
+  {
+   "id": 811486,
+   "slug": "world-dice-tour-season-4",
+   "date": "2026-12-05",
+   "time": [
+    4,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "World Dice Tour Season 4",
+   "label": "Episode 7"
+  },
+  {
+   "id": 803410,
+   "slug": "sarangi-onda",
+   "date": "2026-12-05",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Seoul",
    "title": "Love on the Menu",
    "label": "Episode 36"
   },
@@ -1175,7 +1223,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Knowing Bros",
-   "label": "Episode 562 - 554"
+   "label": "Episode 554 - 562"
   },
   {
    "id": 734539,
@@ -1272,18 +1320,6 @@
    "tz": "Asia/Seoul",
    "title": "Oh! My Guard",
    "label": "Episode 13"
-  },
-  {
-   "id": 45671,
-   "slug": "korea-sings",
-   "date": "2026-12-05",
-   "time": [
-    21,
-    10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Korea Sings",
-   "label": "Episode 2195"
   },
   {
    "id": 35517,
@@ -1526,18 +1562,6 @@
    "label": "Episode 113"
   },
   {
-   "id": 811490,
-   "slug": "eommaga-michyeosseoyo",
-   "date": "2026-12-07",
-   "time": [
-    5,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Mission: Mompossible",
-   "label": "Episode 51"
-  },
-  {
    "id": 814600,
    "slug": "because-i-m-single-season-2",
    "date": "2026-12-07",
@@ -1596,6 +1620,18 @@
    "tz": "Asia/Seoul",
    "title": "The Ballad of Us Season 2",
    "label": "Episode 10"
+  },
+  {
+   "id": 815464,
+   "slug": "eoreun-wangja",
+   "date": "2026-12-07",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Eoreun Wangja",
+   "label": "Episode 2"
   },
   {
    "id": 730529,
@@ -1703,7 +1739,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Mission: Mompossible",
-   "label": "Episode 52"
+   "label": "Episode 51"
   },
   {
    "id": 812692,
@@ -1907,7 +1943,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Mission: Mompossible",
-   "label": "Episode 53"
+   "label": "Episode 52"
   },
   {
    "id": 25572,
@@ -1994,6 +2030,18 @@
    "label": "Episode 10"
   },
   {
+   "id": 815436,
+   "slug": "speed-queen",
+   "date": "2026-12-09",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Speed Queen",
+   "label": "Episode 3"
+  },
+  {
    "id": 793070,
    "slug": "what-a-boss-wants",
    "date": "2026-12-09",
@@ -2054,6 +2102,18 @@
    "label": "Episode 349"
   },
   {
+   "id": 815468,
+   "slug": "twisted-tie-uncensored",
+   "date": "2026-12-09",
+   "time": [
+    21,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Twisted Tie Uncensored",
+   "label": "Episode 1 - 5"
+  },
+  {
    "id": 815268,
    "slug": "the-smile-clinic",
    "date": "2026-12-10",
@@ -2075,7 +2135,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Sleeping Beauty and Dreaming Demon",
-   "label": "Episode 9 - 46"
+   "label": "Episode 7 - 44"
   },
   {
    "id": 812406,
@@ -2171,7 +2231,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Mission: Mompossible",
-   "label": "Episode 54"
+   "label": "Episode 53"
   },
   {
    "id": 808066,
@@ -3223,7 +3283,7 @@
    "date": "2026-11-06",
    "time": null,
    "tz": "Asia/Tokyo",
-   "title": "Kanami to Mittsu no Koi no Aji",
+   "title": "Kanami and the Three Flavors of Love",
    "label": "Premiere",
    "predicted": true
   },
@@ -4078,6 +4138,16 @@
    "predicted": true
   },
   {
+   "id": 815436,
+   "slug": "speed-queen",
+   "date": "2026-11-25",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Speed Queen",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 808066,
    "slug": "iron-girls-season-3",
    "date": "2026-11-26",
@@ -4124,6 +4194,16 @@
    "time": null,
    "tz": "Asia/Seoul",
    "title": "The Village Barber Season 2",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 815464,
+   "slug": "eoreun-wangja",
+   "date": "2026-11-30",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Eoreun Wangja",
    "label": "Premiere",
    "predicted": true
   },
@@ -5607,12 +5687,151 @@
    "movie": true
   },
   {
+   "id": 815454,
+   "slug": "cure",
+   "date": "2026-11-07",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Cure",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 36095,
+    "title": "Cure",
+    "overview": "A frustrated detective deals with the case of several gruesome murders committed by people who have no recollection of what they've done.",
+    "poster": "/xNVJr9q6AtSbjosS6Ed9YirOkSo.jpg",
+    "backdrop": "/yFNZidMRI7dTr7dklBfo3I2yMsc.jpg",
+    "runtime": 111,
+    "genres": [
+     "Horror",
+     "Mystery",
+     "Crime"
+    ],
+    "release_date": "1997-12-27"
+   }
+  },
+  {
+   "id": 815462,
+   "slug": "despite-all",
+   "date": "2026-11-07",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Despite All",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1396362,
+    "title": "Despite it All",
+    "overview": "It's spring 2022, and Russia has begun its invasion of Ukraine. In Kyiv, we meet the rock musician Artem, who with only 14 days' notice could be sent to the front lines. Right now, however, his focus is elsewhere. He is preparing for a charity tour in Denmark.",
+    "poster": "/fQryRtC2FahNwQkH2gVcN2sZqSo.jpg",
+    "backdrop": null,
+    "runtime": 50,
+    "genres": [
+     "Documentary"
+    ],
+    "release_date": ""
+   }
+  },
+  {
+   "id": 815456,
+   "slug": "eye-i-dad-stay-the-queen",
+   "date": "2026-11-07",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "EYE(I): Dad, Stay the Queen",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1801774,
+    "title": "EYE(I) : Dad, Stay the Queen",
+    "overview": "",
+    "poster": null,
+    "backdrop": null,
+    "runtime": 29,
+    "genres": [],
+    "release_date": "2026-11-07"
+   }
+  },
+  {
+   "id": 815460,
+   "slug": "hogi",
+   "date": "2026-11-07",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Hogi",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1801729,
+    "title": "Hogi",
+    "overview": "",
+    "poster": null,
+    "backdrop": null,
+    "runtime": 0,
+    "genres": [],
+    "release_date": "2026-11-07"
+   }
+  },
+  {
+   "id": 815452,
+   "slug": "longing",
+   "date": "2026-11-07",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Longing",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1167351,
+    "title": "Longing",
+    "overview": "A business mogul runs into his old small town girlfriend while she is visiting the big city only to find out that they had a child together that he was unaware of.",
+    "poster": "/vn0G7wZirBfDCmsTO6OKX9AAAXm.jpg",
+    "backdrop": "/hYuqC3c7H8DWYULStgHDTSvSGsN.jpg",
+    "runtime": 111,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ],
+    "release_date": "2024-06-07"
+   }
+  },
+  {
    "id": 793008,
    "slug": "tonari-no-trans-shojo-chan",
    "date": "2026-11-07",
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "Tonari no Trans Shojo-chan",
+   "label": "Movie Release",
+   "movie": true
+  },
+  {
+   "id": 815450,
+   "slug": "unswallowable",
+   "date": "2026-11-07",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Unswallowable",
+   "label": "Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1801785,
+    "title": "Unswallowable",
+    "overview": "",
+    "poster": null,
+    "backdrop": null,
+    "runtime": 12,
+    "genres": [],
+    "release_date": "2026-11-07"
+   }
+  },
+  {
+   "id": 815492,
+   "slug": "ever-gently-true",
+   "date": "2026-11-08",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Ever Gently True",
    "label": "Movie Release",
    "movie": true
   },
@@ -5941,7 +6160,7 @@
    "tmdb": {
     "id": 1591961,
     "title": "My Crazy Feminist Girlfriend",
-    "overview": "A first love comes back into your life after seven years, but this time, she’s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
+    "overview": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
     "poster": "/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
     "backdrop": "/pdMyjet825NClkQFC5b6GSp3og5.jpg",
     "runtime": 99,
@@ -6742,6 +6961,12 @@
    "type": "TV Program",
    "premiere": "Mar 10, 2018 - ?"
   },
+  "28942": {
+   "native": "놀라운 토요일",
+   "network": "tvN",
+   "type": "TV Program",
+   "premiere": "Apr 7, 2018 - ?"
+  },
   "29564": {
    "native": "살림하는 남자들 시즌2",
    "network": "KBS2",
@@ -6766,11 +6991,11 @@
    "type": "Drama",
    "premiere": ""
   },
-  "45671": {
-   "native": "전국노래자랑",
-   "network": "KBS1",
+  "39619": {
+   "native": "놀면 뭐하니?",
+   "network": "MBC",
    "type": "TV Program",
-   "premiere": "Nov 9, 1980 - ?"
+   "premiere": "Jul 27, 2019 - ?"
   },
   "45693": {
    "native": "아임 라이브",
@@ -7870,12 +8095,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "810846": {
-   "native": "角醒ハンターオメガホーン",
-   "network": "TV Asahi",
-   "type": "Drama",
-   "premiere": "Jul 26, 2026 - ?"
-  },
   "810886": {
    "native": "青の花 器の森",
    "network": "NHK G",
@@ -8547,6 +8766,12 @@
    "network": "Tokyo MX",
    "type": "Drama",
    "premiere": "Oct 2, 2026 - Dec 4, 2026"
+  },
+  "813590": {
+   "native": "내 X가 결혼한다",
+   "network": "Disney+",
+   "type": "TV Program",
+   "premiere": ""
   },
   "813596": {
    "native": "십오야 골든벨",
@@ -9439,6 +9664,60 @@
   "815384": {
    "native": "ヨソジの春",
    "network": "YTV",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815434": {
+   "native": "니돈내산",
+   "network": "ENA",
+   "type": "TV Program",
+   "premiere": ""
+  },
+  "815436": {
+   "native": "스피드퀸",
+   "network": "TV Chosun",
+   "type": "TV Program",
+   "premiere": "Nov 25, 2026 - ?"
+  },
+  "815438": {
+   "native": "미스터트롯 시즌4",
+   "network": "TV Chosun",
+   "type": "TV Program",
+   "premiere": ""
+  },
+  "815446": {
+   "native": "담합대회",
+   "network": "tvN",
+   "type": "TV Program",
+   "premiere": ""
+  },
+  "815464": {
+   "native": "어른왕자",
+   "network": "TV Chosun",
+   "type": "TV Program",
+   "premiere": "Nov 30, 2026 - ?"
+  },
+  "815466": {
+   "native": "미스&미스터 불타는 금요일",
+   "network": "TV Chosun",
+   "type": "TV Program",
+   "premiere": ""
+  },
+  "815468": {
+   "native": "비틀린 넥타이 언센서드",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815494": {
+   "native": "結婚しましょう、恋する前に",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815504": {
+   "native": "Our Little Secret",
+   "network": "",
    "type": "Drama",
    "premiere": ""
   }

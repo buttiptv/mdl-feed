@@ -1,102 +1,6 @@
 {
- "fetched_utc": "2026-12-09T14:50:06Z",
+ "fetched_utc": "2026-12-10T16:51:46Z",
  "episodes": [
-  {
-   "id": 749947,
-   "slug": "human-gourmentary-omoumai-mise",
-   "date": "2026-12-08",
-   "time": [
-    2,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Human Gourmentary Omoumai Mise",
-   "label": "Episode 239"
-  },
-  {
-   "id": 809166,
-   "slug": "kidnap-game",
-   "date": "2026-12-08",
-   "time": [
-    4,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Kidnap Game",
-   "label": "Episode 10"
-  },
-  {
-   "id": 812958,
-   "slug": "hakaneko-nikki-ano-hi-no-tsuki",
-   "date": "2026-12-08",
-   "time": [
-    4,
-    55
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Hakaneko Nikki: Ano Hi no Tsuki",
-   "label": "Episode 7"
-  },
-  {
-   "id": 812122,
-   "slug": "iroha-no-koi-wa-jidai-wo-kakeru",
-   "date": "2026-12-08",
-   "time": [
-    5,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Iroha's Love Runs across Eras",
-   "label": "Episode 9"
-  },
-  {
-   "id": 810886,
-   "slug": "ao-no-hana-utsuwa-no-mori",
-   "date": "2026-12-08",
-   "time": [
-    5,
-    45
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Blue Bloom",
-   "label": "Episode 26"
-  },
-  {
-   "id": 808710,
-   "slug": "ae-group-s-q-ae",
-   "date": "2026-12-08",
-   "time": [
-    7,
-    15
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Ae! Group's Q&Ae!",
-   "label": "Episode 61"
-  },
-  {
-   "id": 813834,
-   "slug": "midnight-diner-season-6",
-   "date": "2026-12-08",
-   "time": [
-    8,
-    30
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Midnight Diner Season 6",
-   "label": "Episode 8"
-  },
-  {
-   "id": 793250,
-   "slug": "blossom",
-   "date": "2026-12-08",
-   "time": [
-    15,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Blossom",
-   "label": "Episode 53"
-  },
   {
    "id": 812198,
    "slug": "aibo-season-25",
@@ -202,6 +106,18 @@
     15
    ],
    "tz": "Asia/Tokyo",
+   "title": "Talk Queens",
+   "label": "Episode 217"
+  },
+  {
+   "id": 812292,
+   "slug": "when-it-rains-it-pours-season-2-mellow-rain",
+   "date": "2026-12-09",
+   "time": [
+    8,
+    0
+   ],
+   "tz": "Asia/Tokyo",
    "title": "When It Rains, It Pours Season 2: Mellow Rain",
    "label": "Episode 6"
   },
@@ -258,36 +174,6 @@
    "slug": "super-space-sheriff-gavan-infinity-vs-raiya",
    "date": "2026-12-10",
    "time": null,
-   "tz": "Asia/Tokyo",
-   "title": "Super Space Sheriff Gavan Infinity VS Raiya",
-   "label": "Movie"
-  },
-  {
-   "id": 815228,
-   "slug": "the-man-in-the-middle",
-   "date": "2026-12-10",
-   "time": null,
-   "tz": "Asia/Tokyo",
-   "title": "The Man in the Middle",
-   "label": "Movie"
-  },
-  {
-   "id": 815238,
-   "slug": "raiden",
-   "date": "2026-12-10",
-   "time": null,
-   "tz": "Asia/Tokyo",
-   "title": "Raiden",
-   "label": "Movie"
-  },
-  {
-   "id": 807616,
-   "slug": "kurotani-tomoka-oniwa-tsukurimasu",
-   "date": "2026-12-10",
-   "time": [
-    3,
-    0
-   ],
    "tz": "Asia/Tokyo",
    "title": "Happy Gardening Life",
    "label": "Episode 89"
@@ -457,30 +343,6 @@
     30
    ],
    "tz": "Asia/Tokyo",
-   "title": "One for All, All for Murder",
-   "label": "Episode 2"
-  },
-  {
-   "id": 813824,
-   "slug": "ebidan-necchu-genjibu-house",
-   "date": "2026-12-10",
-   "time": [
-    9,
-    20
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "EBiDAN Necchu! Genjibu House",
-   "label": "Episode 11"
-  },
-  {
-   "id": 793250,
-   "slug": "blossom",
-   "date": "2026-12-10",
-   "time": [
-    15,
-    0
-   ],
-   "tz": "Asia/Tokyo",
    "title": "Blossom",
    "label": "Episode 55"
   },
@@ -494,7 +356,7 @@
    ],
    "tz": "Asia/Tokyo",
    "title": "Kurosaki-kun no Iinari ni Nante Naranai",
-   "label": "Episode 5 - 4"
+   "label": "Episode 2 - 6"
   },
   {
    "id": 812774,
@@ -602,7 +464,7 @@
    ],
    "tz": "Asia/Tokyo",
    "title": "Potential “Tadayoshi Ohkura”",
-   "label": "Episode 5 - 4"
+   "label": "Episode 3 - 5"
   },
   {
    "id": 755345,
@@ -941,208 +803,88 @@
    "label": "Episode 57"
   },
   {
-   "id": 722677,
-   "slug": "lee-mu-jin-service",
-   "date": "2026-12-08",
-   "time": [
-    1,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Lee Mu Jin Service",
-   "label": "Episode 246"
-  },
-  {
-   "id": 757079,
-   "slug": "salon-drip-season-2",
-   "date": "2026-12-08",
-   "time": [
-    1,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Salon Drip Season 2",
-   "label": "Episode 167"
-  },
-  {
-   "id": 808238,
-   "slug": "hidden-age",
-   "date": "2026-12-08",
-   "time": [
-    1,
-    20
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Hidden Age",
-   "label": "Episode 33"
-  },
-  {
-   "id": 809180,
-   "slug": "gajok-gwangye-jeungmyeongseo",
-   "date": "2026-12-08",
+   "id": 749947,
+   "slug": "human-gourmentary-omoumai-mise",
+   "date": "2026-12-15",
    "time": [
     2,
-    5
+    0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Family Register",
-   "label": "Episode 97"
+   "tz": "Asia/Tokyo",
+   "title": "Human Gourmentary Omoumai Mise",
+   "label": "Episode 240"
   },
   {
-   "id": 810734,
-   "slug": "yokmangui-deot",
-   "date": "2026-12-08",
-   "time": [
-    2,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "A Trap Called Desire",
-   "label": "Episode 74"
-  },
-  {
-   "id": 794508,
-   "slug": "problem-child-in-house-season-2",
-   "date": "2026-12-08",
-   "time": [
-    3,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Problem Child in House Season 2",
-   "label": "Episode 77"
-  },
-  {
-   "id": 811490,
-   "slug": "eommaga-michyeosseoyo",
-   "date": "2026-12-08",
-   "time": [
-    3,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Mission: Mompossible",
-   "label": "Episode 51"
-  },
-  {
-   "id": 812692,
-   "slug": "idol-s-table",
-   "date": "2026-12-08",
+   "id": 809166,
+   "slug": "kidnap-game",
+   "date": "2026-12-15",
    "time": [
     4,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Idol's Table",
+   "tz": "Asia/Tokyo",
+   "title": "Kidnap Game",
+   "label": "Episode 11"
+  },
+  {
+   "id": 812122,
+   "slug": "iroha-no-koi-wa-jidai-wo-kakeru",
+   "date": "2026-12-15",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Iroha's Love Runs across Eras",
    "label": "Episode 10"
   },
   {
-   "id": 810918,
-   "slug": "whenever-possible-season-5",
-   "date": "2026-12-08",
-   "time": [
-    4,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Whenever Possible Season 5",
-   "label": "Episode 17"
-  },
-  {
-   "id": 813412,
-   "slug": "jeonseorui-sanae",
-   "date": "2026-12-08",
-   "time": [
-    4,
-    40
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Jeonseorui Sanae",
-   "label": "Episode 19"
-  },
-  {
-   "id": 741261,
-   "slug": "han-moon-cheol-s-dashcam-review",
-   "date": "2026-12-08",
-   "time": [
-    4,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Han Moon Cheol's Dashcam Review",
-   "label": "Episode 198"
-  },
-  {
-   "id": 776133,
-   "slug": "crash-season-2",
-   "date": "2026-12-08",
+   "id": 810886,
+   "slug": "ao-no-hana-utsuwa-no-mori",
+   "date": "2026-12-15",
    "time": [
     5,
-    0
+    45
    ],
-   "tz": "Asia/Seoul",
-   "title": "Crash Season 2: Fury Road",
-   "label": "Episode 8"
+   "tz": "Asia/Tokyo",
+   "title": "Blue Bloom",
+   "label": "Episode 30"
   },
   {
-   "id": 766007,
-   "slug": "signal-season-2",
-   "date": "2026-12-08",
+   "id": 808710,
+   "slug": "ae-group-s-q-ae",
+   "date": "2026-12-15",
    "time": [
-    5,
-    0
+    7,
+    15
    ],
-   "tz": "Asia/Seoul",
-   "title": "Signal: Part 2",
-   "label": "Episode 3"
+   "tz": "Asia/Tokyo",
+   "title": "Ae! Group's Q&Ae!",
+   "label": "Episode 62"
   },
   {
-   "id": 814138,
-   "slug": "divorcees-n-rookies-season-2",
-   "date": "2026-12-08",
+   "id": 813834,
+   "slug": "midnight-diner-season-6",
+   "date": "2026-12-15",
    "time": [
-    5,
-    0
+    8,
+    30
    ],
-   "tz": "Asia/Seoul",
-   "title": "Divorcees N Rookies Season 2",
-   "label": "Episode 6"
+   "tz": "Asia/Tokyo",
+   "title": "Midnight Diner Season 6",
+   "label": "Episode 9"
   },
   {
-   "id": 27396,
-   "slug": "same-bed-different-dreams-2-you-are-my-destiny",
-   "date": "2026-12-08",
+   "id": 793250,
+   "slug": "blossom",
+   "date": "2026-12-15",
    "time": [
-    5,
-    10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Same Bed, Different Dreams Season 2: You Are My Destiny",
-   "label": "Episode 465"
-  },
-  {
-   "id": 45693,
-   "slug": "i-m-live",
-   "date": "2026-12-08",
-   "time": [
-    20,
+    15,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "I'm Live",
-   "label": "Episode 448"
-  },
-  {
-   "id": 809798,
-   "slug": "style-wars",
-   "date": "2026-12-08",
-   "time": [
-    23,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Style Wars",
-   "label": "Episode 9 - 10"
+   "tz": "Asia/Tokyo",
+   "title": "Blossom",
+   "label": "Episode 58"
   },
   {
    "id": 812516,
@@ -1214,7 +956,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Reversed Lovers",
-   "label": "Episode 3"
+   "label": "Episode 3 - 4"
   },
   {
    "id": 811490,
@@ -1357,8 +1099,56 @@
     30
    ],
    "tz": "Asia/Seoul",
+   "title": "Radio Star",
+   "label": "Episode 993"
+  },
+  {
+   "id": 782626,
+   "slug": "asura-balbalta",
+   "date": "2026-12-09",
+   "time": [
+    5,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Happy Anding",
+   "label": "Episode 9"
+  },
+  {
+   "id": 814180,
+   "slug": "lovers-of-joseon-season-5",
+   "date": "2026-12-09",
+   "time": [
+    6,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Lovers of Joseon Season 5",
+   "label": "Episode 10"
+  },
+  {
+   "id": 49125,
+   "slug": "new-item-release-convenience-store-restaurant",
+   "date": "2026-12-09",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Convenience Store Restaurant",
+   "label": "Episode 349"
+  },
+  {
+   "id": 815468,
+   "slug": "twisted-tie-uncensored",
+   "date": "2026-12-09",
+   "time": [
+    19,
+    0
+   ],
+   "tz": "Asia/Seoul",
    "title": "Twisted Tie Uncensored",
-   "label": "Episode 5 - 4"
+   "label": "Episode 2 - 1"
   },
   {
    "id": 815268,
@@ -1382,7 +1172,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Sleeping Beauty and Dreaming Demon",
-   "label": "Episode 11 - 48"
+   "label": "Episode 7 - 44"
   },
   {
    "id": 812406,
@@ -1634,23 +1424,11 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Wintertime",
-   "label": "Episode 5 - 6"
+   "label": "Episode 6 - 5"
   },
   {
    "id": 809600,
    "slug": "my-sibling-s-romance-season-2",
-   "date": "2026-12-10",
-   "time": [
-    18,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "My Sibling's Romance Season 2",
-   "label": "Episode 5"
-  },
-  {
-   "id": 815270,
-   "slug": "run-together",
    "date": "2026-12-10",
    "time": [
     18,
@@ -1670,7 +1448,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Tantara",
-   "label": "Episode 1 - 6"
+   "label": "Episode 3 - 8"
   },
   {
    "id": 815338,
@@ -2343,6 +2121,174 @@
    "tz": "Asia/Seoul",
    "title": "Trot Kitchen: The Running Dinner Show",
    "label": "Episode 11"
+  },
+  {
+   "id": 722677,
+   "slug": "lee-mu-jin-service",
+   "date": "2026-12-15",
+   "time": [
+    1,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Lee Mu Jin Service",
+   "label": "Episode 247"
+  },
+  {
+   "id": 757079,
+   "slug": "salon-drip-season-2",
+   "date": "2026-12-15",
+   "time": [
+    1,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Salon Drip Season 2",
+   "label": "Episode 168"
+  },
+  {
+   "id": 808238,
+   "slug": "hidden-age",
+   "date": "2026-12-15",
+   "time": [
+    1,
+    20
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Hidden Age",
+   "label": "Episode 34"
+  },
+  {
+   "id": 809180,
+   "slug": "gajok-gwangye-jeungmyeongseo",
+   "date": "2026-12-15",
+   "time": [
+    2,
+    5
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Family Register",
+   "label": "Episode 102"
+  },
+  {
+   "id": 810734,
+   "slug": "yokmangui-deot",
+   "date": "2026-12-15",
+   "time": [
+    2,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "A Trap Called Desire",
+   "label": "Episode 79"
+  },
+  {
+   "id": 794508,
+   "slug": "problem-child-in-house-season-2",
+   "date": "2026-12-15",
+   "time": [
+    3,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Problem Child in House Season 2",
+   "label": "Episode 78"
+  },
+  {
+   "id": 811490,
+   "slug": "eommaga-michyeosseoyo",
+   "date": "2026-12-15",
+   "time": [
+    3,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Mission: Mompossible",
+   "label": "Episode 56"
+  },
+  {
+   "id": 812692,
+   "slug": "idol-s-table",
+   "date": "2026-12-15",
+   "time": [
+    4,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Idol's Table",
+   "label": "Episode 11"
+  },
+  {
+   "id": 813412,
+   "slug": "jeonseorui-sanae",
+   "date": "2026-12-15",
+   "time": [
+    4,
+    40
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Jeonseorui Sanae",
+   "label": "Episode 20"
+  },
+  {
+   "id": 741261,
+   "slug": "han-moon-cheol-s-dashcam-review",
+   "date": "2026-12-15",
+   "time": [
+    4,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Han Moon Cheol's Dashcam Review",
+   "label": "Episode 199"
+  },
+  {
+   "id": 776133,
+   "slug": "crash-season-2",
+   "date": "2026-12-15",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Crash Season 2: Fury Road",
+   "label": "Episode 10"
+  },
+  {
+   "id": 766007,
+   "slug": "signal-season-2",
+   "date": "2026-12-15",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Signal: Part 2",
+   "label": "Episode 5"
+  },
+  {
+   "id": 814138,
+   "slug": "divorcees-n-rookies-season-2",
+   "date": "2026-12-15",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Divorcees N Rookies Season 2",
+   "label": "Episode 7"
+  },
+  {
+   "id": 27396,
+   "slug": "same-bed-different-dreams-2-you-are-my-destiny",
+   "date": "2026-12-15",
+   "time": [
+    5,
+    10
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Same Bed, Different Dreams Season 2: You Are My Destiny",
+   "label": "Episode 466"
   },
   {
    "id": 814186,
@@ -3665,6 +3611,16 @@
    "predicted": true
   },
   {
+   "id": 815468,
+   "slug": "twisted-tie-uncensored",
+   "date": "2026-12-10",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Twisted Tie Uncensored",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 813410,
    "slug": "damn-bulance",
    "date": "2026-10-02",
@@ -4960,16 +4916,17 @@
    "label": "Movie Release",
    "movie": true,
    "tmdb": {
-    "id": 1434107,
+    "id": 1546957,
     "title": "Full Moon",
-    "overview": "After a wild Full Moon Party in Thailand, the body of a young woman washes ashore, turning the vacation of four Dutch friends into a nightmare.",
-    "poster": "/kSd5OEn4RgmYkuUitFRIVmXqthH.jpg",
-    "backdrop": null,
-    "runtime": 94,
+    "overview": "A Korean deli owner and a Polish-Jewish artist forge an unlikely bond in 1980s NYC, leading to a complex relationship that unfolds across decades.",
+    "poster": null,
+    "backdrop": "/ne3CrmV6lIAQnUUFBzTQVdPjhNg.jpg",
+    "runtime": 0,
     "genres": [
-     "Thriller"
+     "Drama",
+     "Romance"
     ],
-    "release_date": "2025-06-12"
+    "release_date": ""
    }
   },
   {
@@ -5073,17 +5030,19 @@
    "label": "Movie Release",
    "movie": true,
    "tmdb": {
-    "id": 571,
-    "title": "The Birds",
-    "overview": "Thousands of birds flock into a seaside town and terrorize the residents in a series of deadly attacks.",
-    "poster": "/eClg8QPg8mwB6INIC4pyR5pAbDr.jpg",
-    "backdrop": "/98qofsLB8HwPsmlq0HczQTt8BcS.jpg",
-    "runtime": 119,
+    "id": 153518,
+    "title": "The Angry Birds Movie",
+    "overview": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to.",
+    "poster": "/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
+    "backdrop": "/o4mhrLxv6I70kvYA42qANGUF7ya.jpg",
+    "runtime": 97,
     "genres": [
-     "Horror",
-     "Thriller"
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
     ],
-    "release_date": "1963-03-28"
+    "release_date": "2016-05-11"
    }
   },
   {
@@ -6833,9 +6792,9 @@
    "tmdb": {
     "id": 1401586,
     "title": "Sonic the Hedgehog 4",
-    "overview": "The fourth installment in the Sonic the Hedgehog film franchise. Plot TBA.",
-    "poster": "/6YdRrbMRRiyEFYM4Nq6J6nYOGlA.jpg",
-    "backdrop": "/wEp6fYvlzI8sSrZFyFQu3g71gM8.jpg",
+    "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+    "poster": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+    "backdrop": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
     "runtime": 0,
     "genres": [
      "Comedy",
@@ -6938,6 +6897,12 @@
    "type": "TV Program",
    "premiere": "Jun 4, 2011 - ?"
   },
+  "25634": {
+   "native": "미운 우리 새끼",
+   "network": "SBS",
+   "type": "TV Program",
+   "premiere": "Aug 26, 2016 - ?"
+  },
   "25744": {
    "native": "나 혼자 산다",
    "network": "MBC",
@@ -6961,12 +6926,6 @@
    "network": "MBC",
    "type": "TV Program",
    "premiere": "Mar 10, 2018 - ?"
-  },
-  "25634": {
-   "native": "미운 우리 새끼",
-   "network": "SBS",
-   "type": "TV Program",
-   "premiere": "Aug 26, 2016 - ?"
   },
   "28942": {
    "native": "놀라운 토요일",
@@ -7010,11 +6969,11 @@
    "type": "TV Program",
    "premiere": "Nov 9, 1980 - ?"
   },
-  "45693": {
-   "native": "아임 라이브",
-   "network": "",
+  "49125": {
+   "native": "신상출시 편스토랑",
+   "network": "KBS2",
    "type": "TV Program",
-   "premiere": "Mar 31, 2017 - ?"
+   "premiere": "Oct 25, 2019 - ?"
   },
   "51647": {
    "native": "1박 2일 시즌4",
@@ -7022,15 +6981,15 @@
    "type": "TV Program",
    "premiere": "Dec 8, 2019 - ?"
   },
-  "680725": {
-   "native": "스피킹 데드",
-   "network": "jTBC",
-   "type": "Drama",
-   "premiere": ""
-  },
   "64803": {
    "native": "아홉수 우리들",
    "network": "MBC",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "680725": {
+   "native": "스피킹 데드",
+   "network": "jTBC",
    "type": "Drama",
    "premiere": ""
   },
@@ -7052,23 +7011,29 @@
    "type": "Drama",
    "premiere": ""
   },
-  "710617": {
-   "native": "현혹",
-   "network": "Disney+",
-   "type": "Drama",
-   "premiere": ""
-  },
   "711569": {
    "native": "밑도 끝도 없이, 너다",
    "network": "Lifetime",
    "type": "Drama",
    "premiere": "Oct 24, 2026 - Dec 13, 2026"
   },
+  "710617": {
+   "native": "현혹",
+   "network": "Disney+",
+   "type": "Drama",
+   "premiere": ""
+  },
   "713685": {
    "native": "꼬리에 꼬리를 무는 그날 이야기",
    "network": "SBS",
    "type": "TV Program",
    "premiere": "Oct 21, 2021 - ?"
+  },
+  "719367": {
+   "native": "세상에서 가장 나쁜 소년",
+   "network": "Wavve",
+   "type": "Drama",
+   "premiere": ""
   },
   "719379": {
    "native": "벌거벗은 세계사 시즌 3",
@@ -7106,17 +7071,17 @@
    "type": "Drama",
    "premiere": "Dec 5, 2026 - Jan 10, 2027"
   },
-  "739999": {
-   "native": "유 퀴즈 온 더 블럭 : 시즌 4",
-   "network": "tvN",
-   "type": "TV Program",
-   "premiere": "Oct 5, 2022 - ?"
-  },
   "739125": {
    "native": "언내추럴",
    "network": "tvN",
    "type": "Drama",
    "premiere": ""
+  },
+  "739999": {
+   "native": "유 퀴즈 온 더 블럭 : 시즌 4",
+   "network": "tvN",
+   "type": "TV Program",
+   "premiere": "Oct 5, 2022 - ?"
   },
   "741261": {
    "native": "한문철의 블랙박스 리뷰",
@@ -7160,6 +7125,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "757079": {
+   "native": "살롱드립 시즌2",
+   "network": "",
+   "type": "TV Program",
+   "premiere": "Aug 8, 2023 - ?"
+  },
   "755345": {
    "native": "なにわ男子の逆転男子",
    "network": "TV Asahi",
@@ -7171,12 +7142,6 @@
    "network": "tvN",
    "type": "Drama",
    "premiere": ""
-  },
-  "757079": {
-   "native": "살롱드립 시즌2",
-   "network": "",
-   "type": "TV Program",
-   "premiere": "Aug 8, 2023 - ?"
   },
   "761885": {
    "native": "하얀 스캔들",
@@ -7190,17 +7155,17 @@
    "type": "Drama",
    "premiere": ""
   },
-  "764151": {
-   "native": "신의 집사",
-   "network": "",
-   "type": "Drama",
-   "premiere": ""
-  },
   "766007": {
    "native": "두 번째 시그널",
    "network": "tvN",
    "type": "Drama",
    "premiere": "Dec 7, 2026 - Dec 28, 2026"
+  },
+  "764151": {
+   "native": "신의 집사",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
   },
   "766049": {
    "native": "豊臣兄弟！",
@@ -7238,17 +7203,17 @@
    "type": "TV Program",
    "premiere": "May 28, 2024 - ?"
   },
-  "776133": {
-   "native": "크래시 시즌2 : 분노의 도로",
-   "network": "ENA Genie TV",
-   "type": "Drama",
-   "premiere": "Nov 16, 2026 - Dec 22, 2026"
-  },
   "778572": {
    "native": "재혼 황후",
    "network": "Disney+",
    "type": "Drama",
    "premiere": "Nov 3, 2026 - Nov 25, 2026"
+  },
+  "776133": {
+   "native": "크래시 시즌2 : 분노의 도로",
+   "network": "ENA Genie TV",
+   "type": "Drama",
+   "premiere": "Nov 16, 2026 - Dec 22, 2026"
   },
   "778656": {
    "native": "100일의 거짓말",
@@ -7262,14 +7227,14 @@
    "type": "Drama",
    "premiere": ""
   },
-  "779486": {
-   "native": "남편이 당선됐다",
+  "779492": {
+   "native": "여기는 Q대학교 입학처입니다",
    "network": "",
    "type": "Drama",
    "premiere": ""
   },
-  "779492": {
-   "native": "여기는 Q대학교 입학처입니다",
+  "779486": {
+   "native": "남편이 당선됐다",
    "network": "",
    "type": "Drama",
    "premiere": ""
@@ -7346,12 +7311,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "788474": {
-   "native": "슬리핑 닥터",
-   "network": "KBS2",
-   "type": "Drama",
-   "premiere": ""
-  },
   "787900": {
    "native": "ワンピース シーズン3",
    "network": "Netflix",
@@ -7364,15 +7323,21 @@
    "type": "Drama",
    "premiere": ""
   },
-  "788706": {
-   "native": "엠버스",
-   "network": "",
+  "788474": {
+   "native": "슬리핑 닥터",
+   "network": "KBS2",
    "type": "Drama",
    "premiere": ""
   },
   "788704": {
    "native": "철창살",
    "network": "ENA",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "788706": {
+   "native": "엠버스",
+   "network": "",
    "type": "Drama",
    "premiere": ""
   },
@@ -7520,6 +7485,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "797066": {
+   "native": "경복궁 탐정사무소",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
+  },
   "797068": {
    "native": "VS.超特急",
    "network": "NTV",
@@ -7529,12 +7500,6 @@
   "797296": {
    "native": "프로모터",
    "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
-  },
-  "797066": {
-   "native": "경복궁 탐정사무소",
-   "network": "",
    "type": "Drama",
    "premiere": ""
   },
@@ -7694,12 +7659,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "803560": {
-   "native": "해오름달 열이레",
-   "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
-  },
   "803492": {
    "native": "각잡힌 사이",
    "network": "Netflix",
@@ -7712,6 +7671,12 @@
    "type": "Drama",
    "premiere": "Oct 7, 2026 - Dec 9, 2026"
   },
+  "803560": {
+   "native": "해오름달 열이레",
+   "network": "tvN",
+   "type": "Drama",
+   "premiere": ""
+  },
   "803774": {
    "native": "가족계획 시즌2",
    "network": "COUPANG TV",
@@ -7721,6 +7686,12 @@
   "804182": {
    "native": "러브 어페어",
    "network": "Netflix",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "804326": {
+   "native": "巡るスワン",
+   "network": "NHK",
    "type": "Drama",
    "premiere": ""
   },
@@ -7735,12 +7706,6 @@
    "network": "tvN",
    "type": "TV Program",
    "premiere": "May 28, 2025 - ?"
-  },
-  "804326": {
-   "native": "巡るスワン",
-   "network": "NHK",
-   "type": "Drama",
-   "premiere": ""
   },
   "805266": {
    "native": "밤의 향",
@@ -7802,15 +7767,15 @@
    "type": "TV Program",
    "premiere": ""
   },
-  "807372": {
-   "native": "나미야 잡화점의 기적",
-   "network": "Disney+",
-   "type": "Drama",
-   "premiere": ""
-  },
   "807330": {
    "native": "대시",
    "network": "SBS",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "807372": {
+   "native": "나미야 잡화점의 기적",
+   "network": "Disney+",
    "type": "Drama",
    "premiere": ""
   },
@@ -7843,12 +7808,6 @@
    "network": "TVING",
    "type": "Drama",
    "premiere": ""
-  },
-  "807616": {
-   "native": "黒谷友香、お庭つくります",
-   "network": "BS-TBS",
-   "type": "TV Program",
-   "premiere": "Apr 5, 2025 - ?"
   },
   "807656": {
    "native": "마인드 닥터",
@@ -7904,17 +7863,17 @@
    "type": "Drama",
    "premiere": ""
   },
-  "808128": {
-   "native": "무한상사: 하와수 네버다이",
-   "network": "Wavve",
-   "type": "Drama",
-   "premiere": ""
-  },
   "808238": {
    "native": "히든에이지: 시간도둑을 찾아라",
    "network": "tvN",
    "type": "TV Program",
    "premiere": "Feb 24, 2026 - ?"
+  },
+  "808128": {
+   "native": "무한상사: 하와수 네버다이",
+   "network": "Wavve",
+   "type": "Drama",
+   "premiere": ""
   },
   "808284": {
    "native": "仮面ライダーマイス",
@@ -7964,17 +7923,17 @@
    "type": "Drama",
    "premiere": "Oct 1, 2026 - Dec 3, 2026"
   },
-  "809156": {
-   "native": "この味もまたいつか恋しくなる",
-   "network": "NHK BSP",
-   "type": "Drama",
-   "premiere": "Nov 14, 2026 - Nov 21, 2026"
-  },
   "809140": {
    "native": "あなたを殺す旅 シーズン２",
    "network": "FOD",
    "type": "Drama",
    "premiere": "Oct 8, 2026 - Nov 5, 2026"
+  },
+  "809156": {
+   "native": "この味もまたいつか恋しくなる",
+   "network": "NHK BSP",
+   "type": "Drama",
+   "premiere": "Nov 14, 2026 - Nov 21, 2026"
   },
   "809164": {
    "native": "おかえり、初恋。",
@@ -7986,7 +7945,7 @@
    "native": "kiDnap GAME",
    "network": "Channel A Fuji TV Viu",
    "type": "Drama",
-   "premiere": "Oct 6, 2026 - ?"
+   "premiere": "Oct 6, 2026 - Dec 15, 2026"
   },
   "809180": {
    "native": "가족관계증명서",
@@ -8054,27 +8013,27 @@
    "type": "Drama",
    "premiere": "Dec, 2026 - ?"
   },
-  "809822": {
-   "native": "青と碧",
-   "network": "BS Asahi",
-   "type": "Drama",
-   "premiere": "Oct 5, 2026 - Dec 7, 2026"
-  },
   "809798": {
    "native": "스타일 워즈",
    "network": "Disney+ Hulu",
    "type": "TV Program",
    "premiere": "Nov 11, 2026 - Dec 9, 2026"
   },
-  "810036": {
-   "native": "ツイステッド・シスターズ",
-   "network": "NHK BSP",
+  "809822": {
+   "native": "青と碧",
+   "network": "BS Asahi",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Oct 5, 2026 - Dec 7, 2026"
   },
   "809850": {
    "native": "학교 다녀왔습니다",
    "network": "KBS2",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "810036": {
+   "native": "ツイステッド・シスターズ",
+   "network": "NHK BSP",
    "type": "Drama",
    "premiere": ""
   },
@@ -8084,23 +8043,17 @@
    "type": "Drama",
    "premiere": ""
   },
-  "810324": {
-   "native": "궁전랜드",
-   "network": "TVING , tvN ,",
-   "type": "Drama",
-   "premiere": ""
-  },
   "810454": {
    "native": "주한이국대사관",
    "network": "tvN",
    "type": "Drama",
    "premiere": ""
   },
-  "810554": {
-   "native": "MR -医薬情報担当者-",
-   "network": "WOWOW",
+  "810324": {
+   "native": "궁전랜드",
+   "network": "TVING , tvN ,",
    "type": "Drama",
-   "premiere": "Oct 4, 2026 - Nov 1, 2026"
+   "premiere": ""
   },
   "810726": {
    "native": "우리들의 발라드 시즌2",
@@ -8108,17 +8061,23 @@
    "type": "TV Program",
    "premiere": "Oct 5, 2026 - ?"
   },
-  "810732": {
-   "native": "전현무계획 시즌4",
-   "network": "MBN",
-   "type": "TV Program",
-   "premiere": "Jul 3, 2026 - Dec 11, 2026"
+  "810554": {
+   "native": "MR -医薬情報担当者-",
+   "network": "WOWOW",
+   "type": "Drama",
+   "premiere": "Oct 4, 2026 - Nov 1, 2026"
   },
   "810734": {
    "native": "욕망의 덫",
    "network": "KBS2",
    "type": "Drama",
    "premiere": "Aug 10, 2026 - ?"
+  },
+  "810732": {
+   "native": "전현무계획 시즌4",
+   "network": "MBN",
+   "type": "TV Program",
+   "premiere": "Jul 3, 2026 - Dec 11, 2026"
   },
   "810736": {
    "native": "미스터 바코드",
@@ -8144,12 +8103,6 @@
    "type": "Drama",
    "premiere": "Oct 26, 2026 - ?"
   },
-  "810918": {
-   "native": "틈만 나면, 시즌5",
-   "network": "SBS",
-   "type": "TV Program",
-   "premiere": "Aug 11, 2026 - ?"
-  },
   "810930": {
    "native": "スパドラ★クエスト",
    "network": "Fuji TV",
@@ -8162,15 +8115,15 @@
    "type": "TV Program",
    "premiere": "Jul 16, 2026 - ?"
   },
-  "811136": {
-   "native": "언니, 이번 생엔 내가 왕비야",
-   "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
-  },
   "811134": {
    "native": "써닝야구단",
    "network": "TVING",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "811136": {
+   "native": "언니, 이번 생엔 내가 왕비야",
+   "network": "tvN",
    "type": "Drama",
    "premiere": ""
   },
@@ -8360,23 +8313,23 @@
    "type": "Drama",
    "premiere": "Oct 18, 2026 - ?"
   },
-  "812110": {
-   "native": "ヒマチの嬢王",
-   "network": "DMM TV",
-   "type": "Drama",
-   "premiere": ""
-  },
   "812116": {
    "native": "赤灯えれじい",
    "network": "BS TV Tokyo , TV Aichi , TV Hokkaido , TV Setouchi , TV Tokyo , TVQ Kyushu Broadcasting ,",
    "type": "Drama",
    "premiere": "Oct 9, 2026 - ?"
   },
+  "812110": {
+   "native": "ヒマチの嬢王",
+   "network": "DMM TV",
+   "type": "Drama",
+   "premiere": ""
+  },
   "812118": {
    "native": "ポリティカルパン",
    "network": "Fuji TV",
    "type": "Drama",
-   "premiere": "Oct 7, 2026 - ?"
+   "premiere": "Oct 7, 2026 - Dec 16, 2026"
   },
   "812122": {
    "native": "いろはの恋は時代をかける",
@@ -8396,17 +8349,17 @@
    "type": "Drama",
    "premiere": "Oct 8, 2026 - ?"
   },
-  "812144": {
-   "native": "まめとむぎ",
-   "network": "TV Tokyo",
-   "type": "Drama",
-   "premiere": "Oct 3, 2026 - ?"
-  },
   "812148": {
    "native": "仮面ライダーマイス 十二支十色",
    "network": "",
    "type": "Drama",
    "premiere": "Sep 12, 2026 - ?"
+  },
+  "812144": {
+   "native": "まめとむぎ",
+   "network": "TV Tokyo",
+   "type": "Drama",
+   "premiere": "Oct 3, 2026 - ?"
   },
   "812154": {
    "native": "南田南弁護士は天才肌",
@@ -8418,7 +8371,7 @@
    "native": "溺愛カレシの作り方 〜セから本命になる⼥の⼦の話〜",
    "network": "TV Tokyo",
    "type": "Drama",
-   "premiere": "Sep 30, 2026 - ?"
+   "premiere": "Sep 30, 2026 - Dec 16, 2026"
   },
   "812162": {
    "native": "はだかんぼうたち",
@@ -8606,29 +8559,23 @@
    "type": "TV Program",
    "premiere": "Oct 7, 2026 - ?"
   },
-  "812692": {
-   "native": "IDOL'S TABLE",
-   "network": "Mnet",
-   "type": "TV Program",
-   "premiere": "Oct 6, 2026 - ?"
-  },
   "812672": {
    "native": "彼女の妹〜誘惑だらけのサンカク関係〜",
    "network": "Tokyo MX",
    "type": "Drama",
    "premiere": "Oct 2, 2026 - ?"
   },
+  "812692": {
+   "native": "IDOL'S TABLE",
+   "network": "Mnet",
+   "type": "TV Program",
+   "premiere": "Oct 6, 2026 - ?"
+  },
   "812762": {
    "native": "溺愛 ～ 実は、最強ヒーロー ～",
    "network": "Tokyo MX",
    "type": "Drama",
    "premiere": "Oct 30, 2026 - ?"
-  },
-  "812774": {
-   "native": "ボーダーズ 警視庁特殊事件対策班",
-   "network": "TV Tokyo",
-   "type": "Drama",
-   "premiere": "Oct 16, 2026 - ?"
   },
   "812792": {
    "native": "女帝",
@@ -8654,23 +8601,17 @@
    "type": "Drama",
    "premiere": "Oct 4, 2026 - Nov 8, 2026"
   },
-  "812910": {
-   "native": "嘘をついた私たち",
-   "network": "BS TV Tokyo , TV Osaka ,",
-   "type": "Drama",
-   "premiere": "Oct 9, 2026 - ?"
-  },
   "812914": {
    "native": "もうええわ",
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": "Oct 3, 2026"
   },
-  "812924": {
-   "native": "≠ME 名無しのシンデレラ",
-   "network": "Fuji TV",
-   "type": "TV Program",
-   "premiere": "Oct 6, 2026 - ?"
+  "812774": {
+   "native": "ボーダーズ 警視庁特殊事件対策班",
+   "network": "TV Tokyo",
+   "type": "Drama",
+   "premiere": "Oct 16, 2026 - ?"
   },
   "812940": {
    "native": "ノンレムの窓2026・冬",
@@ -8678,17 +8619,29 @@
    "type": "Drama",
    "premiere": ""
   },
+  "812910": {
+   "native": "嘘をついた私たち",
+   "network": "BS TV Tokyo , TV Osaka ,",
+   "type": "Drama",
+   "premiere": "Oct 9, 2026 - ?"
+  },
   "812950": {
    "native": "きんつくろい -金繕い-",
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": "Oct 8, 2026"
   },
-  "812958": {
-   "native": "はかねこ日記 ～あの日の続き～",
-   "network": "TV Osaka",
+  "812924": {
+   "native": "≠ME 名無しのシンデレラ",
+   "network": "Fuji TV",
+   "type": "TV Program",
+   "premiere": "Oct 6, 2026 - ?"
+  },
+  "813194": {
+   "native": "告解",
+   "network": "WOWOW",
    "type": "Drama",
-   "premiere": "Sep 15, 2026 - ?"
+   "premiere": ""
   },
   "813038": {
    "native": "50일의 썸",
@@ -8702,33 +8655,21 @@
    "type": "TV Program",
    "premiere": "Apr 5, 2025 - ?"
   },
-  "813194": {
-   "native": "告解",
-   "network": "WOWOW",
-   "type": "Drama",
-   "premiere": ""
-  },
   "813222": {
    "native": "M!LKに言ってみ？",
    "network": "NTV",
    "type": "TV Program",
    "premiere": "Oct 6, 2026 - ?"
   },
-  "813284": {
-   "native": "KAGOSHIMAスッゲーヒーローズ",
-   "network": "",
-   "type": "Drama",
-   "premiere": ""
-  },
-  "813288": {
-   "native": "神のクイズ",
-   "network": "Amazon Prime",
-   "type": "Drama",
-   "premiere": "Dec 4, 2026"
-  },
   "813324": {
    "native": "水車館の殺人",
    "network": "Hulu",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "813284": {
+   "native": "KAGOSHIMAスッゲーヒーローズ",
+   "network": "",
    "type": "Drama",
    "premiere": ""
   },
@@ -8737,6 +8678,12 @@
    "network": "",
    "type": "Drama",
    "premiere": "Oct 1, 2026"
+  },
+  "813288": {
+   "native": "神のクイズ",
+   "network": "Amazon Prime",
+   "type": "Drama",
+   "premiere": "Dec 4, 2026"
   },
   "813364": {
    "native": "수화 : 너를 듣는 방법",
@@ -8844,7 +8791,7 @@
    "native": "잠자는 공주와 꿈꾸는 악마",
    "network": "",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Dec 10, 2026"
   },
   "813796": {
    "native": "상남자의 여행법 in 대만",
@@ -8888,17 +8835,17 @@
    "type": "Drama",
    "premiere": "Oct 21, 2026 - ?"
   },
-  "813850": {
-   "native": "はだかんぼうたち Another Story",
-   "network": "Telasa",
-   "type": "Drama",
-   "premiere": "Oct 17, 2026 - Oct 31, 2026"
-  },
   "813836": {
    "native": "ウォーターボーイズ2027",
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": ""
+  },
+  "813850": {
+   "native": "はだかんぼうたち Another Story",
+   "network": "Telasa",
+   "type": "Drama",
+   "premiere": "Oct 17, 2026 - Oct 31, 2026"
   },
   "813868": {
    "native": "WELCOME TO SOULITE From A2O SOUL A2O LITE",
@@ -8924,17 +8871,17 @@
    "type": "Drama",
    "premiere": "Nov 18, 2026 - Dec 16, 2026"
   },
-  "813908": {
-   "native": "사운드:트랙 - 봄 내음보다 너를",
-   "network": "KBS2",
-   "type": "Drama",
-   "premiere": "Nov 18, 2026"
-  },
   "813910": {
    "native": "사운드:트랙 - 연극이 끝난 후",
    "network": "KBS2",
    "type": "Drama",
    "premiere": "Nov 19, 2026"
+  },
+  "813908": {
+   "native": "사운드:트랙 - 봄 내음보다 너를",
+   "network": "KBS2",
+   "type": "Drama",
+   "premiere": "Nov 18, 2026"
   },
   "813912": {
    "native": "사운드:트랙 - 나의 외로움이 널 부를 때",
@@ -8964,7 +8911,7 @@
    "native": "사운드:트랙 - 거짓말 거짓말 거짓말",
    "network": "KBS2",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Dec 10, 2026"
   },
   "813922": {
    "native": "사운드:트랙 - 가을 아침",
@@ -9014,17 +8961,17 @@
    "type": "TV Program",
    "premiere": "Oct 9, 2026"
   },
-  "814088": {
-   "native": "ラブ トランジット 35+",
-   "network": "Amazon Prime",
-   "type": "TV Program",
-   "premiere": "Oct 22, 2026 - Nov 5, 2026"
-  },
   "814090": {
    "native": "猫侍 -ビギニング-",
    "network": "BS Asahi",
    "type": "Drama",
    "premiere": ""
+  },
+  "814088": {
+   "native": "ラブ トランジット 35+",
+   "network": "Amazon Prime",
+   "type": "TV Program",
+   "premiere": "Oct 22, 2026 - Nov 5, 2026"
   },
   "814126": {
    "native": "네가 쏟아지다 : 연애 금지 구역",
@@ -9112,7 +9059,7 @@
   },
   "814420": {
    "native": "アンメット ある脳外科医の日記 シーズン2",
-   "network": "Fuji TV",
+   "network": "Fuji TV , Kansai TV ,",
    "type": "Drama",
    "premiere": ""
   },
@@ -9122,21 +9069,15 @@
    "type": "Drama",
    "premiere": "Oct 17, 2026 - ?"
   },
-  "814458": {
-   "native": "君がいちばんしたいこと",
-   "network": "FOD",
-   "type": "Drama",
-   "premiere": ""
-  },
   "814462": {
    "native": "ワンフォーオール・オールフォーマーダー",
    "network": "MBS TVK",
    "type": "Drama",
    "premiere": "Dec 4, 2026 - ?"
   },
-  "814510": {
-   "native": "極道上司に愛されたら2",
-   "network": "MBS",
+  "814458": {
+   "native": "君がいちばんしたいこと",
+   "network": "FOD",
    "type": "Drama",
    "premiere": ""
   },
@@ -9145,6 +9086,12 @@
    "network": "TV Tokyo",
    "type": "TV Program",
    "premiere": "Nov 7, 2026"
+  },
+  "814510": {
+   "native": "極道上司に愛されたら2",
+   "network": "MBS",
+   "type": "Drama",
+   "premiere": ""
   },
   "814540": {
    "native": "田中・イン・ワンダーランド",
@@ -9284,17 +9231,17 @@
    "type": "TV Program",
    "premiere": "Oct 15, 2026 - ?"
   },
-  "814754": {
-   "native": "After One Night",
-   "network": "",
-   "type": "Drama",
-   "premiere": "Nov 9, 2026 - ?"
-  },
   "814752": {
    "native": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
    "network": "ENA",
    "type": "TV Program",
    "premiere": ""
+  },
+  "814754": {
+   "native": "After One Night",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Nov 9, 2026 - ?"
   },
   "814758": {
    "native": "밀실",
@@ -9458,6 +9405,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "815204": {
+   "native": "トークサバイバー シーズン4",
+   "network": "Netflix",
+   "type": "TV Program",
+   "premiere": "Nov 10, 2026"
+  },
   "815208": {
    "native": "風呂メシトラベラー",
    "network": "Fuji TV",
@@ -9500,39 +9453,21 @@
    "type": "Drama",
    "premiere": ""
   },
-  "815228": {
-   "native": "真ん中の男",
-   "network": "",
-   "type": "Movie",
-   "premiere": ""
-  },
-  "815238": {
-   "native": "雷電",
-   "network": "",
-   "type": "Movie",
-   "premiere": ""
-  },
   "815246": {
    "native": "週刊連載Fの大罪",
    "network": "Fuji TV Kansai TV",
    "type": "Drama",
    "premiere": ""
   },
-  "815204": {
-   "native": "トークサバイバー シーズン4",
-   "network": "Netflix",
-   "type": "TV Program",
-   "premiere": "Nov 10, 2026"
+  "815248": {
+   "native": "黒崎くんの言いなりになんてならない Season2",
+   "network": "FOD",
+   "type": "Drama",
+   "premiere": ""
   },
   "815252": {
    "native": "復讐の追憶",
    "network": "NHK",
-   "type": "Drama",
-   "premiere": ""
-  },
-  "815248": {
-   "native": "黒崎くんの言いなりになんてならない Season2",
-   "network": "FOD",
    "type": "Drama",
    "premiere": ""
   },
@@ -9554,17 +9489,17 @@
    "type": "TV Program",
    "premiere": "Nov 20, 2026"
   },
-  "815268": {
-   "native": "스마일 클리닉",
-   "network": "COUPANG TV",
-   "type": "TV Program",
-   "premiere": "Dec 3, 2026 - ?"
-  },
   "815270": {
    "native": "런투게더",
    "network": "Wavve",
    "type": "TV Program",
    "premiere": "Dec 4, 2026 - ?"
+  },
+  "815268": {
+   "native": "스마일 클리닉",
+   "network": "COUPANG TV",
+   "type": "TV Program",
+   "premiere": "Dec 3, 2026 - ?"
   },
   "815274": {
    "native": "대표님 사내연애는 금지입니다",
@@ -9662,15 +9597,15 @@
    "type": "Drama",
    "premiere": ""
   },
-  "815374": {
-   "native": "60点の夫婦でいいのに",
-   "network": "TV Aichi TV Hokkaido TV Osaka TV Setouchi TV Tokyo TVQ Kyushu Broadcasting",
-   "type": "Drama",
-   "premiere": ""
-  },
   "815376": {
    "native": "奇妙な家 ～【報告】とある未解決事件について～",
    "network": "YTV",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815374": {
+   "native": "60点の夫婦でいいのに",
+   "network": "TV Aichi TV Hokkaido TV Osaka TV Setouchi TV Tokyo TVQ Kyushu Broadcasting",
    "type": "Drama",
    "premiere": ""
   },
@@ -9738,7 +9673,7 @@
    "native": "비틀린 넥타이 언센서드",
    "network": "",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Dec 10, 2026"
   },
   "815494": {
    "native": "結婚しましょう、恋する前に",
@@ -9752,15 +9687,15 @@
    "type": "Drama",
    "premiere": "Dec 8, 2026 - ?"
   },
-  "815534": {
-   "native": "鉄火ノ超理人メシアガレイド",
-   "network": "TV Asahi",
-   "type": "Drama",
-   "premiere": ""
-  },
   "815554": {
    "native": "相上さんはニセモノ ～大嫌いな幼なじみに抱かれます～",
    "network": "Tokyo MX",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815534": {
+   "native": "鉄火ノ超理人メシアガレイド",
+   "network": "TV Asahi",
    "type": "Drama",
    "premiere": ""
   },

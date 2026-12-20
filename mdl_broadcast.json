@@ -1,114 +1,6 @@
 {
- "fetched_utc": "2026-12-19T18:25:21Z",
+ "fetched_utc": "2026-12-20T08:05:14Z",
  "episodes": [
-  {
-   "id": 814776,
-   "slug": "host-manyoshu",
-   "date": "2026-12-18",
-   "time": [
-    5,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Host Manyoshu",
-   "label": "Episode 5 - 4"
-  },
-  {
-   "id": 812774,
-   "slug": "borders-keishicho-tokushu-jiken-taisaku-han",
-   "date": "2026-12-18",
-   "time": [
-    6,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Borders: Keishicho Tokushu Jiken Taisaku Han",
-   "label": "Episode 9"
-  },
-  {
-   "id": 792568,
-   "slug": "timeleszman",
-   "date": "2026-12-18",
-   "time": [
-    6,
-    55
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Timeleszman",
-   "label": "Episode 76"
-  },
-  {
-   "id": 811594,
-   "slug": "lost-10",
-   "date": "2026-12-18",
-   "time": [
-    7,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Lost 10",
-   "label": "Episode 10"
-  },
-  {
-   "id": 812762,
-   "slug": "dekiai-jitsu-wa-saikyo-hero",
-   "date": "2026-12-18",
-   "time": [
-    8,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Dekiai: Jitsu wa, Saikyo Hero",
-   "label": "Episode 8"
-  },
-  {
-   "id": 812144,
-   "slug": "mame-to-mugi",
-   "date": "2026-12-18",
-   "time": [
-    9,
-    10
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Mame to Mugi",
-   "label": "Episode 12"
-  },
-  {
-   "id": 808926,
-   "slug": "ultraman-teo",
-   "date": "2026-12-18",
-   "time": [
-    18,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Ultraman Teo",
-   "label": "Episode 23"
-  },
-  {
-   "id": 814872,
-   "slug": "tonteki-kutteru-baai-janai",
-   "date": "2026-12-18",
-   "time": [
-    22,
-    30
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Tonteki Kutteru Baai Janai!!",
-   "label": "Episode 1"
-  },
-  {
-   "id": 814596,
-   "slug": "hanazakari-no-kimitachi-e",
-   "date": "2026-12-18",
-   "time": [
-    23,
-    30
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Hanazakari no Kimitachi e",
-   "label": "Episode 3"
-  },
   {
    "id": 755345,
    "slug": "mada-update-shitenai-no-presents-gyakuten-danshi",
@@ -194,12 +86,36 @@
    "label": "Episode 10"
   },
   {
+   "id": 853256,
+   "slug": "school-trip-joined-a-group-i-m-not-close-to-season-2-after-story",
+   "date": "2026-12-19",
+   "time": [
+    10,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "School Trip: Joined a Group I'm Not Close to Season 2 - After Story",
+   "label": "Episode 1"
+  },
+  {
    "id": 808284,
    "slug": "kamen-rider-my-th",
    "date": "2026-12-19",
    "time": [
     18,
     0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Kamen Rider MY-TH",
+   "label": "Episode 15"
+  },
+  {
+   "id": 810846,
+   "slug": "kakusei-hunter-omegahorn",
+   "date": "2026-12-19",
+   "time": [
+    18,
+    30
    ],
    "tz": "Asia/Tokyo",
    "title": "Kakusei Hunter Omegahorn",
@@ -247,18 +163,6 @@
    "date": "2026-12-20",
    "time": [
     6,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Golden SixTONES",
-   "label": "Episode 75"
-  },
-  {
-   "id": 813194,
-   "slug": "kokkai",
-   "date": "2026-12-20",
-   "time": [
-    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -527,7 +431,7 @@
    ],
    "tz": "Asia/Tokyo",
    "title": "MOGURA Season 2: Kuro Tokuryu Sennyu Sosa",
-   "label": "Episode 4 - 3"
+   "label": "Episode 2 - 1"
   },
   {
    "id": 774383,
@@ -626,6 +530,24 @@
    "label": "Episode 64"
   },
   {
+   "id": 812126,
+   "slug": "kyoto-o",
+   "date": "2026-12-24",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Kyoto O",
+   "label": "Movie"
+  },
+  {
+   "id": 812662,
+   "slug": "kimi-no-oto",
+   "date": "2026-12-24",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Kimi no Oto",
+   "label": "Movie"
+  },
+  {
    "id": 807616,
    "slug": "kurotani-tomoka-oniwa-tsukurimasu",
    "date": "2026-12-24",
@@ -696,6 +618,18 @@
    "tz": "Asia/Tokyo",
    "title": "Red Light Elegy",
    "label": "Episode 12"
+  },
+  {
+   "id": 853232,
+   "slug": "hakugin-sanso-senkyo-mae-the-worst-customer",
+   "date": "2026-12-24",
+   "time": [
+    9,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Hakugin Sanso Senkyo Mae: The Worst Customer",
+   "label": "Episode 1"
   },
   {
    "id": 815366,
@@ -794,184 +728,52 @@
    "label": "Episode 65"
   },
   {
-   "id": 771861,
-   "slug": "show-business",
-   "date": "2026-12-18",
-   "time": [
-    2,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Tantara",
-   "label": "Episode 10 - 15"
-  },
-  {
-   "id": 815338,
-   "slug": "just-makeup-season-2",
-   "date": "2026-12-18",
-   "time": [
-    2,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Just Makeup Season 2",
-   "label": "Episode 8 - 9"
-  },
-  {
-   "id": 809180,
-   "slug": "gajok-gwangye-jeungmyeongseo",
-   "date": "2026-12-18",
-   "time": [
-    4,
-    5
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Family Register",
-   "label": "Episode 105"
-  },
-  {
-   "id": 803774,
-   "slug": "family-matters-season-2",
-   "date": "2026-12-18",
+   "id": 814648,
+   "slug": "aqua-man",
+   "date": "2026-12-25",
    "time": [
     5,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Family Matters Season 2",
+   "tz": "Asia/Tokyo",
+   "title": "Aqua Man",
    "label": "Episode 1 - 2"
   },
   {
-   "id": 780066,
-   "slug": "delicious-guys-season-3",
-   "date": "2026-12-18",
+   "id": 792568,
+   "slug": "timeleszman",
+   "date": "2026-12-25",
    "time": [
-    5,
+    6,
+    55
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Timeleszman",
+   "label": "Episode 77"
+  },
+  {
+   "id": 812762,
+   "slug": "dekiai-jitsu-wa-saikyo-hero",
+   "date": "2026-12-25",
+   "time": [
+    8,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Delicious Guys Season 3",
-   "label": "Episode 127"
-  },
-  {
-   "id": 811490,
-   "slug": "eommaga-michyeosseoyo",
-   "date": "2026-12-18",
-   "time": [
-    5,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Mission: Mompossible",
-   "label": "Episode 59"
-  },
-  {
-   "id": 814752,
-   "slug": "kadeu-han-jange-ujeongi-heundeullineun-jureun-mollatseumnidaman",
-   "date": "2026-12-18",
-   "time": [
-    5,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Who Knew a Card Could Do This?",
-   "label": "Episode 1"
-  },
-  {
-   "id": 814738,
-   "slug": "just-human-friends",
-   "date": "2026-12-18",
-   "time": [
-    5,
-    35
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Just Human Friends",
-   "label": "Episode 4"
-  },
-  {
-   "id": 807710,
-   "slug": "men-s-life-these-days-groom-s-class-season-2",
-   "date": "2026-12-18",
-   "time": [
-    6,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Men's Life These Days: Groom's Class Season 2",
-   "label": "Episode 39"
-  },
-  {
-   "id": 853164,
-   "slug": "jun-hyun-moo-s-plan-season-5",
-   "date": "2026-12-18",
-   "time": [
-    6,
-    10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Jun Hyun Moo's Plan Season 5",
-   "label": "Episode 1"
-  },
-  {
-   "id": 789878,
-   "slug": "good-partner-season-2",
-   "date": "2026-12-18",
-   "time": [
-    6,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Good Partner Season 2",
+   "tz": "Asia/Tokyo",
+   "title": "Dekiai: Jitsu wa, Saikyo Hero",
    "label": "Episode 9"
   },
   {
-   "id": 815466,
-   "slug": "miseu-and-miseuteo-bultaneun-geumyoil",
-   "date": "2026-12-18",
+   "id": 812110,
+   "slug": "himachi-no-joo",
+   "date": "2026-12-25",
    "time": [
-    7,
+    9,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Miseu and Miseuteo Bultaneun Geumyoil",
-   "label": "Episode 2"
-  },
-  {
-   "id": 25744,
-   "slug": "i-live-alone",
-   "date": "2026-12-18",
-   "time": [
-    8,
-    10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "I Live Alone",
-   "label": "Episode 678"
-  },
-  {
-   "id": 812316,
-   "slug": "my-genie-secretary",
-   "date": "2026-12-18",
-   "time": [
-    8,
-    10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "My Genie Secretary",
-   "label": "Episode 15"
-  },
-  {
-   "id": 815274,
-   "slug": "gentlemen-no-dating",
-   "date": "2026-12-18",
-   "time": [
-    21,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Gentlemen, No Dating",
-   "label": "Episode 3"
+   "tz": "Asia/Tokyo",
+   "title": "Himachi no Joo",
+   "label": "Episode 1"
   },
   {
    "id": 25576,
@@ -1118,36 +920,24 @@
    "label": "Episode 429"
   },
   {
+   "id": 45671,
+   "slug": "korea-sings",
+   "date": "2026-12-19",
+   "time": [
+    21,
+    10
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Korea Sings",
+   "label": "Episode 2197"
+  },
+  {
    "id": 35517,
    "slug": "boss-in-the-mirror",
    "date": "2026-12-20",
    "time": [
     1,
     45
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Boss in the Mirror",
-   "label": "Episode 388"
-  },
-  {
-   "id": 25565,
-   "slug": "running-man",
-   "date": "2026-12-20",
-   "time": [
-    3,
-    10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Running Man",
-   "label": "Episode 832 - 834"
-  },
-  {
-   "id": 51647,
-   "slug": "2-days-1-night-season-4",
-   "date": "2026-12-20",
-   "time": [
-    3,
-    15
    ],
    "tz": "Asia/Seoul",
    "title": "2 Days & 1 Night Season 4",
@@ -1814,6 +1604,15 @@
    "label": "Episode 995"
   },
   {
+   "id": 796720,
+   "slug": "mission-cross-2",
+   "date": "2026-12-24",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Mission Cross 2",
+   "label": "Movie"
+  },
+  {
    "id": 815268,
    "slug": "the-smile-clinic",
    "date": "2026-12-24",
@@ -1835,7 +1634,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Gambler vs. Chronomancer",
-   "label": "Episode 9 - 46"
+   "label": "Episode 7 - 44"
   },
   {
    "id": 812406,
@@ -2016,6 +1815,234 @@
    "tz": "Asia/Seoul",
    "title": "Wintertime",
    "label": "Episode 10 - 9"
+  },
+  {
+   "id": 809600,
+   "slug": "my-sibling-s-romance-season-2",
+   "date": "2026-12-24",
+   "time": [
+    20,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "My Sibling's Romance Season 2",
+   "label": "Episode 7"
+  },
+  {
+   "id": 815270,
+   "slug": "run-together",
+   "date": "2026-12-24",
+   "time": [
+    20,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Run Together",
+   "label": "Episode 5"
+  },
+  {
+   "id": 771861,
+   "slug": "show-business",
+   "date": "2026-12-25",
+   "time": [
+    2,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Tantara",
+   "label": "Episode 16 - 21"
+  },
+  {
+   "id": 815338,
+   "slug": "just-makeup-season-2",
+   "date": "2026-12-25",
+   "time": [
+    2,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Just Makeup Season 2",
+   "label": "Episode 10"
+  },
+  {
+   "id": 809180,
+   "slug": "gajok-gwangye-jeungmyeongseo",
+   "date": "2026-12-25",
+   "time": [
+    4,
+    5
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Family Register",
+   "label": "Episode 110"
+  },
+  {
+   "id": 810734,
+   "slug": "yokmangui-deot",
+   "date": "2026-12-25",
+   "time": [
+    4,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "A Trap Called Desire",
+   "label": "Episode 86"
+  },
+  {
+   "id": 803774,
+   "slug": "family-matters-season-2",
+   "date": "2026-12-25",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Family Matters Season 2",
+   "label": "Episode 3 - 4"
+  },
+  {
+   "id": 780066,
+   "slug": "delicious-guys-season-3",
+   "date": "2026-12-25",
+   "time": [
+    5,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Delicious Guys Season 3",
+   "label": "Episode 128"
+  },
+  {
+   "id": 811490,
+   "slug": "eommaga-michyeosseoyo",
+   "date": "2026-12-25",
+   "time": [
+    5,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Mission: Mompossible",
+   "label": "Episode 64"
+  },
+  {
+   "id": 814752,
+   "slug": "kadeu-han-jange-ujeongi-heundeullineun-jureun-mollatseumnidaman",
+   "date": "2026-12-25",
+   "time": [
+    5,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Who Knew a Card Could Do This?",
+   "label": "Episode 2"
+  },
+  {
+   "id": 814738,
+   "slug": "just-human-friends",
+   "date": "2026-12-25",
+   "time": [
+    5,
+    35
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Just Human Friends",
+   "label": "Episode 5"
+  },
+  {
+   "id": 815446,
+   "slug": "damhapdaehoe",
+   "date": "2026-12-25",
+   "time": [
+    5,
+    35
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Damhapdaehoe",
+   "label": "Episode 1 - 2"
+  },
+  {
+   "id": 807710,
+   "slug": "men-s-life-these-days-groom-s-class-season-2",
+   "date": "2026-12-25",
+   "time": [
+    6,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Men's Life These Days: Groom's Class Season 2",
+   "label": "Episode 40"
+  },
+  {
+   "id": 853164,
+   "slug": "jun-hyun-moo-s-plan-season-5",
+   "date": "2026-12-25",
+   "time": [
+    6,
+    10
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Jun Hyun Moo's Plan Season 5",
+   "label": "Episode 2"
+  },
+  {
+   "id": 796052,
+   "slug": "your-ground",
+   "date": "2026-12-25",
+   "time": [
+    6,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "On Your Ground",
+   "label": "Episode 1"
+  },
+  {
+   "id": 789878,
+   "slug": "good-partner-season-2",
+   "date": "2026-12-25",
+   "time": [
+    6,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Good Partner Season 2",
+   "label": "Episode 11"
+  },
+  {
+   "id": 815466,
+   "slug": "miseu-and-miseuteo-bultaneun-geumyoil",
+   "date": "2026-12-25",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Miseu and Miseuteo Bultaneun Geumyoil",
+   "label": "Episode 3"
+  },
+  {
+   "id": 25744,
+   "slug": "i-live-alone",
+   "date": "2026-12-25",
+   "time": [
+    8,
+    10
+   ],
+   "tz": "Asia/Seoul",
+   "title": "I Live Alone",
+   "label": "Episode 679"
+  },
+  {
+   "id": 812316,
+   "slug": "my-genie-secretary",
+   "date": "2026-12-25",
+   "time": [
+    8,
+    10
+   ],
+   "tz": "Asia/Seoul",
+   "title": "My Genie Secretary",
+   "label": "Episode 16"
   },
   {
    "id": 814186,
@@ -2478,6 +2505,16 @@
    "predicted": true
   },
   {
+   "id": 853244,
+   "slug": "make-30-million-yen-osaka-pegasus-arc",
+   "date": "2026-10-14",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Make 30 Million Yen! Osaka Pegasus Arc",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 809606,
    "slug": "a-calm-sea-and-beautiful-days-with-you-season-2",
    "date": "2026-10-15",
@@ -2704,6 +2741,16 @@
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "Shadows of the Ten Ninja",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 853240,
+   "slug": "the-mermaid-s-house",
+   "date": "2026-10-23",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "The Mermaid's House",
    "label": "Premiere",
    "predicted": true
   },
@@ -3008,6 +3055,16 @@
    "predicted": true
   },
   {
+   "id": 853252,
+   "slug": "break-the-coin",
+   "date": "2026-11-14",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Break the Coin",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 784472,
    "slug": "the-records-of-the-silla-tang-war",
    "date": "2026-11-14",
@@ -3114,6 +3171,16 @@
    "time": null,
    "tz": "Asia/Seoul",
    "title": "The Blue Road",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 853238,
+   "slug": "the-merge",
+   "date": "2026-11-20",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "The Merge",
    "label": "Premiere",
    "predicted": true
   },
@@ -3258,6 +3325,16 @@
    "predicted": true
   },
   {
+   "id": 853246,
+   "slug": "usotsuki-yuriko-shinjitsu-no-koi",
+   "date": "2026-12-04",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Usotsuki Yuriko, Shinjitsu no Koi",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 734539,
    "slug": "gift",
    "date": "2026-12-05",
@@ -3388,6 +3465,16 @@
    "predicted": true
   },
   {
+   "id": 853236,
+   "slug": "cosplay-monster",
+   "date": "2026-12-11",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Cosplay Monster",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 853104,
    "slug": "ippai-dake-tsukiatte",
    "date": "2026-12-11",
@@ -3488,6 +3575,36 @@
    "predicted": true
   },
   {
+   "id": 803774,
+   "slug": "family-matters-season-2",
+   "date": "2026-12-18",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Family Matters Season 2",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 853248,
+   "slug": "futari-kiri-no-sankaku-kankei-koibito-wa-nijujinkaku-deshita",
+   "date": "2026-12-18",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Futari Kiri no Sankaku Kankei: Koibito wa Nijujinkaku deshita",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 814776,
+   "slug": "host-manyoshu",
+   "date": "2026-12-18",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Host Manyoshu",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 814912,
    "slug": "rebel",
    "date": "2026-12-18",
@@ -3498,12 +3615,42 @@
    "predicted": true
   },
   {
+   "id": 853250,
+   "slug": "suki-ni-natta-sensei-wa-okaasan-no-moto-kare-deshita",
+   "date": "2026-12-18",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Suki ni Natta Sensei wa, Okasan no Moto Kare deshita.",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 814872,
    "slug": "tonteki-kutteru-baai-janai",
    "date": "2026-12-19",
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "Tonteki Kutteru Baai Janai!!",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 813194,
+   "slug": "kokkai",
+   "date": "2026-12-20",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Kokkai",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 853256,
+   "slug": "school-trip-joined-a-group-i-m-not-close-to-season-2-after-story",
+   "date": "2026-12-20",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "School Trip: Joined a Group I'm Not Close to Season 2 - After Story",
    "label": "Premiere",
    "predicted": true
   },
@@ -4124,6 +4271,26 @@
    "time": null,
    "tz": "Asia/Seoul",
    "title": "Mr. Trot Season 4",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 853164,
+   "slug": "jun-hyun-moo-s-plan-season-5",
+   "date": "2026-12-18",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Jun Hyun Moo's Plan Season 5",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 814752,
+   "slug": "kadeu-han-jange-ujeongi-heundeullineun-jureun-mollatseumnidaman",
+   "date": "2026-12-18",
+   "time": null,
+   "tz": "Asia/Seoul",
+   "title": "Who Knew a Card Could Do This?",
    "label": "Premiere",
    "predicted": true
   }
@@ -5727,7 +5894,17 @@
    "tz": "Asia/Tokyo",
    "title": "Ever Gently True",
    "label": "Movie Release",
-   "movie": true
+   "movie": true,
+   "tmdb": {
+    "id": 1886840,
+    "title": "Ever Gently True",
+    "overview": "Hiyori Asano works at a call center, leading a quiet, ordinary life until a casual remark from her supervisor disrupts her routine and challenges the values of her workplace. Set in the same universe as Veils (2021) and Kazoku no Kyori (2023), the story delicately explores the struggles of those who cannot come out at work and the unintended consequences of well-meaning comments that result in accidental outing.",
+    "poster": null,
+    "backdrop": null,
+    "runtime": 0,
+    "genres": [],
+    "release_date": ""
+   }
   },
   {
    "id": 853172,
@@ -6238,6 +6415,16 @@
    "movie": true
   },
   {
+   "id": 853258,
+   "slug": "mo-tomodachi-no-mama-de-itakunai",
+   "date": "2026-12-19",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "Mo Tomodachi no Mama de Itakunai",
+   "label": "Movie Release",
+   "movie": true
+  },
+  {
    "id": 812662,
    "slug": "kimi-no-oto",
    "date": "2026-12-01",
@@ -6481,17 +6668,19 @@
    "label": "Expected Movie Release",
    "movie": true,
    "tmdb": {
-    "id": 265180,
+    "id": 14372,
     "title": "Leviathan",
-    "overview": "In a Russian coastal town, Kolya is forced to fight the corrupt mayor when he is told that his house will be demolished. He recruits a lawyer friend to help, but the man's arrival brings further misfortune for Kolya and his family.",
-    "poster": "/dwmHSBBiu2ow271zrQ33rPKZDSC.jpg",
-    "backdrop": "/ycOp8gMtlfW7pDPL1YiejU1DVn4.jpg",
-    "runtime": 141,
+    "overview": "Underwater deep-sea miners encounter a Soviet wreck and bring back a dangerous cargo to their base on the ocean floor with horrifying results. The crew of the mining base must fight to survive against a genetic mutation that hunts them down one by one.",
+    "poster": "/extm7kFsxr0qMoi1G5F3w5Lwlt4.jpg",
+    "backdrop": "/21JdNVQc49WnLVjYtvDgBJ5AymB.jpg",
+    "runtime": 98,
     "genres": [
-     "Drama",
-     "Crime"
+     "Adventure",
+     "Horror",
+     "Thriller",
+     "Science Fiction"
     ],
-    "release_date": "2014-09-24"
+    "release_date": "1989-03-17"
    }
   },
   {
@@ -6854,12 +7043,6 @@
   }
  ],
  "shows": {
-  "25565": {
-   "native": "런닝맨",
-   "network": "SBS",
-   "type": "TV Program",
-   "premiere": "Jul 11, 2010 - ?"
-  },
   "25568": {
    "native": "아는형님",
    "network": "jTBC",
@@ -6944,17 +7127,17 @@
    "type": "TV Program",
    "premiere": "Jul 27, 2019 - ?"
   },
+  "45671": {
+   "native": "전국노래자랑",
+   "network": "KBS1",
+   "type": "TV Program",
+   "premiere": "Nov 9, 1980 - ?"
+  },
   "45693": {
    "native": "아임 라이브",
    "network": "",
    "type": "TV Program",
    "premiere": "Mar 31, 2017 - ?"
-  },
-  "51647": {
-   "native": "1박 2일 시즌4",
-   "network": "KBS2",
-   "type": "TV Program",
-   "premiere": "Dec 8, 2019 - ?"
   },
   "680725": {
    "native": "스피킹 데드",
@@ -7406,6 +7589,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "796720": {
+   "native": "크로스2",
+   "network": "",
+   "type": "Movie",
+   "premiere": ""
+  },
   "796888": {
    "native": "대리수능",
    "network": "TVING",
@@ -7634,11 +7823,11 @@
    "type": "Drama",
    "premiere": ""
   },
-  "805960": {
-   "native": "이혼숙려캠프",
-   "network": "jTBC",
-   "type": "TV Program",
-   "premiere": "Aug 15, 2024 - ?"
+  "806058": {
+   "native": "라인의 법칙",
+   "network": "MBC",
+   "type": "Drama",
+   "premiere": ""
   },
   "805988": {
    "native": "어서와~ 한국은 처음이지? 시즌4",
@@ -7646,11 +7835,11 @@
    "type": "TV Program",
    "premiere": "Mar 19, 2026 - ?"
   },
-  "806058": {
-   "native": "라인의 법칙",
-   "network": "MBC",
-   "type": "Drama",
-   "premiere": ""
+  "805960": {
+   "native": "이혼숙려캠프",
+   "network": "jTBC",
+   "type": "TV Program",
+   "premiere": "Aug 15, 2024 - ?"
   },
   "806390": {
    "native": "ニカゲーム",
@@ -7790,17 +7979,17 @@
    "type": "Drama",
    "premiere": "Dec 3, 2026"
   },
-  "807978": {
-   "native": "러브 바이러스",
-   "network": "TVING",
-   "type": "Drama",
-   "premiere": ""
-  },
   "808066": {
    "native": "무쇠소녀단 시즌3",
    "network": "tvN",
    "type": "TV Program",
    "premiere": "Nov 26, 2026 - ?"
+  },
+  "807978": {
+   "native": "러브 바이러스",
+   "network": "TVING",
+   "type": "Drama",
+   "premiere": ""
   },
   "808122": {
    "native": "고분고분한 킬러",
@@ -7855,12 +8044,6 @@
    "network": "",
    "type": "Drama",
    "premiere": ""
-  },
-  "808926": {
-   "native": "ウルトラマンテオ",
-   "network": "",
-   "type": "Drama",
-   "premiere": "Jul 4, 2026 - ?"
   },
   "809010": {
    "native": "天狗の台所 Season3",
@@ -8023,6 +8206,12 @@
    "network": "NHK G",
    "type": "Drama",
    "premiere": "Oct 26, 2026 - Dec 17, 2026"
+  },
+  "810846": {
+   "native": "角醒ハンターオメガホーン",
+   "network": "TV Asahi",
+   "type": "Drama",
+   "premiere": "Jul 26, 2026 - ?"
   },
   "810918": {
    "native": "틈만 나면, 시즌5",
@@ -8226,7 +8415,7 @@
    "native": "修学旅行で仲良くないグループに入りました2",
    "network": "ABC",
    "type": "Drama",
-   "premiere": "Oct 18, 2026 - Dec 19, 2026"
+   "premiere": "Oct 18, 2026 - Dec 20, 2026"
   },
   "812110": {
    "native": "ヒマチの嬢王",
@@ -8251,6 +8440,12 @@
    "network": "TBS",
    "type": "Drama",
    "premiere": "Oct 13, 2026 - Dec 15, 2026"
+  },
+  "812126": {
+   "native": "巨頭オ",
+   "network": "",
+   "type": "Movie",
+   "premiere": ""
   },
   "812132": {
    "native": "ぼくの地球を守って",
@@ -8288,17 +8483,17 @@
    "type": "Drama",
    "premiere": "Oct 3, 2026 - Dec 12, 2026"
   },
-  "812164": {
-   "native": "ライフトレード",
-   "network": "TV Tokyo",
-   "type": "Drama",
-   "premiere": "Oct 9, 2026 - ?"
-  },
   "812172": {
    "native": "ダウト-15年目の復讐-",
    "network": "NTV YTV",
    "type": "Drama",
    "premiere": "Oct 2, 2026 - Dec 25, 2026"
+  },
+  "812164": {
+   "native": "ライフトレード",
+   "network": "TV Tokyo",
+   "type": "Drama",
+   "premiere": "Oct 9, 2026 - ?"
   },
   "812176": {
    "native": "ブレス",
@@ -8468,6 +8663,12 @@
    "type": "TV Program",
    "premiere": "Oct 7, 2026 - Nov 4, 2026"
   },
+  "812662": {
+   "native": "キミノオト",
+   "network": "",
+   "type": "Movie",
+   "premiere": ""
+  },
   "812672": {
    "native": "彼女の妹〜誘惑だらけのサンカク関係〜",
    "network": "Tokyo MX",
@@ -8498,11 +8699,11 @@
    "type": "Drama",
    "premiere": "Oct 23, 2026 - ?"
   },
-  "812810": {
-   "native": "あいの里 シーズン3",
-   "network": "Netflix",
-   "type": "TV Program",
-   "premiere": "Oct 6, 2026 - Nov 3, 2026"
+  "812828": {
+   "native": "신입사원 길들이기",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Oct 4, 2026 - Nov 8, 2026"
   },
   "812820": {
    "native": "アナログナース〜デジタルってなんなんだよ!?〜",
@@ -8510,11 +8711,11 @@
    "type": "Drama",
    "premiere": "Oct 22, 2026 - Dec 17, 2026"
   },
-  "812828": {
-   "native": "신입사원 길들이기",
-   "network": "",
-   "type": "Drama",
-   "premiere": "Oct 4, 2026 - Nov 8, 2026"
+  "812810": {
+   "native": "あいの里 シーズン3",
+   "network": "Netflix",
+   "type": "TV Program",
+   "premiere": "Oct 6, 2026 - Nov 3, 2026"
   },
   "812910": {
    "native": "嘘をついた私たち",
@@ -8568,7 +8769,7 @@
    "native": "告解",
    "network": "WOWOW",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Dec 20, 2026 - Jan 10, 2027"
   },
   "813222": {
    "native": "M!LKに言ってみ？",
@@ -9044,17 +9245,17 @@
    "type": "Drama",
    "premiere": "Dec 5, 2026 - ?"
   },
-  "814600": {
-   "native": "솔로라서 시즌2",
-   "network": "E-Channel SBS Plus",
-   "type": "TV Program",
-   "premiere": "Dec 7, 2026 - ?"
-  },
   "814606": {
    "native": "ハボウの轍 公安調査官・テロを防ぐ公務員",
    "network": "Fuji TV",
    "type": "Drama",
    "premiere": ""
+  },
+  "814600": {
+   "native": "솔로라서 시즌2",
+   "network": "E-Channel SBS Plus",
+   "type": "TV Program",
+   "premiere": "Dec 7, 2026 - ?"
   },
   "814610": {
    "native": "119エマージェンシーコールSEASON2",
@@ -9534,7 +9735,7 @@
    "native": "니돈내산",
    "network": "ENA",
    "type": "TV Program",
-   "premiere": ""
+   "premiere": "Dec 20, 2026 - ?"
   },
   "815436": {
    "native": "스피드퀸",
@@ -9720,6 +9921,66 @@
    "native": "白銀山荘占拠前 The worst customer",
    "network": "Hulu",
    "type": "Drama",
+   "premiere": ""
+  },
+  "853236": {
+   "native": "コスプレモンスター",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Dec 11, 2026 - Dec 18, 2026"
+  },
+  "853238": {
+   "native": "混ざる。",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Nov 20, 2026 - Nov 27, 2026"
+  },
+  "853240": {
+   "native": "人魚の家",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Oct 23, 2026 - Oct 30, 2026"
+  },
+  "853244": {
+   "native": "3000万稼げ！ 大阪ペガサス編",
+   "network": "Bump",
+   "type": "Drama",
+   "premiere": "Oct 14, 2026"
+  },
+  "853246": {
+   "native": "嘘つきユリ子、真実の恋",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Dec 4, 2026"
+  },
+  "853248": {
+   "native": "ふたりきりの三角関係～恋人は二重人格でした～",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Dec 18, 2026"
+  },
+  "853250": {
+   "native": "好きになった先生は、お母さんの元カレでした。",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Dec 18, 2026"
+  },
+  "853252": {
+   "native": "ブレイク・ザ・コイン",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Nov 14, 2026"
+  },
+  "853256": {
+   "native": "修学旅行で仲良くないグループに入りました２ アフターストーリー",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Dec 20, 2026 - Dec 27, 2026"
+  },
+  "853260": {
+   "native": "밴드왕",
+   "network": "SBS",
+   "type": "TV Program",
    "premiere": ""
   }
  }

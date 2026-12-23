@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T08:47:35Z",
+ "fetched_utc": "2026-12-23T20:00:03Z",
  "episodes": [
   {
    "id": 812958,
@@ -94,6 +94,18 @@
     0
    ],
    "tz": "Asia/Tokyo",
+   "title": "MOGURA Season 2: Kuro Tokuryu Sennyu Sosa",
+   "label": "Episode 3 - 2"
+  },
+  {
+   "id": 774383,
+   "slug": "itajum",
+   "date": "2026-12-23",
+   "time": [
+    6,
+    0
+   ],
+   "tz": "Asia/Tokyo",
    "title": "Itajum!",
    "label": "Episode 129"
   },
@@ -163,18 +175,6 @@
    "date": "2026-12-23",
    "time": [
     13,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Good Morning Starto",
-   "label": "Episode 9"
-  },
-  {
-   "id": 793250,
-   "slug": "blossom",
-   "date": "2026-12-23",
-   "time": [
-    15,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -306,6 +306,18 @@
    "tz": "Asia/Tokyo",
    "title": "It's Just Business",
    "label": "Episode 8"
+  },
+  {
+   "id": 812164,
+   "slug": "life-trade",
+   "date": "2026-12-24",
+   "time": [
+    7,
+    30
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Life Trade",
+   "label": "Episode 12"
   },
   {
    "id": 812792,
@@ -641,7 +653,7 @@
    ],
    "tz": "Asia/Tokyo",
    "title": "Kimi ga Ichiban Shitai Koto",
-   "label": "Episode 6 - 5"
+   "label": "Episode 2 - 1"
   },
   {
    "id": 812154,
@@ -684,7 +696,7 @@
    "slug": "nogizaka-star-tanjo-six",
    "date": "2026-12-28",
    "time": [
-    9,
+    8,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -904,6 +916,18 @@
     0
    ],
    "tz": "Asia/Seoul",
+   "title": "The Great Escape: Urban Legends",
+   "label": "Episode 4"
+  },
+  {
+   "id": 815274,
+   "slug": "gentlemen-no-dating",
+   "date": "2026-12-23",
+   "time": [
+    1,
+    0
+   ],
+   "tz": "Asia/Seoul",
    "title": "Gentlemen, No Dating",
    "label": "Episode 4"
   },
@@ -977,7 +1001,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Reversed Lovers",
-   "label": "Episode 7 - 8"
+   "label": "Episode 8 - 7"
   },
   {
    "id": 811490,
@@ -1071,15 +1095,6 @@
     0,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Gambler vs. Chronomancer",
-   "label": "Episode 15 - 36"
-  },
-  {
-   "id": 796720,
-   "slug": "mission-cross-2",
-   "date": "2026-12-24",
-   "time": null,
    "tz": "Asia/Seoul",
    "title": "Mission Cross 2",
    "label": "Movie"
@@ -1274,7 +1289,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Wintertime",
-   "label": "Episode 10 - 9"
+   "label": "Episode 9 - 10"
   },
   {
    "id": 809600,
@@ -1310,7 +1325,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Tantara",
-   "label": "Episode 18 - 17"
+   "label": "Episode 21 - 20"
   },
   {
    "id": 815338,
@@ -1574,7 +1589,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Amazing Saturday",
-   "label": "Episode 448 - 450"
+   "label": "Episode 450 - 449"
   },
   {
    "id": 811486,
@@ -1718,7 +1733,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Running Man",
-   "label": "Episode 835 - 833"
+   "label": "Episode 833 - 835"
   },
   {
    "id": 51647,
@@ -3460,7 +3475,7 @@
    "date": "2026-12-12",
    "time": null,
    "tz": "Asia/Tokyo",
-   "title": "Moto Kare no Neko wo, Azukarimashite. Season 2",
+   "title": "Looking after My Ex's Cat Season 2",
    "label": "Premiere",
    "predicted": true
   },
@@ -6336,16 +6351,16 @@
    "label": "Movie Release",
    "movie": true,
    "tmdb": {
-    "id": 526743,
+    "id": 1841655,
     "title": "Raiden",
-    "overview": "Based on the comic book series by Tadashi Ichinose and Kyouta Kita.",
-    "poster": "/cc6MYQNEPtuKvba8bnQmCo9nFD2.jpg",
+    "overview": "In 2021, Tokyo is under a state of emergency. While massive social shifts unfold around him, Leo (Taisei Sakai)—a young man adrift without a job, a home, or even a smartphone—spends his days consumed by romance, jealousy, self-absorption, and aimless conversations with friends. Caught between a friend diving into social activism, an uncompromising activist, and a university professor resistant to change, Leo struggles to define his place in a world he barely understands, masking his insecurities behind endless, hollow chatter in front of three women: his devoted ex-girlfriend, a patient female friend, and Anna, an aspiring actress he falls for at first sight. Five years later in 2026, revisiting Leo's memories reveals not a bygone era, but a lingering sense of stagnation that continues to define modern society.",
+    "poster": "/teZDCOnHBRpxNDrHQtqNQA2FBMT.jpg",
     "backdrop": null,
-    "runtime": 89,
+    "runtime": 96,
     "genres": [
      "Drama"
     ],
-    "release_date": "1994-05-08"
+    "release_date": "2026-12-11"
    }
   },
   {
@@ -7167,17 +7182,17 @@
    "type": "TV Program",
    "premiere": "Apr 7, 2018 - ?"
   },
-  "29564": {
-   "native": "살림하는 남자들 시즌2",
-   "network": "KBS2",
-   "type": "TV Program",
-   "premiere": "Feb 22, 2017 - ?"
-  },
   "33242": {
    "native": "구해줘! 홈즈",
    "network": "MBC",
    "type": "TV Program",
    "premiere": "Mar 31, 2019 - ?"
+  },
+  "29564": {
+   "native": "살림하는 남자들 시즌2",
+   "network": "KBS2",
+   "type": "TV Program",
+   "premiere": "Feb 22, 2017 - ?"
   },
   "35517": {
    "native": "사장님 귀는 당나귀 귀",
@@ -7317,23 +7332,17 @@
    "type": "TV Program",
    "premiere": "Oct 5, 2022 - ?"
   },
-  "741261": {
-   "native": "한문철의 블랙박스 리뷰",
-   "network": "jTBC",
-   "type": "TV Program",
-   "premiere": "Sep 22, 2022 - ?"
-  },
-  "750637": {
-   "native": "매화, 달",
-   "network": "KBS2",
-   "type": "Drama",
-   "premiere": ""
-  },
   "752413": {
    "native": "수성국 밀회록",
    "network": "tvN",
    "type": "Drama",
    "premiere": ""
+  },
+  "741261": {
+   "native": "한문철의 블랙박스 리뷰",
+   "network": "jTBC",
+   "type": "TV Program",
+   "premiere": "Sep 22, 2022 - ?"
   },
   "755345": {
    "native": "なにわ男子の逆転男子",
@@ -7400,6 +7409,12 @@
    "network": "Netflix",
    "type": "Drama",
    "premiere": "Dec 11, 2026 - Dec 25, 2026"
+  },
+  "774383": {
+   "native": "いたジャン！",
+   "network": "Fuji TV",
+   "type": "TV Program",
+   "premiere": "May 28, 2024 - ?"
   },
   "776133": {
    "native": "크래시 시즌2 : 분노의 도로",
@@ -7659,12 +7674,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "796720": {
-   "native": "크로스2",
-   "network": "",
-   "type": "Movie",
-   "premiere": ""
-  },
   "796888": {
    "native": "대리수능",
    "network": "TVING",
@@ -7707,17 +7716,17 @@
    "type": "Drama",
    "premiere": ""
   },
-  "798626": {
-   "native": "파이널 테이블",
-   "network": "jTBC",
-   "type": "Drama",
-   "premiere": "Oct 24, 2026 - Nov 29, 2026"
-  },
   "797384": {
    "native": "ニノなのに",
    "network": "TBS",
    "type": "TV Program",
    "premiere": "Apr 9, 2025 - ?"
+  },
+  "798626": {
+   "native": "파이널 테이블",
+   "network": "jTBC",
+   "type": "Drama",
+   "premiere": "Oct 24, 2026 - Nov 29, 2026"
   },
   "798754": {
    "native": "이섭의 연애",
@@ -8003,7 +8012,7 @@
   },
   "807462": {
    "native": "여고생 왕후",
-   "network": "TVING",
+   "network": "tvN",
    "type": "Drama",
    "premiere": ""
   },
@@ -8273,7 +8282,7 @@
   },
   "810808": {
    "native": "연대보증 로맨스",
-   "network": "",
+   "network": "Wavve",
    "type": "Drama",
    "premiere": ""
   },
@@ -8301,23 +8310,11 @@
    "type": "Drama",
    "premiere": ""
   },
-  "811136": {
-   "native": "언니, 이번 생엔 내가 왕비야",
-   "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
-  },
   "811292": {
    "native": "黒崎くんの言いなりになんてならない",
    "network": "FOD",
    "type": "Drama",
    "premiere": "Dec 11, 2026"
-  },
-  "811322": {
-   "native": "럭키 서울",
-   "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
   },
   "811374": {
    "native": "조련의 여왕",
@@ -8557,7 +8554,7 @@
    "native": "ライフトレード",
    "network": "TV Tokyo",
    "type": "Drama",
-   "premiere": "Oct 9, 2026 - ?"
+   "premiere": "Oct 9, 2026 - Dec 25, 2026"
   },
   "812172": {
    "native": "ダウト-15年目の復讐-",
@@ -8582,12 +8579,6 @@
    "network": "TV Asahi",
    "type": "Drama",
    "premiere": "Oct 21, 2026 - ?"
-  },
-  "812222": {
-   "native": "서라벌 나이프",
-   "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
   },
   "812232": {
    "native": "모태솔로지만 연애는 하고 싶어 시즌3",
@@ -8695,7 +8686,7 @@
    "native": "小麦とバターと復讐と",
    "network": "Kansai TV",
    "type": "Drama",
-   "premiere": "Oct 7, 2026 - ?"
+   "premiere": "Oct 7, 2026 - Dec 23, 2026"
   },
   "812480": {
    "native": "ワカコ酒 Season10",
@@ -8755,7 +8746,7 @@
    "native": "IDOL'S TABLE",
    "network": "Mnet",
    "type": "TV Program",
-   "premiere": "Oct 6, 2026 - ?"
+   "premiere": "Oct 6, 2026 - Dec 22, 2026"
   },
   "812762": {
    "native": "溺愛 ～ 実は、最強ヒーロー ～",
@@ -8889,17 +8880,17 @@
    "type": "Drama",
    "premiere": "Oct 8, 2026"
   },
-  "813366": {
-   "native": "금귤이2 : 두 여자 두 남자의 사정",
-   "network": "",
-   "type": "Drama",
-   "premiere": "Oct 29, 2026"
-  },
   "813410": {
    "native": "댐!뷸런스",
    "network": "Mnet",
    "type": "TV Program",
    "premiere": "Oct 2, 2026 - ?"
+  },
+  "813366": {
+   "native": "금귤이2 : 두 여자 두 남자의 사정",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Oct 29, 2026"
   },
   "813416": {
    "native": "よろしくアミーゴ",
@@ -9019,7 +9010,7 @@
    "native": "深夜食堂6",
    "network": "MBS TBS",
    "type": "Drama",
-   "premiere": "Oct 21, 2026 - ?"
+   "premiere": "Oct 21, 2026 - Dec 23, 2026"
   },
   "813850": {
    "native": "はだかんぼうたち Another Story",
@@ -9267,17 +9258,17 @@
    "type": "TV Program",
    "premiere": "Nov 7, 2026"
   },
-  "814510": {
-   "native": "極道上司に愛されたら2",
-   "network": "MBS",
-   "type": "Drama",
-   "premiere": "Dec 17, 2026 - ?"
-  },
   "814540": {
    "native": "田中・イン・ワンダーランド",
    "network": "",
    "type": "Drama",
    "premiere": "Oct 9, 2026"
+  },
+  "814510": {
+   "native": "極道上司に愛されたら2",
+   "network": "MBS",
+   "type": "Drama",
+   "premiere": "Dec 17, 2026 - ?"
   },
   "814544": {
    "native": "向日葵が枯れるまで、嘘をついていた",
@@ -9597,6 +9588,12 @@
    "type": "TV Program",
    "premiere": "Nov 22, 2026"
   },
+  "815212": {
+   "native": "獄中捜査〜死者の最期を視る男〜",
+   "network": "ABC TV Asahi",
+   "type": "Drama",
+   "premiere": ""
+  },
   "815214": {
    "native": "元カレの猫を、預かりまして。2",
    "network": "Fuji TV Tokai TV",
@@ -9606,12 +9603,6 @@
   "815216": {
    "native": "カフネ",
    "network": "NTV",
-   "type": "Drama",
-   "premiere": ""
-  },
-  "815212": {
-   "native": "獄中捜査〜死者の最期を視る男〜",
-   "network": "ABC TV Asahi",
    "type": "Drama",
    "premiere": ""
   },
@@ -9687,17 +9678,17 @@
    "type": "Drama",
    "premiere": "Dec 12, 2026 - Jan 16, 2027"
   },
-  "815278": {
-   "native": "갬블러 VS. 초능력자",
-   "network": "",
-   "type": "Drama",
-   "premiere": ""
-  },
   "815276": {
    "native": "왕따, 모두의 최애가 되다",
    "network": "",
    "type": "Drama",
    "premiere": "Dec 17, 2026"
+  },
+  "815278": {
+   "native": "갬블러 VS. 초능력자",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
   },
   "815280": {
    "native": "저승재판소 : 마지막 10분을 드립니다",
@@ -9783,27 +9774,27 @@
    "type": "Drama",
    "premiere": ""
   },
-  "815378": {
-   "native": "この恋は契約です～タイから来た僕の運命の彼～",
-   "network": "Kansai TV",
-   "type": "Drama",
-   "premiere": ""
-  },
   "815376": {
    "native": "奇妙な家 ～【報告】とある未解決事件について～",
    "network": "YTV",
    "type": "Drama",
    "premiere": ""
   },
-  "815382": {
-   "native": "ノイジールームメイト",
-   "network": "ABC",
+  "815378": {
+   "native": "この恋は契約です～タイから来た僕の運命の彼～",
+   "network": "Kansai TV",
    "type": "Drama",
    "premiere": ""
   },
   "815380": {
    "native": "秘密の間柄",
    "network": "FOD",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815382": {
+   "native": "ノイジールームメイト",
+   "network": "ABC",
    "type": "Drama",
    "premiere": ""
   },
@@ -9819,29 +9810,29 @@
    "type": "TV Program",
    "premiere": "Dec 20, 2026 - ?"
   },
-  "815438": {
-   "native": "미스터트롯 시즌4",
-   "network": "TV Chosun",
-   "type": "TV Program",
-   "premiere": "Dec 17, 2026 - ?"
-  },
   "815436": {
    "native": "스피드퀸",
    "network": "TV Chosun",
    "type": "TV Program",
    "premiere": "Nov 25, 2026 - ?"
   },
-  "815446": {
-   "native": "담합대회",
-   "network": "tvN",
+  "815438": {
+   "native": "미스터트롯 시즌4",
+   "network": "TV Chosun",
    "type": "TV Program",
-   "premiere": ""
+   "premiere": "Dec 17, 2026 - ?"
   },
   "815464": {
    "native": "어른왕자",
    "network": "TV Chosun",
    "type": "TV Program",
    "premiere": "Nov 30, 2026 - ?"
+  },
+  "815446": {
+   "native": "담합대회",
+   "network": "tvN",
+   "type": "TV Program",
+   "premiere": ""
   },
   "815466": {
    "native": "미스&미스터 불타는 금요일",
@@ -9951,15 +9942,15 @@
    "type": "TV Program",
    "premiere": ""
   },
-  "853136": {
-   "native": "烏ヶ丘Don't be shy!!",
-   "network": "BS Fuji",
-   "type": "Drama",
-   "premiere": ""
-  },
   "853134": {
    "native": "상사불상사",
    "network": "MBC",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "853136": {
+   "native": "烏ヶ丘Don't be shy!!",
+   "network": "BS Fuji",
    "type": "Drama",
    "premiere": ""
   },
@@ -10087,6 +10078,18 @@
    "native": "61人が大集合！熱狂ジュニア",
    "network": "TV Asahi",
    "type": "TV Program",
+   "premiere": ""
+  },
+  "853336": {
+   "native": "터치 미 낫",
+   "network": "Channel A",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "853344": {
+   "native": "忍者ハットリくん",
+   "network": "TV Asahi",
+   "type": "Drama",
    "premiere": ""
   }
  }

@@ -1,78 +1,6 @@
 {
- "fetched_utc": "2026-12-23T20:00:03Z",
+ "fetched_utc": "2026-12-24T08:50:47Z",
  "episodes": [
-  {
-   "id": 812958,
-   "slug": "hakaneko-nikki-ano-hi-no-tsuki",
-   "date": "2026-12-22",
-   "time": [
-    4,
-    55
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Hakaneko Nikki: Ano Hi no Tsuki",
-   "label": "Episode 8"
-  },
-  {
-   "id": 808710,
-   "slug": "ae-group-s-q-ae",
-   "date": "2026-12-22",
-   "time": [
-    7,
-    15
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Ae! Group's Q&Ae!",
-   "label": "Episode 63"
-  },
-  {
-   "id": 815366,
-   "slug": "french-on-ice-seiya-no-level-4",
-   "date": "2026-12-22",
-   "time": [
-    7,
-    15
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "French on Ice: Seiya no Level 4",
-   "label": "Episode 2"
-  },
-  {
-   "id": 813834,
-   "slug": "midnight-diner-season-6",
-   "date": "2026-12-22",
-   "time": [
-    8,
-    30
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Midnight Diner Season 6",
-   "label": "Episode 10"
-  },
-  {
-   "id": 853204,
-   "slug": "good-morning-starto",
-   "date": "2026-12-22",
-   "time": [
-    13,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Good Morning Starto",
-   "label": "Episode 8"
-  },
-  {
-   "id": 793250,
-   "slug": "blossom",
-   "date": "2026-12-22",
-   "time": [
-    15,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Blossom",
-   "label": "Episode 63"
-  },
   {
    "id": 797384,
    "slug": "nino-nanoni",
@@ -95,7 +23,7 @@
    ],
    "tz": "Asia/Tokyo",
    "title": "MOGURA Season 2: Kuro Tokuryu Sennyu Sosa",
-   "label": "Episode 3 - 2"
+   "label": "Episode 2 - 1"
   },
   {
    "id": 774383,
@@ -178,6 +106,18 @@
     0
    ],
    "tz": "Asia/Tokyo",
+   "title": "Good Morning Starto",
+   "label": "Episode 9"
+  },
+  {
+   "id": 793250,
+   "slug": "blossom",
+   "date": "2026-12-23",
+   "time": [
+    15,
+    0
+   ],
+   "tz": "Asia/Tokyo",
    "title": "Blossom",
    "label": "Episode 64"
   },
@@ -186,39 +126,6 @@
    "slug": "kyoto-o",
    "date": "2026-12-24",
    "time": null,
-   "tz": "Asia/Tokyo",
-   "title": "Kyoto O",
-   "label": "Movie"
-  },
-  {
-   "id": 812662,
-   "slug": "kimi-no-oto",
-   "date": "2026-12-24",
-   "time": null,
-   "tz": "Asia/Tokyo",
-   "title": "Kimi no Oto",
-   "label": "Movie"
-  },
-  {
-   "id": 807616,
-   "slug": "kurotani-tomoka-oniwa-tsukurimasu",
-   "date": "2026-12-24",
-   "time": [
-    3,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Happy Gardening Life",
-   "label": "Episode 91"
-  },
-  {
-   "id": 811984,
-   "slug": "gochisou-fanfare",
-   "date": "2026-12-24",
-   "time": [
-    4,
-    55
-   ],
    "tz": "Asia/Tokyo",
    "title": "Gochiso Fanfare",
    "label": "Episode 50"
@@ -728,184 +635,76 @@
    "label": "Episode 67"
   },
   {
-   "id": 722677,
-   "slug": "lee-mu-jin-service",
-   "date": "2026-12-22",
+   "id": 815220,
+   "slug": "fujii-fumiya-special-7",
+   "date": "2026-12-28",
    "time": [
-    1,
+    23,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "Lee Mu Jin Service",
-   "label": "Episode 248"
+   "tz": "Asia/Tokyo",
+   "title": "Fujii Fumiya Special 7",
+   "label": "Episode 1"
   },
   {
-   "id": 757079,
-   "slug": "salon-drip-season-2",
-   "date": "2026-12-22",
+   "id": 815370,
+   "slug": "samurai-cat-beginning-tokubetsu-hen",
+   "date": "2026-12-29",
    "time": [
-    1,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Salon Drip Season 2",
-   "label": "Episode 169"
-  },
-  {
-   "id": 808238,
-   "slug": "hidden-age",
-   "date": "2026-12-22",
-   "time": [
-    1,
-    20
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Hidden Age",
-   "label": "Episode 35"
-  },
-  {
-   "id": 809180,
-   "slug": "gajok-gwangye-jeungmyeongseo",
-   "date": "2026-12-22",
-   "time": [
-    2,
-    5
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Family Register",
-   "label": "Episode 106"
-  },
-  {
-   "id": 810734,
-   "slug": "yokmangui-deot",
-   "date": "2026-12-22",
-   "time": [
-    2,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "A Trap Called Desire",
-   "label": "Episode 83"
-  },
-  {
-   "id": 794508,
-   "slug": "problem-child-in-house-season-2",
-   "date": "2026-12-22",
-   "time": [
-    3,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Problem Child in House Season 2",
-   "label": "Episode 79"
-  },
-  {
-   "id": 811490,
-   "slug": "eommaga-michyeosseoyo",
-   "date": "2026-12-22",
-   "time": [
-    3,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Mission: Mompossible",
-   "label": "Episode 61"
-  },
-  {
-   "id": 812692,
-   "slug": "idol-s-table",
-   "date": "2026-12-22",
-   "time": [
-    4,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Idol's Table",
-   "label": "Episode 12"
-  },
-  {
-   "id": 810918,
-   "slug": "whenever-possible-season-5",
-   "date": "2026-12-22",
-   "time": [
-    4,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Whenever Possible Season 5",
-   "label": "Episode 19"
-  },
-  {
-   "id": 741261,
-   "slug": "han-moon-cheol-s-dashcam-review",
-   "date": "2026-12-22",
-   "time": [
-    4,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Han Moon Cheol's Dashcam Review",
-   "label": "Episode 200"
-  },
-  {
-   "id": 776133,
-   "slug": "crash-season-2",
-   "date": "2026-12-22",
-   "time": [
-    5,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Crash Season 2: Fury Road",
-   "label": "Episode 12"
-  },
-  {
-   "id": 766007,
-   "slug": "signal-season-2",
-   "date": "2026-12-22",
-   "time": [
-    5,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Signal: Part 2",
-   "label": "Episode 7"
-  },
-  {
-   "id": 814138,
-   "slug": "divorcees-n-rookies-season-2",
-   "date": "2026-12-22",
-   "time": [
-    5,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Divorcees N Rookies Season 2",
-   "label": "Episode 8"
-  },
-  {
-   "id": 27396,
-   "slug": "same-bed-different-dreams-2-you-are-my-destiny",
-   "date": "2026-12-22",
-   "time": [
-    5,
+    6,
     10
    ],
-   "tz": "Asia/Seoul",
-   "title": "Same Bed, Different Dreams Season 2: You Are My Destiny",
-   "label": "Episode 467"
+   "tz": "Asia/Tokyo",
+   "title": "Samurai Cat: Beginning Tokubetsu Hen",
+   "label": "Episode 1"
   },
   {
-   "id": 45693,
-   "slug": "i-m-live",
-   "date": "2026-12-22",
+   "id": 815368,
+   "slug": "samurai-cat-nanban-torai-mystery",
+   "date": "2026-12-29",
    "time": [
-    20,
+    7,
+    10
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Samurai Cat: Nanban Torai Mystery",
+   "label": "Episode 1"
+  },
+  {
+   "id": 808710,
+   "slug": "ae-group-s-q-ae",
+   "date": "2026-12-29",
+   "time": [
+    7,
+    15
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Ae! Group's Q&Ae!",
+   "label": "Episode 64"
+  },
+  {
+   "id": 853204,
+   "slug": "good-morning-starto",
+   "date": "2026-12-29",
+   "time": [
+    13,
     0
    ],
-   "tz": "Asia/Seoul",
-   "title": "I'm Live",
-   "label": "Episode 450"
+   "tz": "Asia/Tokyo",
+   "title": "Good Morning Starto",
+   "label": "Episode 13"
+  },
+  {
+   "id": 793250,
+   "slug": "blossom",
+   "date": "2026-12-29",
+   "time": [
+    15,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Blossom",
+   "label": "Episode 68"
   },
   {
    "id": 812516,
@@ -1001,7 +800,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Reversed Lovers",
-   "label": "Episode 8 - 7"
+   "label": "Episode 7 - 8"
   },
   {
    "id": 811490,
@@ -1096,29 +895,14 @@
     0
    ],
    "tz": "Asia/Seoul",
-   "title": "Mission Cross 2",
-   "label": "Movie"
+   "title": "Gambler vs. Chronomancer",
+   "label": "Episode 10 - 47"
   },
   {
-   "id": 812406,
-   "slug": "changing-majors-season-9",
+   "id": 796720,
+   "slug": "mission-cross-2",
    "date": "2026-12-24",
-   "time": [
-    1,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Changing Majors Season 9",
-   "label": "Episode 15"
-  },
-  {
-   "id": 770747,
-   "slug": "sana-s-fridge-interview",
-   "date": "2026-12-24",
-   "time": [
-    2,
-    0
-   ],
+   "time": null,
    "tz": "Asia/Seoul",
    "title": "Sana's Fridge Interview",
    "label": "Episode 29"
@@ -1325,7 +1109,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Tantara",
-   "label": "Episode 21 - 20"
+   "label": "Episode 18 - 17"
   },
   {
    "id": 815338,
@@ -1589,7 +1373,7 @@
    ],
    "tz": "Asia/Seoul",
    "title": "Amazing Saturday",
-   "label": "Episode 450 - 449"
+   "label": "Episode 448 - 450"
   },
   {
    "id": 811486,
@@ -1998,6 +1782,126 @@
    "tz": "Asia/Seoul",
    "title": "Trot Kitchen: The Running Dinner Show",
    "label": "Episode 13"
+  },
+  {
+   "id": 757079,
+   "slug": "salon-drip-season-2",
+   "date": "2026-12-29",
+   "time": [
+    1,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Salon Drip Season 2",
+   "label": "Episode 170"
+  },
+  {
+   "id": 808238,
+   "slug": "hidden-age",
+   "date": "2026-12-29",
+   "time": [
+    1,
+    20
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Hidden Age",
+   "label": "Episode 36"
+  },
+  {
+   "id": 809180,
+   "slug": "gajok-gwangye-jeungmyeongseo",
+   "date": "2026-12-29",
+   "time": [
+    2,
+    5
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Family Register",
+   "label": "Episode 111"
+  },
+  {
+   "id": 810734,
+   "slug": "yokmangui-deot",
+   "date": "2026-12-29",
+   "time": [
+    2,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "A Trap Called Desire",
+   "label": "Episode 88"
+  },
+  {
+   "id": 794508,
+   "slug": "problem-child-in-house-season-2",
+   "date": "2026-12-29",
+   "time": [
+    3,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Problem Child in House Season 2",
+   "label": "Episode 80"
+  },
+  {
+   "id": 811490,
+   "slug": "eommaga-michyeosseoyo",
+   "date": "2026-12-29",
+   "time": [
+    3,
+    30
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Mission: Mompossible",
+   "label": "Episode 66"
+  },
+  {
+   "id": 810918,
+   "slug": "whenever-possible-season-5",
+   "date": "2026-12-29",
+   "time": [
+    4,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Whenever Possible Season 5",
+   "label": "Episode 20"
+  },
+  {
+   "id": 741261,
+   "slug": "han-moon-cheol-s-dashcam-review",
+   "date": "2026-12-29",
+   "time": [
+    4,
+    50
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Han Moon Cheol's Dashcam Review",
+   "label": "Episode 201"
+  },
+  {
+   "id": 27396,
+   "slug": "same-bed-different-dreams-2-you-are-my-destiny",
+   "date": "2026-12-29",
+   "time": [
+    5,
+    10
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Same Bed, Different Dreams Season 2: You Are My Destiny",
+   "label": "Episode 468 - 469"
+  },
+  {
+   "id": 809794,
+   "slug": "park-hanhoo-s-manager",
+   "date": "2026-12-29",
+   "time": [
+    7,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Park Hanhoo's Manager",
+   "label": "Episode 1"
   },
   {
    "id": 814186,
@@ -3616,6 +3520,16 @@
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "Ao no Hana Utsuwa no Mori Spin-off: Ano Ko no Kuchibeni",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 815366,
+   "slug": "french-on-ice-seiya-no-level-4",
+   "date": "2026-12-22",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "French on Ice: Seiya no Level 4",
    "label": "Premiere",
    "predicted": true
   },
@@ -6462,7 +6376,17 @@
    "tz": "Asia/Tokyo",
    "title": "Kimi no Oto",
    "label": "Expected Movie Release",
-   "movie": true
+   "movie": true,
+   "tmdb": {
+    "id": 1825680,
+    "title": "Kimi no Oto: The Sound of You",
+    "overview": "Two middle school students, both carrying deep loneliness, find a way to connect through the power of \"sound.\" Yugo, a boy who possesses the traumatic ability to hear the sounds others are hearing, lives a quiet, invisible life to avoid conflict. His world changes when he witnesses Riho, a girl being bullied in class, immersed in the art of \"Foley\" (creating sound effects for film) in an abandoned house. As the two embark on a summer journey of creating cinematic soundscapes using everyday objects, they both begin to break out of their respective shells, discovering hope and a place where they truly belong.",
+    "poster": "/3q45ehdOez7k8yDG2jhnmkeF85B.jpg",
+    "backdrop": null,
+    "runtime": 98,
+    "genres": [],
+    "release_date": "2026-12-25"
+   }
   },
   {
    "id": 812126,
@@ -6500,7 +6424,7 @@
     "title": "Mission: Cross 2",
     "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
     "poster": "/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
-    "backdrop": "/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+    "backdrop": "/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
     "runtime": 113,
     "genres": [
      "Action",
@@ -7182,17 +7106,17 @@
    "type": "TV Program",
    "premiere": "Apr 7, 2018 - ?"
   },
-  "33242": {
-   "native": "구해줘! 홈즈",
-   "network": "MBC",
-   "type": "TV Program",
-   "premiere": "Mar 31, 2019 - ?"
-  },
   "29564": {
    "native": "살림하는 남자들 시즌2",
    "network": "KBS2",
    "type": "TV Program",
    "premiere": "Feb 22, 2017 - ?"
+  },
+  "33242": {
+   "native": "구해줘! 홈즈",
+   "network": "MBC",
+   "type": "TV Program",
+   "premiere": "Mar 31, 2019 - ?"
   },
   "35517": {
    "native": "사장님 귀는 당나귀 귀",
@@ -7217,12 +7141,6 @@
    "network": "KBS1",
    "type": "TV Program",
    "premiere": "Nov 9, 1980 - ?"
-  },
-  "45693": {
-   "native": "아임 라이브",
-   "network": "",
-   "type": "TV Program",
-   "premiere": "Mar 31, 2017 - ?"
   },
   "49125": {
    "native": "신상출시 편스토랑",
@@ -7296,12 +7214,6 @@
    "type": "TV Program",
    "premiere": "Jan 4, 2022 - ?"
   },
-  "722677": {
-   "native": "리무진 서비스",
-   "network": "KBS2",
-   "type": "TV Program",
-   "premiere": "Feb 22, 2022 - ?"
-  },
   "731727": {
    "native": "개인적인 택시",
    "network": "",
@@ -7332,17 +7244,17 @@
    "type": "TV Program",
    "premiere": "Oct 5, 2022 - ?"
   },
-  "752413": {
-   "native": "수성국 밀회록",
-   "network": "tvN",
-   "type": "Drama",
-   "premiere": ""
-  },
   "741261": {
    "native": "한문철의 블랙박스 리뷰",
    "network": "jTBC",
    "type": "TV Program",
    "premiere": "Sep 22, 2022 - ?"
+  },
+  "752413": {
+   "native": "수성국 밀회록",
+   "network": "tvN",
+   "type": "Drama",
+   "premiere": ""
   },
   "755345": {
    "native": "なにわ男子の逆転男子",
@@ -7397,12 +7309,6 @@
    "network": "Disney+",
    "type": "Drama",
    "premiere": ""
-  },
-  "770747": {
-   "native": "사나의 냉터뷰",
-   "network": "",
-   "type": "TV Program",
-   "premiere": "Mar 28, 2024 - ?"
   },
   "771861": {
    "native": "천천히 강렬하게",
@@ -7672,6 +7578,12 @@
    "native": "내가 죄인이오",
    "network": "Disney+",
    "type": "Drama",
+   "premiere": ""
+  },
+  "796720": {
+   "native": "크로스2",
+   "network": "",
+   "type": "Movie",
    "premiere": ""
   },
   "796888": {
@@ -8016,12 +7928,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "807616": {
-   "native": "黒谷友香、お庭つくります",
-   "network": "BS-TBS",
-   "type": "TV Program",
-   "premiere": "Apr 5, 2025 - ?"
-  },
   "807624": {
    "native": "환승연애 시즌5",
    "network": "TVING",
@@ -8063,6 +7969,12 @@
    "network": "",
    "type": "Drama",
    "premiere": "Dec 3, 2026"
+  },
+  "807950": {
+   "native": "부당한 일을 당했나요?",
+   "network": "",
+   "type": "Drama",
+   "premiere": ""
   },
   "807978": {
    "native": "러브 바이러스",
@@ -8430,12 +8342,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "811984": {
-   "native": "ご馳走ファンファーレ",
-   "network": "Fuji TV",
-   "type": "TV Program",
-   "premiere": "Jan 8, 2026 - ?"
-  },
   "812034": {
    "native": "角醒ハンターオメガホーンハンターたちの黙秘録 with ギャバン",
    "network": "",
@@ -8664,12 +8570,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "812406": {
-   "native": "전과자 시즌9",
-   "network": "",
-   "type": "TV Program",
-   "premiere": "Sep 3, 2026 - ?"
-  },
   "812446": {
    "native": "十六夜膳房 -いざよいぜんぼう-",
    "network": "NTV",
@@ -8694,17 +8594,17 @@
    "type": "Drama",
    "premiere": ""
   },
-  "812516": {
-   "native": "대탈출: 도시괴담",
-   "network": "TVING",
-   "type": "TV Program",
-   "premiere": "Dec 2, 2026 - ?"
-  },
   "812532": {
    "native": "광안 : 세자의 여자",
    "network": "",
    "type": "Drama",
    "premiere": "Oct 22, 2026"
+  },
+  "812516": {
+   "native": "대탈출: 도시괴담",
+   "network": "TVING",
+   "type": "TV Program",
+   "premiere": "Dec 2, 2026 - ?"
   },
   "812534": {
    "native": "국세청 망나니",
@@ -8729,12 +8629,6 @@
    "network": "SBS",
    "type": "TV Program",
    "premiere": "Oct 7, 2026 - Nov 4, 2026"
-  },
-  "812662": {
-   "native": "キミノオト",
-   "network": "",
-   "type": "Movie",
-   "premiere": ""
   },
   "812672": {
    "native": "彼女の妹〜誘惑だらけのサンカク関係〜",
@@ -8820,12 +8714,6 @@
    "type": "Drama",
    "premiere": "Oct 8, 2026"
   },
-  "812958": {
-   "native": "はかねこ日記 ～あの日の続き～",
-   "network": "TV Osaka",
-   "type": "Drama",
-   "premiere": "Sep 15, 2026 - ?"
-  },
   "813038": {
    "native": "50일의 썸",
    "network": "jTBC",
@@ -8880,17 +8768,17 @@
    "type": "Drama",
    "premiere": "Oct 8, 2026"
   },
-  "813410": {
-   "native": "댐!뷸런스",
-   "network": "Mnet",
-   "type": "TV Program",
-   "premiere": "Oct 2, 2026 - ?"
-  },
   "813366": {
    "native": "금귤이2 : 두 여자 두 남자의 사정",
    "network": "",
    "type": "Drama",
    "premiere": "Oct 29, 2026"
+  },
+  "813410": {
+   "native": "댐!뷸런스",
+   "network": "Mnet",
+   "type": "TV Program",
+   "premiere": "Oct 2, 2026 - ?"
   },
   "813416": {
    "native": "よろしくアミーゴ",
@@ -9258,17 +9146,17 @@
    "type": "TV Program",
    "premiere": "Nov 7, 2026"
   },
-  "814540": {
-   "native": "田中・イン・ワンダーランド",
-   "network": "",
-   "type": "Drama",
-   "premiere": "Oct 9, 2026"
-  },
   "814510": {
    "native": "極道上司に愛されたら2",
    "network": "MBS",
    "type": "Drama",
    "premiere": "Dec 17, 2026 - ?"
+  },
+  "814540": {
+   "native": "田中・イン・ワンダーランド",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Oct 9, 2026"
   },
   "814544": {
    "native": "向日葵が枯れるまで、嘘をついていた",
@@ -9688,7 +9576,7 @@
    "native": "갬블러 VS. 초능력자",
    "network": "",
    "type": "Drama",
-   "premiere": ""
+   "premiere": "Dec 24, 2026"
   },
   "815280": {
    "native": "저승재판소 : 마지막 10분을 드립니다",
@@ -9822,17 +9710,17 @@
    "type": "TV Program",
    "premiere": "Dec 17, 2026 - ?"
   },
-  "815464": {
-   "native": "어른왕자",
-   "network": "TV Chosun",
-   "type": "TV Program",
-   "premiere": "Nov 30, 2026 - ?"
-  },
   "815446": {
    "native": "담합대회",
    "network": "tvN",
    "type": "TV Program",
    "premiere": ""
+  },
+  "815464": {
+   "native": "어른왕자",
+   "network": "TV Chosun",
+   "type": "TV Program",
+   "premiere": "Nov 30, 2026 - ?"
   },
   "815466": {
    "native": "미스&미스터 불타는 금요일",

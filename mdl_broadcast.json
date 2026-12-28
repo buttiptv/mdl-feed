@@ -1,12 +1,12 @@
 {
- "fetched_utc": "2026-12-28T09:47:39Z",
+ "fetched_utc": "2026-12-28T23:51:05Z",
  "episodes": [
   {
    "id": 789916,
    "slug": "golden-sixtones",
    "date": "2026-12-27",
    "time": [
-    4,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -18,7 +18,7 @@
    "slug": "kokkai",
    "date": "2026-12-27",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -30,7 +30,7 @@
    "slug": "good-morning-starto",
    "date": "2026-12-27",
    "time": [
-    13,
+    16,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -42,7 +42,7 @@
    "slug": "blossom",
    "date": "2026-12-27",
    "time": [
-    15,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -54,7 +54,7 @@
    "slug": "kyo-mo-curry-desu-ka-2",
    "date": "2026-12-27",
    "time": [
-    20,
+    23,
     20
    ],
    "tz": "Asia/Tokyo",
@@ -66,7 +66,19 @@
    "slug": "kimi-ga-ichiban-shitai-koto",
    "date": "2026-12-28",
    "time": [
-    3,
+    6,
+    0
+   ],
+   "tz": "Asia/Tokyo",
+   "title": "Kimi ga Ichiban Shitai Koto",
+   "label": "Episode 1 - 6"
+  },
+  {
+   "id": 812154,
+   "slug": "minamida-minami-bengoshi-wa-tensaihada",
+   "date": "2026-12-28",
+   "time": [
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -78,7 +90,7 @@
    "slug": "joyu-shikkaku",
    "date": "2026-12-28",
    "time": [
-    7,
+    10,
     45
    ],
    "tz": "Asia/Tokyo",
@@ -90,7 +102,7 @@
    "slug": "vs-bullet-train",
    "date": "2026-12-28",
    "time": [
-    8,
+    11,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -102,7 +114,7 @@
    "slug": "nogizaka-star-tanjo-six",
    "date": "2026-12-28",
    "time": [
-    8,
+    11,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -114,7 +126,7 @@
    "slug": "good-morning-starto",
    "date": "2026-12-28",
    "time": [
-    13,
+    16,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -126,7 +138,7 @@
    "slug": "blossom",
    "date": "2026-12-28",
    "time": [
-    15,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -136,22 +148,10 @@
   {
    "id": 815220,
    "slug": "fujii-fumiya-special-7",
-   "date": "2026-12-28",
-   "time": [
-    23,
-    0
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Fujii Fumiya Special 7",
-   "label": "Episode 1"
-  },
-  {
-   "id": 815370,
-   "slug": "samurai-cat-beginning-tokubetsu-hen",
    "date": "2026-12-29",
    "time": [
-    6,
-    10
+    2,
+    0
    ],
    "tz": "Asia/Tokyo",
    "title": "Samurai Cat: Beginning Tokubetsu Hen",
@@ -162,7 +162,7 @@
    "slug": "samurai-cat-nanban-torai-mystery",
    "date": "2026-12-29",
    "time": [
-    7,
+    10,
     10
    ],
    "tz": "Asia/Tokyo",
@@ -174,7 +174,7 @@
    "slug": "ae-group-s-q-ae",
    "date": "2026-12-29",
    "time": [
-    7,
+    10,
     15
    ],
    "tz": "Asia/Tokyo",
@@ -186,7 +186,7 @@
    "slug": "good-morning-starto",
    "date": "2026-12-29",
    "time": [
-    13,
+    16,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -198,7 +198,7 @@
    "slug": "blossom",
    "date": "2026-12-29",
    "time": [
-    15,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -210,7 +210,7 @@
    "slug": "talk-queens",
    "date": "2026-12-30",
    "time": [
-    7,
+    10,
     15
    ],
    "tz": "Asia/Tokyo",
@@ -222,7 +222,7 @@
    "slug": "nika-game",
    "date": "2026-12-30",
    "time": [
-    9,
+    12,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -234,7 +234,7 @@
    "slug": "good-morning-starto",
    "date": "2026-12-30",
    "time": [
-    13,
+    16,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -246,7 +246,7 @@
    "slug": "blossom",
    "date": "2026-12-30",
    "time": [
-    15,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -258,7 +258,7 @@
    "slug": "iijima-naoko-no-konya-ippai-itchau",
    "date": "2026-12-31",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -270,7 +270,7 @@
    "slug": "the-yakuza-boss-s-beloved-2",
    "date": "2026-12-31",
    "time": [
-    6,
+    9,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -282,7 +282,7 @@
    "slug": "one-for-all-all-for-murder",
    "date": "2026-12-31",
    "time": [
-    8,
+    11,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -294,7 +294,7 @@
    "slug": "ebidan-necchu-genjibu-house",
    "date": "2026-12-31",
    "time": [
-    9,
+    12,
     20
    ],
    "tz": "Asia/Tokyo",
@@ -306,7 +306,7 @@
    "slug": "aqua-man",
    "date": "2027-01-01",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -318,7 +318,7 @@
    "slug": "aibo-season-25",
    "date": "2027-01-01",
    "time": [
-    4,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -330,7 +330,7 @@
    "slug": "fukushu-no-tsuioku",
    "date": "2027-01-01",
    "time": [
-    4,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -342,7 +342,7 @@
    "slug": "timeleszman",
    "date": "2027-01-01",
    "time": [
-    4,
+    7,
     55
    ],
    "tz": "Asia/Tokyo",
@@ -354,7 +354,7 @@
    "slug": "himachi-no-joo",
    "date": "2027-01-01",
    "time": [
-    7,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -366,7 +366,7 @@
    "slug": "ultraman-teo",
    "date": "2027-01-01",
    "time": [
-    16,
+    19,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -376,13 +376,13 @@
   {
    "id": 814596,
    "slug": "hanazakari-no-kimitachi-e",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "time": [
-    21,
+    0,
     30
    ],
    "tz": "Asia/Tokyo",
-   "title": "Hanazakari no Kimitachi e",
+   "title": "Hana Kimi",
    "label": "Episode 5"
   },
   {
@@ -390,7 +390,7 @@
    "slug": "itajum",
    "date": "2027-01-02",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -398,11 +398,23 @@
    "label": "Episode 128"
   },
   {
+   "id": 35517,
+   "slug": "boss-in-the-mirror",
+   "date": "2026-12-27",
+   "time": [
+    2,
+    45
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Boss in the Mirror",
+   "label": "Episode 389"
+  },
+  {
    "id": 25565,
    "slug": "running-man",
    "date": "2026-12-27",
    "time": [
-    1,
+    4,
     10
    ],
    "tz": "Asia/Seoul",
@@ -414,7 +426,7 @@
    "slug": "2-days-1-night-season-4",
    "date": "2026-12-27",
    "time": [
-    1,
+    4,
     15
    ],
    "tz": "Asia/Seoul",
@@ -426,7 +438,7 @@
    "slug": "the-village-barber-season-2",
    "date": "2026-12-27",
    "time": [
-    2,
+    5,
     45
    ],
    "tz": "Asia/Seoul",
@@ -438,7 +450,7 @@
    "slug": "sarangi-onda",
    "date": "2026-12-27",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -450,7 +462,7 @@
    "slug": "ni-don-nae-san",
    "date": "2026-12-27",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -462,7 +474,7 @@
    "slug": "please-take-care-of-my-refrigerator-season-2",
    "date": "2026-12-27",
    "time": [
-    4,
+    7,
     0
    ],
    "tz": "Asia/Seoul",
@@ -474,7 +486,7 @@
    "slug": "mom-s-diary-my-ugly-duckling",
    "date": "2026-12-27",
    "time": [
-    4,
+    7,
     5
    ],
    "tz": "Asia/Seoul",
@@ -486,7 +498,7 @@
    "slug": "gift",
    "date": "2026-12-27",
    "time": [
-    4,
+    7,
     10
    ],
    "tz": "Asia/Seoul",
@@ -498,7 +510,7 @@
    "slug": "the-wonder-coach-season-2",
    "date": "2026-12-27",
    "time": [
-    4,
+    7,
     10
    ],
    "tz": "Asia/Seoul",
@@ -510,7 +522,7 @@
    "slug": "god-s-beads",
    "date": "2026-12-27",
    "time": [
-    5,
+    8,
     30
    ],
    "tz": "Asia/Seoul",
@@ -522,7 +534,7 @@
    "slug": "gag-concert-season-2",
    "date": "2026-12-27",
    "time": [
-    5,
+    8,
     40
    ],
    "tz": "Asia/Seoul",
@@ -534,7 +546,7 @@
    "slug": "the-queen-s-revenge",
    "date": "2026-12-27",
    "time": [
-    7,
+    10,
     0
    ],
    "tz": "Asia/Seoul",
@@ -546,7 +558,7 @@
    "slug": "the-room-you-can-t-leave-unless-you-have-s-x",
    "date": "2026-12-27",
    "time": [
-    12,
+    15,
     45
    ],
    "tz": "Asia/Seoul",
@@ -558,8 +570,20 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2026-12-28",
    "time": [
-    2,
+    5,
     5
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Family Register",
+   "label": "Episode 110"
+  },
+  {
+   "id": 810734,
+   "slug": "yokmangui-deot",
+   "date": "2026-12-28",
+   "time": [
+    5,
+    50
    ],
    "tz": "Asia/Seoul",
    "title": "A Trap Called Desire",
@@ -570,7 +594,7 @@
    "slug": "table-tales",
    "date": "2026-12-28",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -582,19 +606,19 @@
    "slug": "hidden-eye",
    "date": "2026-12-28",
    "time": [
-    3,
+    6,
     10
    ],
    "tz": "Asia/Seoul",
    "title": "Hidden Eye",
-   "label": "Episode 116 - 117"
+   "label": "Episode 116"
   },
   {
    "id": 811490,
    "slug": "eommaga-michyeosseoyo",
    "date": "2026-12-28",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -606,7 +630,7 @@
    "slug": "because-i-m-single-season-2",
    "date": "2026-12-28",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -618,7 +642,7 @@
    "slug": "naked-world-history-season-3",
    "date": "2026-12-28",
    "time": [
-    3,
+    6,
     40
    ],
    "tz": "Asia/Seoul",
@@ -630,7 +654,7 @@
    "slug": "malja-show",
    "date": "2026-12-28",
    "time": [
-    4,
+    7,
     30
    ],
    "tz": "Asia/Seoul",
@@ -642,7 +666,7 @@
    "slug": "signal-season-2",
    "date": "2026-12-28",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -654,7 +678,7 @@
    "slug": "contract-marriage",
    "date": "2026-12-28",
    "time": [
-    5,
+    8,
     30
    ],
    "tz": "Asia/Seoul",
@@ -666,7 +690,7 @@
    "slug": "trot-kitchen-the-running-dinner-show",
    "date": "2026-12-28",
    "time": [
-    6,
+    9,
     0
    ],
    "tz": "Asia/Seoul",
@@ -696,19 +720,7 @@
    "slug": "salon-drip-season-2",
    "date": "2026-12-29",
    "time": [
-    1,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Salon Drip Season 2",
-   "label": "Episode 170"
-  },
-  {
-   "id": 853340,
-   "slug": "house-rule",
-   "date": "2026-12-29",
-   "time": [
-    1,
+    4,
     0
    ],
    "tz": "Asia/Seoul",
@@ -720,7 +732,7 @@
    "slug": "hidden-age",
    "date": "2026-12-29",
    "time": [
-    1,
+    4,
     20
    ],
    "tz": "Asia/Seoul",
@@ -732,7 +744,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2026-12-29",
    "time": [
-    2,
+    5,
     5
    ],
    "tz": "Asia/Seoul",
@@ -744,7 +756,7 @@
    "slug": "yokmangui-deot",
    "date": "2026-12-29",
    "time": [
-    2,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -752,23 +764,11 @@
    "label": "Episode 88"
   },
   {
-   "id": 794508,
-   "slug": "problem-child-in-house-season-2",
-   "date": "2026-12-29",
-   "time": [
-    3,
-    30
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Problem Child in House Season 2",
-   "label": "Episode 80"
-  },
-  {
    "id": 811490,
    "slug": "eommaga-michyeosseoyo",
    "date": "2026-12-29",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -780,7 +780,7 @@
    "slug": "whenever-possible-season-5",
    "date": "2026-12-29",
    "time": [
-    4,
+    7,
     0
    ],
    "tz": "Asia/Seoul",
@@ -788,35 +788,35 @@
    "label": "Episode 20"
   },
   {
-   "id": 741261,
-   "slug": "han-moon-cheol-s-dashcam-review",
+   "id": 813412,
+   "slug": "jeonseorui-sanae",
    "date": "2026-12-29",
    "time": [
-    4,
-    50
+    7,
+    40
    ],
    "tz": "Asia/Seoul",
-   "title": "Han Moon Cheol's Dashcam Review",
-   "label": "Episode 201"
+   "title": "Jeonseorui Sanae",
+   "label": "Episode 22"
   },
   {
    "id": 27396,
    "slug": "same-bed-different-dreams-2-you-are-my-destiny",
    "date": "2026-12-29",
    "time": [
-    5,
+    8,
     10
    ],
    "tz": "Asia/Seoul",
    "title": "Same Bed, Different Dreams Season 2: You Are My Destiny",
-   "label": "Episode 469 - 468"
+   "label": "Episode 468 - 469"
   },
   {
    "id": 809794,
    "slug": "park-hanhoo-s-manager",
    "date": "2026-12-29",
    "time": [
-    7,
+    10,
     0
    ],
    "tz": "Asia/Seoul",
@@ -828,7 +828,7 @@
    "slug": "i-m-live",
    "date": "2026-12-29",
    "time": [
-    20,
+    23,
     0
    ],
    "tz": "Asia/Seoul",
@@ -840,7 +840,7 @@
    "slug": "the-great-escape-the-story-season-2",
    "date": "2026-12-30",
    "time": [
-    1,
+    4,
     0
    ],
    "tz": "Asia/Seoul",
@@ -852,7 +852,7 @@
    "slug": "idol-till-i-die-season-2",
    "date": "2026-12-30",
    "time": [
-    2,
+    5,
     0
    ],
    "tz": "Asia/Seoul",
@@ -864,7 +864,7 @@
    "slug": "workdol-season-5",
    "date": "2026-12-30",
    "time": [
-    2,
+    5,
     0
    ],
    "tz": "Asia/Seoul",
@@ -876,7 +876,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2026-12-30",
    "time": [
-    2,
+    5,
     5
    ],
    "tz": "Asia/Seoul",
@@ -888,7 +888,7 @@
    "slug": "yokmangui-deot",
    "date": "2026-12-30",
    "time": [
-    2,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -900,7 +900,7 @@
    "slug": "when-our-kids-fall-in-love-season-3",
    "date": "2026-12-30",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -912,7 +912,7 @@
    "slug": "reversed-lovers",
    "date": "2026-12-30",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -924,7 +924,7 @@
    "slug": "eommaga-michyeosseoyo",
    "date": "2026-12-30",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -932,35 +932,11 @@
    "label": "Episode 67"
   },
   {
-   "id": 739999,
-   "slug": "yoo-quiz-on-the-block-season-4",
-   "date": "2026-12-30",
-   "time": [
-    3,
-    40
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Yoo Quiz on the Block Season 4",
-   "label": "Episode 213"
-  },
-  {
-   "id": 741261,
-   "slug": "han-moon-cheol-s-dashcam-review",
-   "date": "2026-12-30",
-   "time": [
-    3,
-    50
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Han Moon Cheol's Dashcam Review",
-   "label": "Episode 202 - 205"
-  },
-  {
    "id": 815436,
    "slug": "speed-queen",
    "date": "2026-12-30",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -972,7 +948,7 @@
    "slug": "the-smile-clinic",
    "date": "2026-12-31",
    "time": [
-    0,
+    3,
     0
    ],
    "tz": "Asia/Seoul",
@@ -984,19 +960,19 @@
    "slug": "afterlife-court-your-final-chance",
    "date": "2026-12-31",
    "time": [
-    0,
+    3,
     0
    ],
    "tz": "Asia/Seoul",
    "title": "Afterlife Court: Your Final Chance",
-   "label": "Episode 11 - 48"
+   "label": "Episode 3 - 40"
   },
   {
    "id": 812406,
    "slug": "changing-majors-season-9",
    "date": "2026-12-31",
    "time": [
-    1,
+    4,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1008,7 +984,7 @@
    "slug": "upcono-season-2",
    "date": "2026-12-31",
    "time": [
-    2,
+    5,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1020,7 +996,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2026-12-31",
    "time": [
-    2,
+    5,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1032,7 +1008,7 @@
    "slug": "trot-champion",
    "date": "2026-12-31",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1044,7 +1020,7 @@
    "slug": "welcome-first-time-in-korea-season-4",
    "date": "2026-12-31",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1056,7 +1032,7 @@
    "slug": "eommaga-michyeosseoyo",
    "date": "2026-12-31",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1068,7 +1044,7 @@
    "slug": "iron-girls-season-3",
    "date": "2026-12-31",
    "time": [
-    3,
+    6,
     40
    ],
    "tz": "Asia/Seoul",
@@ -1080,7 +1056,7 @@
    "slug": "teachers-season-3-the-retakers-war",
    "date": "2026-12-31",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1092,7 +1068,7 @@
    "slug": "mr-trot-season-4",
    "date": "2026-12-31",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1104,7 +1080,7 @@
    "slug": "divorce-camp",
    "date": "2026-12-31",
    "time": [
-    5,
+    8,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1116,7 +1092,7 @@
    "slug": "my-sibling-s-romance-season-2",
    "date": "2026-12-31",
    "time": [
-    18,
+    21,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1128,7 +1104,7 @@
    "slug": "run-together",
    "date": "2026-12-31",
    "time": [
-    18,
+    21,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1140,7 +1116,7 @@
    "slug": "workman-season-3",
    "date": "2027-01-01",
    "time": [
-    1,
+    4,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1152,7 +1128,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2027-01-01",
    "time": [
-    2,
+    5,
     5
    ],
    "tz": "Asia/Seoul",
@@ -1164,7 +1140,7 @@
    "slug": "yokmangui-deot",
    "date": "2027-01-01",
    "time": [
-    2,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1176,7 +1152,7 @@
    "slug": "family-matters-season-2",
    "date": "2027-01-01",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1188,7 +1164,7 @@
    "slug": "eommaga-michyeosseoyo",
    "date": "2027-01-01",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1200,7 +1176,7 @@
    "slug": "kadeu-han-jange-ujeongi-heundeullineun-jureun-mollatseumnidaman",
    "date": "2027-01-01",
    "time": [
-    3,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1212,7 +1188,7 @@
    "slug": "just-human-friends",
    "date": "2027-01-01",
    "time": [
-    3,
+    6,
     35
    ],
    "tz": "Asia/Seoul",
@@ -1224,7 +1200,7 @@
    "slug": "jun-hyun-moo-s-plan-season-5",
    "date": "2027-01-01",
    "time": [
-    4,
+    7,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1236,7 +1212,7 @@
    "slug": "your-ground",
    "date": "2027-01-01",
    "time": [
-    4,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1248,7 +1224,7 @@
    "slug": "good-partner-season-2",
    "date": "2027-01-01",
    "time": [
-    4,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1260,7 +1236,7 @@
    "slug": "miseu-and-miseuteo-bultaneun-geumyoil",
    "date": "2027-01-01",
    "time": [
-    5,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1272,7 +1248,7 @@
    "slug": "i-live-alone",
    "date": "2027-01-01",
    "time": [
-    6,
+    9,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1284,7 +1260,7 @@
    "slug": "hanil-mudangjeon",
    "date": "2027-01-02",
    "time": [
-    0,
+    3,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1296,7 +1272,7 @@
    "slug": "immortal-songs-singing-the-legend",
    "date": "2027-01-02",
    "time": [
-    1,
+    4,
     5
    ],
    "tz": "Asia/Seoul",
@@ -1308,7 +1284,7 @@
    "slug": "how-do-you-play",
    "date": "2027-01-02",
    "time": [
-    1,
+    4,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1320,7 +1296,7 @@
    "slug": "amazing-saturday",
    "date": "2027-01-02",
    "time": [
-    2,
+    5,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1332,7 +1308,7 @@
    "slug": "sarangi-onda",
    "date": "2027-01-02",
    "time": [
-    3,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1344,7 +1320,7 @@
    "slug": "knowing-bros",
    "date": "2027-01-02",
    "time": [
-    3,
+    6,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1356,7 +1332,7 @@
    "slug": "gift",
    "date": "2027-01-02",
    "time": [
-    4,
+    7,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1368,7 +1344,7 @@
    "slug": "the-records-of-the-silla-tang-war",
    "date": "2027-01-02",
    "time": [
-    4,
+    7,
     20
    ],
    "tz": "Asia/Seoul",
@@ -1380,7 +1356,7 @@
    "slug": "your-ground",
    "date": "2027-01-02",
    "time": [
-    4,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1392,7 +1368,7 @@
    "slug": "good-partner-season-2",
    "date": "2027-01-02",
    "time": [
-    4,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1400,11 +1376,23 @@
    "label": "Episode 14"
   },
   {
+   "id": 29564,
+   "slug": "mr-house-husband-season-2",
+   "date": "2027-01-02",
+   "time": [
+    8,
+    35
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Mr. House Husband Season 2",
+   "label": "Episode 475"
+  },
+  {
    "id": 767017,
    "slug": "god-s-beads",
    "date": "2027-01-02",
    "time": [
-    5,
+    8,
     40
    ],
    "tz": "Asia/Seoul",
@@ -1416,7 +1404,7 @@
    "slug": "omniscient-interfering-view",
    "date": "2027-01-02",
    "time": [
-    6,
+    9,
     10
    ],
    "tz": "Asia/Seoul",
@@ -2729,7 +2717,7 @@
    "date": "2026-12-05",
    "time": null,
    "tz": "Asia/Tokyo",
-   "title": "Hanazakari no Kimitachi e",
+   "title": "Hana Kimi",
    "label": "Premiere",
    "predicted": true
   },
@@ -3404,6 +3392,16 @@
    "predicted": true
   },
   {
+   "id": 853482,
+   "slug": "i-fell-in-love-today-season-83",
+   "date": "2026-10-19",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "I Fell in Love Today Season 83",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
    "id": 814088,
    "slug": "love-transit-35",
    "date": "2026-10-22",
@@ -3600,6 +3598,16 @@
    "time": null,
    "tz": "Asia/Tokyo",
    "title": "Furomeshi Traveler",
+   "label": "Premiere",
+   "predicted": true
+  },
+  {
+   "id": 853483,
+   "slug": "i-fell-in-love-today-season-84",
+   "date": "2026-11-23",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "I Fell in Love Today Season 84",
    "label": "Premiere",
    "predicted": true
   },
@@ -3819,7 +3827,7 @@
    "date": "2026-12-25",
    "time": null,
    "tz": "Asia/Seoul",
-   "title": "The Alliance Camp",
+   "title": "Year-End Special: The Alliance Camp",
    "label": "Premiere",
    "predicted": true
   },
@@ -6580,7 +6588,9 @@
     "poster": "/wQqSy0xXLGdapehmF9JkyyzkgYd.jpg",
     "backdrop": "/zxHXYpiliG1dxybeoLPD6yEzAAp.jpg",
     "runtime": 0,
-    "genres": [],
+    "genres": [
+     "Action"
+    ],
     "release_date": "2027-03-12"
    }
   },
@@ -6715,17 +6725,17 @@
    "type": "TV Program",
    "premiere": "Jul 11, 2010 - ?"
   },
-  "25576": {
-   "native": "불후의 명곡: 전설을 노래하다",
-   "network": "KBS1",
-   "type": "TV Program",
-   "premiere": "Jun 4, 2011 - ?"
-  },
   "25568": {
    "native": "아는형님",
    "network": "jTBC",
    "type": "TV Program",
    "premiere": "Dec 5, 2015 - ?"
+  },
+  "25576": {
+   "native": "불후의 명곡: 전설을 노래하다",
+   "network": "KBS1",
+   "type": "TV Program",
+   "premiere": "Jun 4, 2011 - ?"
   },
   "25634": {
    "native": "미운 우리 새끼",
@@ -6756,6 +6766,18 @@
    "network": "tvN",
    "type": "TV Program",
    "premiere": "Apr 7, 2018 - ?"
+  },
+  "29564": {
+   "native": "살림하는 남자들 시즌2",
+   "network": "KBS2",
+   "type": "TV Program",
+   "premiere": "Feb 22, 2017 - ?"
+  },
+  "35517": {
+   "native": "사장님 귀는 당나귀 귀",
+   "network": "KBS2",
+   "type": "TV Program",
+   "premiere": "Apr 28, 2019 - ?"
   },
   "37021": {
    "native": "M: 리부트",
@@ -6852,18 +6874,6 @@
    "network": "tvN",
    "type": "Drama",
    "premiere": ""
-  },
-  "739999": {
-   "native": "유 퀴즈 온 더 블럭 : 시즌 4",
-   "network": "tvN",
-   "type": "TV Program",
-   "premiere": "Oct 5, 2022 - ?"
-  },
-  "741261": {
-   "native": "한문철의 블랙박스 리뷰",
-   "network": "jTBC",
-   "type": "TV Program",
-   "premiere": "Sep 22, 2022 - ?"
   },
   "752413": {
    "native": "수성국 밀회록",
@@ -7099,17 +7109,17 @@
    "type": "TV Program",
    "premiere": "Apr 6, 2025 - ?"
   },
-  "790120": {
-   "native": "나를 충전해줘",
-   "network": "Netflix",
-   "type": "Drama",
-   "premiere": "Oct 9, 2026"
-  },
   "791822": {
    "native": "각성",
    "network": "SBS",
    "type": "Drama",
    "premiere": ""
+  },
+  "790120": {
+   "native": "나를 충전해줘",
+   "network": "Netflix",
+   "type": "Drama",
+   "premiere": "Oct 9, 2026"
   },
   "792446": {
    "native": "하렘의 남자들",
@@ -7152,12 +7162,6 @@
    "network": "jTBC",
    "type": "Drama",
    "premiere": ""
-  },
-  "794508": {
-   "native": "옥탑방의 문제아들 시즌2",
-   "network": "KBS2",
-   "type": "TV Program",
-   "premiere": "Apr 3, 2025 - ?"
   },
   "794782": {
    "native": "괸당",
@@ -8227,12 +8231,6 @@
    "type": "Drama",
    "premiere": "Oct 23, 2026 - Dec 25, 2026"
   },
-  "812810": {
-   "native": "あいの里 シーズン3",
-   "network": "Netflix",
-   "type": "TV Program",
-   "premiere": "Oct 6, 2026 - Nov 3, 2026"
-  },
   "812820": {
    "native": "アナログナース〜デジタルってなんなんだよ!?〜",
    "network": "TV Asahi",
@@ -8244,6 +8242,12 @@
    "network": "",
    "type": "Drama",
    "premiere": "Oct 4, 2026 - Nov 8, 2026"
+  },
+  "812810": {
+   "native": "あいの里 シーズン3",
+   "network": "Netflix",
+   "type": "TV Program",
+   "premiere": "Oct 6, 2026 - Nov 3, 2026"
   },
   "812910": {
    "native": "嘘をついた私たち",
@@ -8340,6 +8344,12 @@
    "network": "Mnet",
    "type": "TV Program",
    "premiere": "Oct 2, 2026 - ?"
+  },
+  "813412": {
+   "native": "전설의 사내",
+   "network": "MBN",
+   "type": "TV Program",
+   "premiere": "Jul 15, 2026 - ?"
   },
   "813416": {
    "native": "よろしくアミーゴ",
@@ -8861,7 +8871,7 @@
    "native": "After One Night",
    "network": "",
    "type": "Drama",
-   "premiere": "Nov 9, 2026 - ?"
+   "premiere": "Nov 9, 2026 - Dec 23, 2026"
   },
   "814758": {
    "native": "밀실",
@@ -9582,6 +9592,24 @@
    "network": "FOD",
    "type": "Drama",
    "premiere": ""
+  },
+  "853464": {
+   "native": "DONOR／ドナー",
+   "network": "Netflix",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "853482": {
+   "native": "今日、好きになりました。スウォン編",
+   "network": "AbemaTV",
+   "type": "TV Program",
+   "premiere": "Oct 19, 2026 - Nov 16, 2026"
+  },
+  "853483": {
+   "native": "今日、好きになりました。マニラ編",
+   "network": "AbemaTV",
+   "type": "TV Program",
+   "premiere": "Nov 23, 2026 - Dec 21, 2026"
   }
  }
 }

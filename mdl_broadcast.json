@@ -1,12 +1,12 @@
 {
- "fetched_utc": "2027-01-02T09:05:15Z",
+ "fetched_utc": "2027-01-02T19:25:34Z",
  "episodes": [
   {
    "id": 814648,
    "slug": "aqua-man",
    "date": "2027-01-01",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -18,7 +18,7 @@
    "slug": "aibo-season-25",
    "date": "2027-01-01",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -30,7 +30,7 @@
    "slug": "fukushu-no-tsuioku",
    "date": "2027-01-01",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -42,7 +42,7 @@
    "slug": "himachi-no-joo",
    "date": "2027-01-01",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -54,7 +54,7 @@
    "slug": "ultraman-teo",
    "date": "2027-01-01",
    "time": [
-    17,
+    19,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -62,36 +62,24 @@
    "label": "Episode 24"
   },
   {
-   "id": 814596,
-   "slug": "hanazakari-no-kimitachi-e",
-   "date": "2027-01-01",
-   "time": [
-    22,
-    30
-   ],
-   "tz": "Asia/Tokyo",
-   "title": "Hana Kimi",
-   "label": "Episode 5"
-  },
-  {
    "id": 774383,
    "slug": "itajum",
    "date": "2027-01-02",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
-   "title": "Kamen Rider MY-TH: The Chaotic Zodiac",
-   "label": "Episode 17"
+   "title": "Itajum!",
+   "label": "Episode 128"
   },
   {
-   "id": 812034,
-   "slug": "kakusei-hunter-omegahorn-huntertachi-no-mokuhiroku-with-gavan",
+   "id": 812148,
+   "slug": "kamen-rider-my-th-twelve-zodiacs-ten-colors",
    "date": "2027-01-02",
    "time": [
-    18,
-    0
+    19,
+    30
    ],
    "tz": "Asia/Tokyo",
    "title": "Kakusei Hunter Omegahorn: Huntertachi no Mokuhiroku with Gavan",
@@ -102,7 +90,7 @@
    "slug": "golden-sixtones",
    "date": "2027-01-03",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -114,7 +102,7 @@
    "slug": "kokkai",
    "date": "2027-01-03",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -126,7 +114,7 @@
    "slug": "tabi-no-oto-atami-hen",
    "date": "2027-01-03",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -138,7 +126,7 @@
    "slug": "blossom",
    "date": "2027-01-03",
    "time": [
-    16,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -150,7 +138,7 @@
    "slug": "i-fell-in-love-today-season-85",
    "date": "2027-01-04",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -162,7 +150,7 @@
    "slug": "unmet-aru-nougekai-no-nikki-season-2",
    "date": "2027-01-04",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -174,7 +162,7 @@
    "slug": "samurai-cat-beginning",
    "date": "2027-01-04",
    "time": [
-    6,
+    8,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -186,7 +174,7 @@
    "slug": "loneliness-loneliness",
    "date": "2027-01-04",
    "time": [
-    6,
+    8,
     45
    ],
    "tz": "Asia/Tokyo",
@@ -198,7 +186,7 @@
    "slug": "60-ten-no-fufu-de-ii-no-ni",
    "date": "2027-01-04",
    "time": [
-    7,
+    9,
     5
    ],
    "tz": "Asia/Tokyo",
@@ -210,7 +198,7 @@
    "slug": "yatto-omae-ga-jigoku-ni-iku-toko-mireru-ne",
    "date": "2027-01-04",
    "time": [
-    8,
+    10,
     25
    ],
    "tz": "Asia/Tokyo",
@@ -222,7 +210,7 @@
    "slug": "joyu-shikkaku",
    "date": "2027-01-04",
    "time": [
-    8,
+    10,
     45
    ],
    "tz": "Asia/Tokyo",
@@ -234,7 +222,7 @@
    "slug": "vs-bullet-train",
    "date": "2027-01-04",
    "time": [
-    9,
+    11,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -246,7 +234,7 @@
    "slug": "nogizaka-star-tanjo-six",
    "date": "2027-01-04",
    "time": [
-    9,
+    11,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -258,7 +246,7 @@
    "slug": "sagami-san-wa-nisemono-daikirai-na-osananajimi-ni-dakaremasu",
    "date": "2027-01-04",
    "time": [
-    10,
+    12,
     5
    ],
    "tz": "Asia/Tokyo",
@@ -270,11 +258,11 @@
    "slug": "echinana",
    "date": "2027-01-04",
    "time": [
-    10,
+    12,
     20
    ],
    "tz": "Asia/Tokyo",
-   "title": "Echinana",
+   "title": "I Want Sex Seven Days a Week!",
    "label": "Episode 1"
   },
   {
@@ -282,7 +270,7 @@
    "slug": "blossom",
    "date": "2027-01-04",
    "time": [
-    16,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -294,7 +282,7 @@
    "slug": "loneliness-loneliness",
    "date": "2027-01-05",
    "time": [
-    6,
+    8,
     45
    ],
    "tz": "Asia/Tokyo",
@@ -306,7 +294,7 @@
    "slug": "dys-cascade-rensa-suru-ryoki-satsujin",
    "date": "2027-01-05",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -318,7 +306,7 @@
    "slug": "samurai-cat-nanban-torai-mystery",
    "date": "2027-01-05",
    "time": [
-    8,
+    10,
     10
    ],
    "tz": "Asia/Tokyo",
@@ -330,7 +318,7 @@
    "slug": "ae-group-s-q-ae",
    "date": "2027-01-05",
    "time": [
-    8,
+    10,
     15
    ],
    "tz": "Asia/Tokyo",
@@ -342,7 +330,7 @@
    "slug": "the-homework-of-ryugujo",
    "date": "2027-01-05",
    "time": [
-    9,
+    11,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -354,7 +342,7 @@
    "slug": "blossom",
    "date": "2027-01-05",
    "time": [
-    16,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -366,7 +354,7 @@
    "slug": "nino-nanoni",
    "date": "2027-01-06",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -378,7 +366,7 @@
    "slug": "loneliness-loneliness",
    "date": "2027-01-06",
    "time": [
-    6,
+    8,
     45
    ],
    "tz": "Asia/Tokyo",
@@ -390,7 +378,7 @@
    "slug": "shukan-rensai-f-no-taizai",
    "date": "2027-01-06",
    "time": [
-    7,
+    9,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -402,7 +390,7 @@
    "slug": "sare-tsuma-futago-fukushu-shimasu",
    "date": "2027-01-06",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -414,7 +402,7 @@
    "slug": "tabi-no-oto-atami-hen",
    "date": "2027-01-06",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -426,7 +414,7 @@
    "slug": "showa-dattara-watashi-datte-kekkon-dekiru-wa",
    "date": "2027-01-06",
    "time": [
-    8,
+    10,
     25
    ],
    "tz": "Asia/Tokyo",
@@ -438,7 +426,7 @@
    "slug": "gyakushu-cinderella-dokuimoto-no-subete-wo-ubau-made",
    "date": "2027-01-06",
    "time": [
-    8,
+    10,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -450,7 +438,7 @@
    "slug": "oretachi-tsukiatte-nai-kara",
    "date": "2027-01-06",
    "time": [
-    9,
+    11,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -462,7 +450,7 @@
    "slug": "nika-game",
    "date": "2027-01-06",
    "time": [
-    10,
+    12,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -474,7 +462,7 @@
    "slug": "blossom",
    "date": "2027-01-06",
    "time": [
-    16,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -486,7 +474,7 @@
    "slug": "kurotani-tomoka-oniwa-tsukurimasu",
    "date": "2027-01-07",
    "time": [
-    3,
+    5,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -498,7 +486,7 @@
    "slug": "anger-zero",
    "date": "2027-01-07",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -510,7 +498,7 @@
    "slug": "iijima-naoko-no-konya-ippai-itchau",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -522,7 +510,7 @@
    "slug": "konoyo-wa-tatakau-kachi-ga-aru",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -534,7 +522,7 @@
    "slug": "loneliness-loneliness",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     45
    ],
    "tz": "Asia/Tokyo",
@@ -546,7 +534,7 @@
    "slug": "the-yakuza-boss-s-beloved-2",
    "date": "2027-01-07",
    "time": [
-    7,
+    9,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -558,7 +546,7 @@
    "slug": "mori-ni-nemuru-sakana-mama-tomo-datta-onnatachi",
    "date": "2027-01-07",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -570,7 +558,7 @@
    "slug": "kimyo-na-ie-hokoku-to-aru-mikaiketsu-jiken-ni-tsuite",
    "date": "2027-01-07",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -582,7 +570,7 @@
    "slug": "yosoji-no-haru",
    "date": "2027-01-07",
    "time": [
-    8,
+    10,
     25
    ],
    "tz": "Asia/Tokyo",
@@ -594,7 +582,7 @@
    "slug": "one-for-all-all-for-murder",
    "date": "2027-01-07",
    "time": [
-    9,
+    11,
     30
    ],
    "tz": "Asia/Tokyo",
@@ -606,7 +594,7 @@
    "slug": "ebidan-necchu-genjibu-house",
    "date": "2027-01-07",
    "time": [
-    10,
+    12,
     20
    ],
    "tz": "Asia/Tokyo",
@@ -618,7 +606,7 @@
    "slug": "blossom",
    "date": "2027-01-07",
    "time": [
-    16,
+    18,
     0
    ],
    "tz": "Asia/Tokyo",
@@ -630,7 +618,7 @@
    "slug": "workman-season-3",
    "date": "2027-01-01",
    "time": [
-    2,
+    4,
     0
    ],
    "tz": "Asia/Seoul",
@@ -642,7 +630,7 @@
    "slug": "yokmangui-deot",
    "date": "2027-01-01",
    "time": [
-    3,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -654,7 +642,7 @@
    "slug": "family-matters-season-2",
    "date": "2027-01-01",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -666,7 +654,7 @@
    "slug": "eommaga-michyeosseoyo",
    "date": "2027-01-01",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -678,7 +666,7 @@
    "slug": "kadeu-han-jange-ujeongi-heundeullineun-jureun-mollatseumnidaman",
    "date": "2027-01-01",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -690,7 +678,7 @@
    "slug": "just-human-friends",
    "date": "2027-01-01",
    "time": [
-    4,
+    6,
     35
    ],
    "tz": "Asia/Seoul",
@@ -702,7 +690,7 @@
    "slug": "jun-hyun-moo-s-plan-season-5",
    "date": "2027-01-01",
    "time": [
-    5,
+    7,
     10
    ],
    "tz": "Asia/Seoul",
@@ -714,7 +702,7 @@
    "slug": "your-ground",
    "date": "2027-01-01",
    "time": [
-    5,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -726,7 +714,7 @@
    "slug": "good-partner-season-2",
    "date": "2027-01-01",
    "time": [
-    5,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -738,7 +726,7 @@
    "slug": "miseu-and-miseuteo-bultaneun-geumyoil",
    "date": "2027-01-01",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -750,7 +738,7 @@
    "slug": "i-live-alone",
    "date": "2027-01-01",
    "time": [
-    7,
+    9,
     10
    ],
    "tz": "Asia/Seoul",
@@ -762,7 +750,7 @@
    "slug": "hanil-mudangjeon",
    "date": "2027-01-02",
    "time": [
-    1,
+    3,
     0
    ],
    "tz": "Asia/Seoul",
@@ -774,8 +762,20 @@
    "slug": "immortal-songs-singing-the-legend",
    "date": "2027-01-02",
    "time": [
-    2,
+    4,
     5
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Immortal Songs: Singing the Legend",
+   "label": "Episode 787"
+  },
+  {
+   "id": 39619,
+   "slug": "how-do-you-play",
+   "date": "2027-01-02",
+   "time": [
+    4,
+    30
    ],
    "tz": "Asia/Seoul",
    "title": "Hangout with Yoo",
@@ -786,7 +786,7 @@
    "slug": "amazing-saturday",
    "date": "2027-01-02",
    "time": [
-    3,
+    5,
     30
    ],
    "tz": "Asia/Seoul",
@@ -798,7 +798,7 @@
    "slug": "sarangi-onda",
    "date": "2027-01-02",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -810,7 +810,7 @@
    "slug": "knowing-bros",
    "date": "2027-01-02",
    "time": [
-    4,
+    6,
     50
    ],
    "tz": "Asia/Seoul",
@@ -822,7 +822,7 @@
    "slug": "gift",
    "date": "2027-01-02",
    "time": [
-    5,
+    7,
     10
    ],
    "tz": "Asia/Seoul",
@@ -834,7 +834,7 @@
    "slug": "the-records-of-the-silla-tang-war",
    "date": "2027-01-02",
    "time": [
-    5,
+    7,
     20
    ],
    "tz": "Asia/Seoul",
@@ -846,7 +846,7 @@
    "slug": "your-ground",
    "date": "2027-01-02",
    "time": [
-    5,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -858,7 +858,7 @@
    "slug": "good-partner-season-2",
    "date": "2027-01-02",
    "time": [
-    5,
+    7,
     50
    ],
    "tz": "Asia/Seoul",
@@ -870,7 +870,7 @@
    "slug": "mr-house-husband-season-2",
    "date": "2027-01-02",
    "time": [
-    6,
+    8,
     35
    ],
    "tz": "Asia/Seoul",
@@ -882,7 +882,7 @@
    "slug": "god-s-beads",
    "date": "2027-01-02",
    "time": [
-    6,
+    8,
     40
    ],
    "tz": "Asia/Seoul",
@@ -894,7 +894,7 @@
    "slug": "omniscient-interfering-view",
    "date": "2027-01-02",
    "time": [
-    7,
+    9,
     10
    ],
    "tz": "Asia/Seoul",
@@ -906,20 +906,8 @@
    "slug": "running-man",
    "date": "2027-01-03",
    "time": [
-    2,
+    4,
     10
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Running Man",
-   "label": "Episode 834"
-  },
-  {
-   "id": 51647,
-   "slug": "2-days-1-night-season-4",
-   "date": "2027-01-03",
-   "time": [
-    2,
-    15
    ],
    "tz": "Asia/Seoul",
    "title": "2 Days & 1 Night Season 4",
@@ -930,7 +918,7 @@
    "slug": "the-village-barber-season-2",
    "date": "2027-01-03",
    "time": [
-    3,
+    5,
     45
    ],
    "tz": "Asia/Seoul",
@@ -942,7 +930,7 @@
    "slug": "sarangi-onda",
    "date": "2027-01-03",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -954,7 +942,7 @@
    "slug": "ni-don-nae-san",
    "date": "2027-01-03",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -966,7 +954,7 @@
    "slug": "talk-pawon-25-o-clock",
    "date": "2027-01-03",
    "time": [
-    4,
+    6,
     50
    ],
    "tz": "Asia/Seoul",
@@ -978,7 +966,7 @@
    "slug": "please-take-care-of-my-refrigerator-season-2",
    "date": "2027-01-03",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Seoul",
@@ -990,7 +978,7 @@
    "slug": "mom-s-diary-my-ugly-duckling",
    "date": "2027-01-03",
    "time": [
-    5,
+    7,
     5
    ],
    "tz": "Asia/Seoul",
@@ -1002,7 +990,7 @@
    "slug": "gift",
    "date": "2027-01-03",
    "time": [
-    5,
+    7,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1014,7 +1002,7 @@
    "slug": "the-records-of-the-silla-tang-war",
    "date": "2027-01-03",
    "time": [
-    5,
+    7,
     20
    ],
    "tz": "Asia/Seoul",
@@ -1026,7 +1014,7 @@
    "slug": "the-room-you-can-t-leave-unless-you-have-s-x",
    "date": "2027-01-03",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1038,7 +1026,7 @@
    "slug": "god-s-beads",
    "date": "2027-01-03",
    "time": [
-    6,
+    8,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1050,7 +1038,7 @@
    "slug": "gag-concert-season-2",
    "date": "2027-01-03",
    "time": [
-    6,
+    8,
     40
    ],
    "tz": "Asia/Seoul",
@@ -1062,7 +1050,7 @@
    "slug": "the-queen-s-revenge",
    "date": "2027-01-03",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1074,7 +1062,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2027-01-04",
    "time": [
-    3,
+    5,
     5
    ],
    "tz": "Asia/Seoul",
@@ -1086,7 +1074,7 @@
    "slug": "yokmangui-deot",
    "date": "2027-01-04",
    "time": [
-    3,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1098,7 +1086,7 @@
    "slug": "table-tales",
    "date": "2027-01-04",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1110,7 +1098,7 @@
    "slug": "hidden-eye",
    "date": "2027-01-04",
    "time": [
-    4,
+    6,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1122,7 +1110,7 @@
    "slug": "eommaga-michyeosseoyo",
    "date": "2027-01-04",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1134,7 +1122,7 @@
    "slug": "because-i-m-single-season-2",
    "date": "2027-01-04",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1146,7 +1134,7 @@
    "slug": "naked-world-history-season-3",
    "date": "2027-01-04",
    "time": [
-    4,
+    6,
     40
    ],
    "tz": "Asia/Seoul",
@@ -1158,7 +1146,7 @@
    "slug": "euntoeyowon-gwanritim",
    "date": "2027-01-04",
    "time": [
-    4,
+    6,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1170,7 +1158,7 @@
    "slug": "malja-show",
    "date": "2027-01-04",
    "time": [
-    5,
+    7,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1182,7 +1170,7 @@
    "slug": "detectives-trade-secrets",
    "date": "2027-01-04",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1194,7 +1182,7 @@
    "slug": "sigoreu-amoreu",
    "date": "2027-01-04",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1206,7 +1194,7 @@
    "slug": "contract-marriage",
    "date": "2027-01-04",
    "time": [
-    6,
+    8,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1218,24 +1206,12 @@
    "slug": "trot-kitchen-the-running-dinner-show",
    "date": "2027-01-04",
    "time": [
-    7,
+    9,
     0
    ],
    "tz": "Asia/Seoul",
    "title": "Trot Kitchen: The Running Dinner Show",
    "label": "Episode 14"
-  },
-  {
-   "id": 807312,
-   "slug": "culinary-class-wars-season-3",
-   "date": "2027-01-05",
-   "time": [
-    0,
-    0
-   ],
-   "tz": "Asia/Seoul",
-   "title": "Culinary Class Wars Season 3",
-   "label": "Episode 1"
   },
   {
    "id": 808288,
@@ -1247,11 +1223,23 @@
    "label": "Movie"
   },
   {
+   "id": 807312,
+   "slug": "culinary-class-wars-season-3",
+   "date": "2027-01-05",
+   "time": [
+    2,
+    0
+   ],
+   "tz": "Asia/Seoul",
+   "title": "Culinary Class Wars Season 3",
+   "label": "Episode 1"
+  },
+  {
    "id": 722677,
    "slug": "lee-mu-jin-service",
    "date": "2027-01-05",
    "time": [
-    2,
+    4,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1263,7 +1251,7 @@
    "slug": "house-rule",
    "date": "2027-01-05",
    "time": [
-    2,
+    4,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1275,7 +1263,7 @@
    "slug": "hidden-age",
    "date": "2027-01-05",
    "time": [
-    2,
+    4,
     20
    ],
    "tz": "Asia/Seoul",
@@ -1287,7 +1275,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2027-01-05",
    "time": [
-    3,
+    5,
     5
    ],
    "tz": "Asia/Seoul",
@@ -1299,7 +1287,7 @@
    "slug": "yokmangui-deot",
    "date": "2027-01-05",
    "time": [
-    3,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1311,7 +1299,7 @@
    "slug": "problem-child-in-house-season-2",
    "date": "2027-01-05",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1323,7 +1311,7 @@
    "slug": "eommaga-michyeosseoyo",
    "date": "2027-01-05",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1335,7 +1323,7 @@
    "slug": "euntoeyowon-gwanritim",
    "date": "2027-01-05",
    "time": [
-    4,
+    6,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1347,7 +1335,7 @@
    "slug": "whenever-possible-season-5",
    "date": "2027-01-05",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1359,7 +1347,7 @@
    "slug": "jeonseorui-sanae",
    "date": "2027-01-05",
    "time": [
-    5,
+    7,
     40
    ],
    "tz": "Asia/Seoul",
@@ -1371,7 +1359,7 @@
    "slug": "sigoreu-amoreu",
    "date": "2027-01-05",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1383,7 +1371,7 @@
    "slug": "same-bed-different-dreams-2-you-are-my-destiny",
    "date": "2027-01-05",
    "time": [
-    6,
+    8,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1395,7 +1383,7 @@
    "slug": "park-hanhoo-s-manager",
    "date": "2027-01-05",
    "time": [
-    8,
+    10,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1407,7 +1395,7 @@
    "slug": "delusion",
    "date": "2027-01-06",
    "time": [
-    0,
+    2,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1419,7 +1407,7 @@
    "slug": "idol-till-i-die-season-2",
    "date": "2027-01-06",
    "time": [
-    3,
+    5,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1431,7 +1419,7 @@
    "slug": "workdol-season-5",
    "date": "2027-01-06",
    "time": [
-    3,
+    5,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1443,7 +1431,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2027-01-06",
    "time": [
-    3,
+    5,
     5
    ],
    "tz": "Asia/Seoul",
@@ -1455,7 +1443,7 @@
    "slug": "yokmangui-deot",
    "date": "2027-01-06",
    "time": [
-    3,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1467,7 +1455,7 @@
    "slug": "when-our-kids-fall-in-love-season-3",
    "date": "2027-01-06",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1479,19 +1467,19 @@
    "slug": "reversed-lovers",
    "date": "2027-01-06",
    "time": [
-    4,
+    6,
     0
    ],
    "tz": "Asia/Seoul",
    "title": "Reversed Lovers",
-   "label": "Episode 10 - 11"
+   "label": "Episode 11 - 10"
   },
   {
    "id": 811490,
    "slug": "eommaga-michyeosseoyo",
    "date": "2027-01-06",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1503,7 +1491,7 @@
    "slug": "yoo-quiz-on-the-block-season-4",
    "date": "2027-01-06",
    "time": [
-    4,
+    6,
     40
    ],
    "tz": "Asia/Seoul",
@@ -1515,7 +1503,7 @@
    "slug": "nain-tu-sikseu",
    "date": "2027-01-06",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1527,7 +1515,7 @@
    "slug": "speed-queen",
    "date": "2027-01-06",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1539,7 +1527,7 @@
    "slug": "radio-star",
    "date": "2027-01-06",
    "time": [
-    6,
+    8,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1551,7 +1539,7 @@
    "slug": "the-smile-clinic",
    "date": "2027-01-07",
    "time": [
-    1,
+    3,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1563,7 +1551,7 @@
    "slug": "sana-s-fridge-interview",
    "date": "2027-01-07",
    "time": [
-    3,
+    5,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1575,7 +1563,7 @@
    "slug": "upcono-season-2",
    "date": "2027-01-07",
    "time": [
-    3,
+    5,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1587,7 +1575,7 @@
    "slug": "gajok-gwangye-jeungmyeongseo",
    "date": "2027-01-07",
    "time": [
-    3,
+    5,
     10
    ],
    "tz": "Asia/Seoul",
@@ -1599,7 +1587,7 @@
    "slug": "yokmangui-deot",
    "date": "2027-01-07",
    "time": [
-    3,
+    5,
     50
    ],
    "tz": "Asia/Seoul",
@@ -1611,7 +1599,7 @@
    "slug": "eommaga-michyeosseoyo",
    "date": "2027-01-07",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1623,7 +1611,7 @@
    "slug": "new-item-release-convenience-store-restaurant",
    "date": "2027-01-07",
    "time": [
-    4,
+    6,
     30
    ],
    "tz": "Asia/Seoul",
@@ -1635,7 +1623,7 @@
    "slug": "iron-girls-season-3",
    "date": "2027-01-07",
    "time": [
-    4,
+    6,
     40
    ],
    "tz": "Asia/Seoul",
@@ -1647,7 +1635,7 @@
    "slug": "nain-tu-sikseu",
    "date": "2027-01-07",
    "time": [
-    5,
+    7,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1659,7 +1647,7 @@
    "slug": "teachers-season-3-the-retakers-war",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1671,7 +1659,7 @@
    "slug": "where-is-my-home",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1683,7 +1671,7 @@
    "slug": "mr-trot-season-4",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1695,7 +1683,7 @@
    "slug": "touch-me-not",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     0
    ],
    "tz": "Asia/Seoul",
@@ -1707,7 +1695,7 @@
    "slug": "story-of-the-day-when-you-bite-your-tail",
    "date": "2027-01-07",
    "time": [
-    6,
+    8,
     30
    ],
    "tz": "Asia/Seoul",
@@ -2361,6 +2349,28 @@
    "movie": true
   },
   {
+   "id": 807834,
+   "slug": "city-hunter-2",
+   "date": "2027-04-01",
+   "time": null,
+   "tz": "Asia/Tokyo",
+   "title": "City Hunter 2",
+   "label": "Expected Movie Release",
+   "movie": true,
+   "tmdb": {
+    "id": 1658222,
+    "title": "City Hunter 2",
+    "overview": "After the origin story of their partnership, legendary \"sweeper\" Ryo Saeba and Kaori Makimura return to the streets of Shinjuku to take on their most quintessential and dangerous mission yet.",
+    "poster": "/xGrvDpZ23VtZuCUFfo6Xcvpltkr.jpg",
+    "backdrop": null,
+    "runtime": 0,
+    "genres": [
+     "Action"
+    ],
+    "release_date": "2027-04-10"
+   }
+  },
+  {
    "id": 802874,
    "slug": "aaro-all-domain-anomaly-resolution-office-the-movie",
    "date": "2027-04-01",
@@ -2368,7 +2378,20 @@
    "tz": "Asia/Tokyo",
    "title": "AARO: All-Domain Anomaly Resolution Office - Suseribime no Mikoto",
    "label": "Expected Movie Release",
-   "movie": true
+   "movie": true,
+   "tmdb": {
+    "id": 1847695,
+    "title": "AARO: All-domain Anomaly Resolution Office - Suseribime no Mikoto",
+    "overview": "",
+    "poster": "/cvO4zF1t6huI4Se4qrcsKxyNOhB.jpg",
+    "backdrop": "/eL4XG0ETfRz37xwbCU9hBKF3r0d.jpg",
+    "runtime": 0,
+    "genres": [
+     "Drama",
+     "Fantasy"
+    ],
+    "release_date": "2027-04-23"
+   }
   },
   {
    "id": 853096,
@@ -2494,7 +2517,20 @@
    "tz": "Asia/Tokyo",
    "title": "AARO: All-Domain Anomaly Resolution Office - Amaterasu Omikami",
    "label": "Expected Movie Release",
-   "movie": true
+   "movie": true,
+   "tmdb": {
+    "id": 1847695,
+    "title": "AARO: All-domain Anomaly Resolution Office - Suseribime no Mikoto",
+    "overview": "",
+    "poster": "/cvO4zF1t6huI4Se4qrcsKxyNOhB.jpg",
+    "backdrop": "/eL4XG0ETfRz37xwbCU9hBKF3r0d.jpg",
+    "runtime": 0,
+    "genres": [
+     "Drama",
+     "Fantasy"
+    ],
+    "release_date": "2027-04-23"
+   }
   },
   {
    "id": 810838,
@@ -2563,6 +2599,12 @@
    "type": "TV Program",
    "premiere": "Dec 5, 2015 - ?"
   },
+  "25744": {
+   "native": "나 혼자 산다",
+   "network": "MBC",
+   "type": "TV Program",
+   "premiere": "Mar 22, 2013 - ?"
+  },
   "25576": {
    "native": "불후의 명곡: 전설을 노래하다",
    "network": "KBS1",
@@ -2574,12 +2616,6 @@
    "network": "SBS",
    "type": "TV Program",
    "premiere": "Aug 26, 2016 - ?"
-  },
-  "25744": {
-   "native": "나 혼자 산다",
-   "network": "MBC",
-   "type": "TV Program",
-   "premiere": "Mar 22, 2013 - ?"
   },
   "25919": {
    "native": "라디오스타",
@@ -2617,23 +2653,23 @@
    "type": "TV Program",
    "premiere": "Mar 31, 2019 - ?"
   },
-  "49125": {
-   "native": "신상출시 편스토랑",
-   "network": "KBS2",
+  "39619": {
+   "native": "놀면 뭐하니?",
+   "network": "MBC",
    "type": "TV Program",
-   "premiere": "Oct 25, 2019 - ?"
-  },
-  "51647": {
-   "native": "1박 2일 시즌4",
-   "network": "KBS2",
-   "type": "TV Program",
-   "premiere": "Dec 8, 2019 - ?"
+   "premiere": "Jul 27, 2019 - ?"
   },
   "710617": {
    "native": "현혹",
    "network": "Disney+",
    "type": "Drama",
    "premiere": ""
+  },
+  "49125": {
+   "native": "신상출시 편스토랑",
+   "network": "KBS2",
+   "type": "TV Program",
+   "premiere": "Oct 25, 2019 - ?"
   },
   "713685": {
    "native": "꼬리에 꼬리를 무는 그날 이야기",
@@ -2947,17 +2983,17 @@
    "type": "Drama",
    "premiere": ""
   },
-  "808238": {
-   "native": "히든에이지: 시간도둑을 찾아라",
-   "network": "tvN",
-   "type": "TV Program",
-   "premiere": "Feb 24, 2026 - ?"
-  },
   "808066": {
    "native": "무쇠소녀단 시즌3",
    "network": "tvN",
    "type": "TV Program",
    "premiere": "Nov 26, 2026 - ?"
+  },
+  "808238": {
+   "native": "히든에이지: 시간도둑을 찾아라",
+   "network": "tvN",
+   "type": "TV Program",
+   "premiere": "Feb 24, 2026 - ?"
   },
   "808288": {
    "native": "젠플루언서",
@@ -3073,17 +3109,17 @@
    "type": "Drama",
    "premiere": ""
   },
-  "812034": {
-   "native": "角醒ハンターオメガホーンハンターたちの黙秘録 with ギャバン",
-   "network": "",
-   "type": "Drama",
-   "premiere": "Jul 26, 2026 - ?"
-  },
   "812110": {
    "native": "ヒマチの嬢王",
    "network": "DMM TV",
    "type": "Drama",
    "premiere": "Dec 26, 2026 - ?"
+  },
+  "812148": {
+   "native": "仮面ライダーマイス 十二支十色",
+   "network": "",
+   "type": "Drama",
+   "premiere": "Sep 12, 2026 - ?"
   },
   "812198": {
    "native": "相棒 season25",
@@ -3253,12 +3289,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "814596": {
-   "native": "花ざかりの君たちへ",
-   "network": "NTV",
-   "type": "Drama",
-   "premiere": "Dec 5, 2026 - ?"
-  },
   "814600": {
    "native": "솔로라서 시즌2",
    "network": "E-Channel SBS Plus",
@@ -3301,15 +3331,15 @@
    "type": "Drama",
    "premiere": "Dec 25, 2026 - ?"
   },
-  "814650": {
-   "native": "イエスかノーか半分か",
-   "network": "YTV",
-   "type": "Drama",
-   "premiere": ""
-  },
   "814656": {
    "native": "白銀山荘占拠",
    "network": "NTV",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "814650": {
+   "native": "イエスかノーか半分か",
+   "network": "YTV",
    "type": "Drama",
    "premiere": ""
   },
@@ -3361,12 +3391,6 @@
    "type": "Drama",
    "premiere": ""
   },
-  "814802": {
-   "native": "焼肉の女 綾門寺赤奈",
-   "network": "TBS",
-   "type": "Drama",
-   "premiere": ""
-  },
   "814798": {
    "native": "SIDE by SIDE",
    "network": "Fuji TV",
@@ -3376,6 +3400,12 @@
   "814800": {
    "native": "味噌のツボ",
    "network": "NHK",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "814802": {
+   "native": "焼肉の女 綾門寺赤奈",
+   "network": "TBS",
    "type": "Drama",
    "premiere": ""
   },
@@ -3403,15 +3433,15 @@
    "type": "Drama",
    "premiere": ""
   },
-  "814986": {
-   "native": "금지된 여자",
-   "network": "KBS2",
-   "type": "Drama",
-   "premiere": ""
-  },
   "815000": {
    "native": "うたおや",
    "network": "NTV",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "814986": {
+   "native": "금지된 여자",
+   "network": "KBS2",
    "type": "Drama",
    "premiere": ""
   },
@@ -3511,15 +3541,15 @@
    "type": "Drama",
    "premiere": ""
   },
-  "815374": {
-   "native": "60点の夫婦でいいのに",
-   "network": "TV Aichi TV Hokkaido TV Osaka TV Setouchi TV Tokyo TVQ Kyushu Broadcasting",
-   "type": "Drama",
-   "premiere": ""
-  },
   "815376": {
    "native": "奇妙な家 ～【報告】とある未解決事件について～",
    "network": "YTV",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815374": {
+   "native": "60点の夫婦でいいのに",
+   "network": "TV Aichi TV Hokkaido TV Osaka TV Setouchi TV Tokyo TVQ Kyushu Broadcasting",
    "type": "Drama",
    "premiere": ""
   },
@@ -3571,15 +3601,15 @@
    "type": "Drama",
    "premiere": ""
   },
-  "815534": {
-   "native": "鉄火ノ超理人メシアガレイド",
-   "network": "TV Asahi",
-   "type": "Drama",
-   "premiere": ""
-  },
   "815554": {
    "native": "相上さんはニセモノ ～大嫌いな幼なじみに抱かれます～",
    "network": "Tokyo MX",
+   "type": "Drama",
+   "premiere": ""
+  },
+  "815534": {
+   "native": "鉄火ノ超理人メシアガレイド",
+   "network": "TV Asahi",
    "type": "Drama",
    "premiere": ""
   },
@@ -3649,6 +3679,12 @@
    "type": "Drama",
    "premiere": ""
   },
+  "853336": {
+   "native": "터치 미 낫",
+   "network": "Channel A",
+   "type": "Drama",
+   "premiere": ""
+  },
   "853200": {
    "native": "女系ブギウギ",
    "network": "NHK BSP",
@@ -3659,12 +3695,6 @@
    "native": "밴드왕",
    "network": "SBS",
    "type": "TV Program",
-   "premiere": ""
-  },
-  "853336": {
-   "native": "터치 미 낫",
-   "network": "Channel A",
-   "type": "Drama",
    "premiere": ""
   },
   "853340": {
